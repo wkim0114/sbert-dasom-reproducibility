@@ -1,0 +1,7 @@
+city,method,selection_rule,min_cluster_size,min_samples,epsilon,n_clusters,noise_pct,SI,DBI,CHI,purity,min_topic_size,nr_topics,min_df_used,n_topics
+chicago,hdbscan,5<=k<=30,50.0,1,0.0,6.0,89.37,0.2319,2.1789,113.55,0.9309,,,,
+la,hdbscan,5<=k<=30,50.0,1,0.0,5.0,92.56,0.285,1.9199,126.38,0.906,,,,
+nyc,hdbscan,5<=k<=30,25.0,1,0.0,6.0,90.88,0.2659,1.9616,125.24,0.927,,,,
+chicago,bertopic,5<=k<=30,,,,,50.09,0.058,3.9013,97.78,0.8063,10.0,20,10.0,19.0
+la,bertopic,5<=k<=30,,,,,49.21,0.0417,3.7993,95.29,0.7729,10.0,20,10.0,19.0
+nyc,bertopic,5<=k<=30,,,,,53.08,0.0487,4.0988,102.21,0.8417,10.0,20,10.0,19.0

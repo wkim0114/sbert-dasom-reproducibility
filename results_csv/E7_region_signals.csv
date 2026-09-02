@@ -1,0 +1,4 @@
+signal,nyc_hits,chicago_hits,la_hits
+LA: parking/pool/resort,,parking,"car, parking, pool, valet"
+Chicago: convention/business,,conference,"airport, shuttle"
+NYC: small-room/location/subway,"location, small, walk","location, small, walk","location, walk"

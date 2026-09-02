@@ -1,0 +1,31 @@
+city,cluster,polarity,ext1_label,ext2_label,ext3_label,hotel_prof_label,ext1_actionability,ext2_actionability,ext3_actionability,hotel_prof_actionability,ext1_coherence,ext2_coherence,ext3_coherence,hotel_prof_coherence,ext1_distinctiveness,ext2_distinctiveness,ext3_distinctiveness,hotel_prof_distinctiveness
+chicago,1,positive,Overall Charm & Experience,Overall Charm & Experience,Overall Charm & Experience,Overall Charm & Experience,3,2,2,3,5,5,4,5,5,5,3,5
+chicago,2,positive,Location & Accessibility,Location & Accessibility,Location & Accessibility,Location & Accessibility,3,1,2,3,5,5,4,5,5,3,2,3
+chicago,3,positive,Cleanliness & Comfort,Customer Service Excellence,Cleanliness & Comfort,Cleanliness & Comfort,4,2,2,3,4,3,3,4,3,2,2,2
+chicago,4,positive,Customer Service Excellence,Customer Service Excellence,Customer Service Excellence,Customer Service Excellence,5,3,2,4,4,5,4,5,4,3,3,3
+chicago,5,positive,Staff Friendliness & Service,Staff Friendliness & Service,Staff Friendliness & Service,Staff Friendliness & Service,5,3,2,4,5,5,5,5,3,2,2,3
+chicago,6,negative,Safety & Security Concerns,Bed Bugs / Pests,Safety & Security Concerns,Safety & Security Concerns,4,3,5,4,3,3,3,3,4,4,5,4
+chicago,7,negative,Front Desk Service Problems,Front Desk Service Problems,Front Desk Service Problems,Front Desk Service Problems,5,3,4,5,5,4,4,5,5,4,3,4
+chicago,8,negative,Dirtiness & Room Condition,Dirtiness & Room Condition,Dirtiness & Room Condition,Dirtiness & Room Condition,5,5,5,5,5,5,5,5,5,4,3,4
+chicago,9,negative,Mixed / General Complaints,Mixed / General Complaints,Mixed / General Complaints,Mixed / General Complaints,3,2,3,3,3,2,2,3,2,2,2,2
+chicago,10,negative,Water / Heating / Utility Failures,Water / Heating / Utility Failures,Water / Heating / Utility Failures,Water / Heating / Utility Failures,5,5,5,5,5,5,5,5,5,5,5,5
+la,1,positive,Location & Accessibility,Location & Accessibility,Location & Accessibility,View / Rooftop / Bar,3,2,2,3,4,5,4,4,4,4,3,4
+la,2,positive,Customer Service Excellence,Customer Service Excellence,Cleanliness & Comfort,Customer Service Excellence,5,2,2,4,5,5,4,5,5,3,2,3
+la,3,positive,Breakfast & Food,Staff Friendliness & Service,Breakfast & Food,Breakfast & Food,5,4,2,4,5,5,3,4,5,3,3,4
+la,4,positive,Airport / Parking Convenience,Airport / Parking Convenience,Airport / Parking Convenience,Airport / Parking Convenience,5,5,2,5,5,5,5,5,5,5,4,5
+la,5,positive,Neighborhood & Beach Vibe,Neighborhood & Beach Vibe,Neighborhood & Beach Vibe,Neighborhood & Beach Vibe,3,2,2,3,4,4,3,4,4,5,3,5
+la,6,negative,Safety & Security Concerns,Safety & Security Concerns,Dirtiness & Room Condition,Safety & Security Concerns,4,3,4,3,3,3,4,3,4,4,4,4
+la,7,negative,Parking Fees & Costs,Parking Fees & Costs,Parking Fees & Costs,Parking Fees & Costs,5,5,5,5,5,5,5,5,5,5,4,5
+la,8,negative,Noise & Elevator Issues,Noise & Elevator Issues,Noise & Elevator Issues,Noise & Elevator Issues,5,5,4,5,5,5,4,5,5,5,4,5
+la,9,negative,Front Desk Service Problems,Mixed / General Complaints,Mixed / General Complaints,Front Desk Service Problems,5,2,3,5,4,2,2,4,5,2,2,4
+la,10,negative,Bed Bugs / Pests,Bed Bugs / Pests,Bed Bugs / Pests,Bed Bugs / Pests,5,5,5,5,5,5,5,5,5,5,5,5
+nyc,1,positive,Location & Accessibility,Location & Accessibility,Location & Accessibility,Location & Accessibility,3,3,2,3,4,4,5,4,3,2,3,3
+nyc,2,positive,Breakfast & Food,Staff Friendliness & Service,Staff Friendliness & Service,Breakfast & Food,4,3,3,4,4,3,4,4,4,3,3,4
+nyc,3,positive,Staff Friendliness & Service,Cleanliness & Comfort,Cleanliness & Comfort,Cleanliness & Comfort,5,3,2,4,5,5,4,5,4,3,3,3
+nyc,4,positive,Overall Charm & Experience,Overall Charm & Experience,Location & Accessibility,Overall Charm & Experience,3,2,2,3,4,2,2,4,4,3,2,4
+nyc,5,positive,View / Rooftop / Bar,View / Rooftop / Bar,View / Rooftop / Bar,View / Rooftop / Bar,4,2,2,3,5,5,5,5,5,5,5,5
+nyc,6,negative,Poor Value / Overpriced,Poor Value / Overpriced,Poor Value / Overpriced,Poor Value / Overpriced,4,5,3,4,4,4,4,5,4,4,3,4
+nyc,7,negative,Noise & Elevator Issues,Noise & Elevator Issues,Noise & Elevator Issues,Noise & Elevator Issues,5,5,5,5,5,4,5,5,5,5,4,5
+nyc,8,negative,Billing / Fees / Charges,Billing / Fees / Charges,Billing / Fees / Charges,Billing / Fees / Charges,5,5,5,5,5,5,5,5,5,5,4,5
+nyc,9,negative,Bed Bugs / Pests,Dirtiness & Room Condition,Bed Bugs / Pests,Bed Bugs / Pests,4,3,5,3,3,3,5,2,4,3,5,3
+nyc,10,negative,Front Desk Service Problems,Mixed / General Complaints,Mixed / General Complaints,Mixed / General Complaints,4,2,3,3,3,2,5,3,4,2,2,2

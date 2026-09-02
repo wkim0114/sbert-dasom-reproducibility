@@ -1,0 +1,44 @@
+{
+  "primary_seed": 42,
+  "significance_seeds": "range(0,20)",
+  "ablation_seeds_E4_E9armB": "range(0,5)",
+  "E9_armA_seeds": "range(0,20)",
+  "hyperparameters": {
+    "som_grid": [
+      10,
+      10
+    ],
+    "ae_pretrain_epochs": 30,
+    "joint_epochs": 3000,
+    "batch_size": 256,
+    "ae_lr": 0.001,
+    "joint_lr": 0.0001,
+    "ae_dropout": 0.2,
+    "noise_sigma": 0.5,
+    "gamma_target_ratio": 1.0,
+    "gamma_rule": "per-batch dynamic: gamma_b = L_clu(b)/(L_rec(b)+1e-8) * gamma_target, detached",
+    "temperature": {
+      "T_max": 10.0,
+      "T_min": 0.01,
+      "schedule": "T_max*(T_min/T_max)**(t/(E-1)), per-epoch"
+    },
+    "context_vector": "z = alpha (*) x, L2-normalized (F.normalize eps 1e-12)",
+    "som_init": "KMeans(n_clusters=100, n_init=10, max_iter=300, random_state=seed) on z_som",
+    "grad_clip_max_norm": 5.0,
+    "sbert_model": "all-MiniLM-L6-v2 (384d), input = text_processed, actual max_seq_length 256",
+    "encoder_dims_sbert": "384-256-128-384(penultimate)-64(latent)",
+    "merge": "average linkage, cosine, per polarity group, fcluster maxclust K=5+5",
+    "collapse_rule": "active_nodes < 10 OR max_node_share > 50%"
+  },
+  "cities": [
+    "nyc",
+    "chicago",
+    "la"
+  ],
+  "sample": "20,000 per city (10k pos 4-5 star + 10k neg 1-2 star, 3-star excluded)",
+  "sentiment_validators": {
+    "primary": "siebert/sentiment-roberta-large-english (local safetensors snapshot; SHA-256 in manuscript)",
+    "aux": "j-hartmann/sentiment-roberta-large-english-3-classes",
+    "inference": "transformers pipeline, truncation=True max_length=512, batch 64, fp32"
+  }
+}

@@ -1,0 +1,5 @@
+metric,value,n_items,n_raters,ci95,pval,mean
+fleiss_kappa_theme_label,0.7757,30.0,4.0,,,
+ICC2k_coherence,0.8514,,,[0.74 0.92],8.052872567153465e-13,4.225
+ICC2k_actionability,0.7918,,,[0.58 0.9 ],8.69410095194038e-13,3.65
+ICC2k_distinctiveness,0.8328,,,[0.66 0.92],2.056200490695147e-15,3.792

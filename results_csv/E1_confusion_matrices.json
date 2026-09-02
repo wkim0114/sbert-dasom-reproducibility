@@ -1,0 +1,98 @@
+{
+  "nyc|SiEBERT": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        9589,
+        411
+      ],
+      [
+        368,
+        9632
+      ]
+    ]
+  },
+  "nyc|RoBERTa-3class": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        8481,
+        781
+      ],
+      [
+        130,
+        9541
+      ]
+    ]
+  },
+  "chicago|SiEBERT": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        9537,
+        463
+      ],
+      [
+        372,
+        9628
+      ]
+    ]
+  },
+  "chicago|RoBERTa-3class": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        8621,
+        795
+      ],
+      [
+        146,
+        9425
+      ]
+    ]
+  },
+  "la|SiEBERT": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        9469,
+        531
+      ],
+      [
+        330,
+        9670
+      ]
+    ]
+  },
+  "la|RoBERTa-3class": {
+    "labels": [
+      "positive",
+      "negative"
+    ],
+    "matrix": [
+      [
+        8391,
+        857
+      ],
+      [
+        129,
+        9400
+      ]
+    ]
+  }
+}

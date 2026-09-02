@@ -1,0 +1,7 @@
+city,classifier,n,n_compared,neutral_n,neutral_pct,agreement_pct,cohen_kappa,sec
+nyc,SiEBERT,20000,20000,0,0.0,96.1,0.9221,187.4
+nyc,RoBERTa-3class,20000,18933,1067,5.33,95.19,0.9036,173.2
+chicago,SiEBERT,20000,20000,0,0.0,95.83,0.9165,188.9
+chicago,RoBERTa-3class,20000,18987,1013,5.07,95.04,0.9008,187.4
+la,SiEBERT,20000,20000,0,0.0,95.69,0.9139,185.9
+la,RoBERTa-3class,20000,18777,1223,6.12,94.75,0.8948,186.6

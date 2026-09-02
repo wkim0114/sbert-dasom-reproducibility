@@ -1,0 +1,11 @@
+polarity,nyc_cl,chicago_cl,la_cl,J_nyc_chi,J_nyc_la,J_chi_la,mean_jaccard,universal,shared_keywords,nyc_top
+negative,6,10,6,0.0,0.154,0.0,0.051,False,,"star, price, service, dirty, money, clean"
+negative,7,9,8,0.304,0.25,0.2,0.251,True,"elevator, floor, staff","elevator, wait, floor, noise, minute, work"
+negative,8,6,7,0.034,0.2,0.0,0.078,False,,"charge, card, fee, pay, reservation, tell"
+negative,9,8,10,0.25,0.2,0.111,0.187,True,"bed, bed bug, bug","bug, bed, bed bug, location, bite, door"
+negative,10,7,9,0.429,0.5,0.667,0.532,True,"ask, call, desk, leave, pay, say, service, staff, tell","desk, service, tell, staff, ask, bed"
+positive,1,5,1,0.304,0.364,0.25,0.306,True,"amazing, clean, excellent, friendly, service, staff","location, staff, clean, excellent, friendly, view"
+positive,2,3,3,0.5,0.429,0.765,0.564,True,"breakfast, clean, food, friendly, location, restaurant, service, staff, view","breakfast, location, staff, small, clean, food"
+positive,3,4,2,0.25,0.429,0.364,0.347,True,"amazing, excellent, friendly, helpful, love, service","staff, clean, bed, friendly, comfortable, service"
+positive,4,1,5,0.364,0.25,0.25,0.288,True,"amazing, beautiful, friend, love, old","love, beautiful, small, fun, star, old"
+positive,5,2,4,0.111,0.071,0.2,0.128,False,staff,"rooftop, view, bar, rooftop bar, roof, amazing"

@@ -1,0 +1,11 @@
+polarity,nyc_cl,chicago_cl,la_cl,J_nyc_chi,J_nyc_la,J_chi_la,mean_jaccard,same_triple_as_greedy
+positive,1,2,4,0.2,0.25,0.2,0.217,False
+positive,2,3,3,0.5,0.429,0.765,0.564,True
+positive,3,5,2,0.579,0.429,0.364,0.457,False
+positive,4,1,5,0.364,0.25,0.25,0.288,True
+positive,5,4,1,0.071,0.364,0.2,0.212,False
+negative,6,10,6,0.0,0.154,0.0,0.051,True
+negative,7,9,8,0.304,0.25,0.2,0.251,True
+negative,8,6,7,0.034,0.2,0.0,0.078,True
+negative,9,8,10,0.25,0.2,0.111,0.187,True
+negative,10,7,9,0.429,0.5,0.667,0.532,True

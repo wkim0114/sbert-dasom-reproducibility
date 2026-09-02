@@ -1,0 +1,7 @@
+scope,n_pairs,mean_diff_PM_minus_NM,median_diff,cohen_d,wilcoxon_p,paired_t_p,note
+pooled,60.0,0.08298,0.08105,2.398,1.6293000864348577e-11,2.480502943656979e-26,
+city:chicago,20.0,0.07907,0.0824,2.541,1.9073486328125e-06,6.466359006264068e-10,
+city:la,20.0,0.09281,0.1001,2.723,1.9073486328125e-06,2.0215404149274595e-10,
+city:nyc,20.0,0.07705,0.07295,2.036,1.9073486328125e-06,2.322326419506102e-08,
+mixed_summary:PM,,,,,,,K=10.0; purity=0.7894±0.0133; mixed>10%: 9.65 clusters / 98.7% reviews; mixed>25%: 4.93 / 19.7%
+mixed_summary:NM,,,,,,,K=10.0; purity=0.7064±0.0369; mixed>10%: 9.53 clusters / 98.4% reviews; mixed>25%: 5.37 / 60.9%

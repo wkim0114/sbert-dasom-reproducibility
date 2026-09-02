@@ -1,0 +1,7 @@
+city,method,K,antonym_conflict_clusters,npmi_coherence,mixed_clusters_10pct,mixed_review_share_10pct,mixed_clusters_25pct,mixed_review_share_25pct
+nyc,PM,10,1,0.1207,10,1.0,5,0.3807
+nyc,NM,10,1,0.1273,8,0.8718,4,0.6257
+chicago,PM,10,1,0.1412,10,1.0,5,0.2527
+chicago,NM,10,2,0.1473,10,1.0,6,0.6033
+la,PM,10,1,0.1506,9,0.992,6,0.2533
+la,NM,10,2,0.167,8,0.9684,4,0.6215

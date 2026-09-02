@@ -1,0 +1,4 @@
+city,raw_rows_loaded,after_null_blank_rating_clean,after_exact_dedup,after_min4_words,lang_filter_method,english_fraction,after_english_only,three_star_excluded_n,pos_pool_4_5star,neg_pool_1_2star,sample_n_total,sample_n_per_polarity,star1_n,star2_n,star4_n,star5_n,star1_pct_within_neg,star2_pct_within_neg,star4_pct_within_pos,star5_pct_within_pos,avg_words_positive,avg_words_negative
+nyc,183534,183434,170422,161444,langdetect,0.9873,159399,18852,109522,31025,20000,10000,6481,3519,3660,6340,64.81,35.19,36.6,63.4,35.64,92.41
+chicago,158695,158548,146641,138090,lang_column,0.9591,132440,12868,99577,19995,20000,10000,6317,3683,3137,6863,63.17,36.83,31.37,68.63,29.45,86.3
+la,140580,140467,130238,121605,lang_column,0.9107,110741,11535,80164,19042,20000,10000,6561,3439,3217,6783,65.61,34.39,32.17,67.83,31.06,85.5

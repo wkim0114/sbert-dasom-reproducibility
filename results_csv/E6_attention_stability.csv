@@ -1,0 +1,16 @@
+analysis,city,threshold,n_runs,n_empty_active_sets,active_dims_mean,active_dims_std,active_dims_min,active_dims_max,jaccard_mean,jaccard_std,pearson_mean,spearman_mean,jaccard_1.0x,jaccard_1.5x,pearson_std,entropy_mean,entropy_std,entropy_uniform_bound,entropy_ratio
+within_city,nyc,1.0x,20,0.0,116.8,92.9,25.0,274.0,0.2989,0.202,0.3714,0.12,,,,,,,
+within_city,nyc,1.5x,20,2.0,50.2,33.5,0.0,113.0,0.2447,0.1952,0.3714,0.12,,,,,,,
+within_city,chicago,1.0x,20,0.0,99.1,96.4,31.0,280.0,0.3055,0.1815,0.4047,0.1625,,,,,,,
+within_city,chicago,1.5x,20,3.0,33.0,21.6,0.0,89.0,0.2617,0.1925,0.4047,0.1625,,,,,,,
+within_city,la,1.0x,20,0.0,104.9,94.2,35.0,293.0,0.3046,0.1763,0.4103,0.14,,,,,,,
+within_city,la,1.5x,20,3.0,37.2,22.7,0.0,94.0,0.2803,0.203,0.4103,0.14,,,,,,,
+across_city,nyc-chicago,,2,,,,,,,,0.9109,0.6762,0.3816,0.6452,,,,,
+across_city,nyc-la,,2,,,,,,,,0.8584,0.6444,0.3655,0.6452,,,,,
+across_city,chicago-la,,2,,,,,,,,0.9398,0.6575,0.3676,0.8667,,,,,
+cluster_consistency,nyc,,20,,,,,,,,0.9697,,,,0.0217,,,,
+entropy,nyc,,20,,,,,,,,,,,,,5.6826,0.0529,5.9506,0.955
+cluster_consistency,chicago,,20,,,,,,,,0.973,,,,0.0238,,,,
+entropy,chicago,,20,,,,,,,,,,,,,5.6813,0.0571,5.9506,0.9547
+cluster_consistency,la,,20,,,,,,,,0.9667,,,,0.0319,,,,
+entropy,la,,20,,,,,,,,,,,,,5.6777,0.0651,5.9506,0.9541

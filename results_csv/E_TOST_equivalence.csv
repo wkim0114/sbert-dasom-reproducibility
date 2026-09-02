@@ -1,0 +1,5 @@
+scope,n,mean_diff,sd,ci90_lo,ci90_hi,min_equiv_margin,TOST_p_±0.01,equiv_±0.01,TOST_p_±0.015,equiv_±0.015,TOST_p_±0.02,equiv_±0.02,TOST_p_±0.025,equiv_±0.025
+pooled,60,0.01254,0.01662,0.00896,0.01613,0.01613,0.87948,False,0.12832,False,0.00048,True,0.0,True
+nyc,20,0.0172,0.0097,0.01344,0.02095,0.02095,0.99819,False,0.83787,False,0.10571,False,0.00096,True
+chicago,20,-0.00366,0.01515,-0.00951,0.0022,0.00951,0.0383,True,0.00169,True,6e-05,True,0.0,True
+la,20,0.02408,0.00976,0.02031,0.02786,0.02786,1.0,False,0.99974,False,0.96165,False,0.33985,False
