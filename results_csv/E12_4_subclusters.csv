@@ -1,0 +1,85 @@
+city,model,parent_cluster,match_jaccard_to_M6PM,K_sub,sub_id,n,share,n_nodes,top15_keywords,si
+nyc,M6PM,10,1.0,2,1,1280,0.2314,3,"service, water, work, air, staff, price, pay, small, customer, location, charge, hot, star, fee, clean",0.063
+nyc,M6PM,10,1.0,2,2,4252,0.7686,25,"staff, desk, service, bed, tell, ask, floor, clean, bathroom, say, location, shower, leave, pay, small",0.063
+nyc,M6PM,10,1.0,3,1,1280,0.2314,3,"service, water, work, air, price, staff, pay, small, customer, location, hot, charge, star, fee, conditioning",0.0435
+nyc,M6PM,10,1.0,3,2,2999,0.5421,17,"desk, staff, service, tell, ask, say, bed, floor, location, pay, leave, call, charge, people, wait",0.0435
+nyc,M6PM,10,1.0,3,3,1253,0.2265,8,"bathroom, shower, clean, dirty, bed, towel, water, floor, stain, staff, smell, carpet, small, wall, old",0.0435
+nyc,M6PM,10,1.0,4,1,1280,0.2314,3,"service, work, water, air, price, staff, pay, small, customer, location, hot, charge, star, fee, conditioning",0.0394
+nyc,M6PM,10,1.0,4,2,2999,0.5421,17,"desk, staff, service, tell, ask, say, bed, floor, pay, location, leave, call, charge, people, wait",0.0394
+nyc,M6PM,10,1.0,4,3,1176,0.2126,7,"bathroom, shower, dirty, clean, bed, towel, water, floor, stain, smell, carpet, wall, staff, old, small",0.0394
+nyc,M6PM,10,1.0,4,4,77,0.0139,1,"bed, book, staff, floor, sleep, booking, suite, desk, lobby, hour, small, tell, location, try, change",0.0394
+nyc,M6PM,10,1.0,5,1,1280,0.2314,3,"service, work, water, air, price, staff, pay, small, customer, location, hot, charge, star, conditioning, fee",0.0042
+nyc,M6PM,10,1.0,5,2,1447,0.2616,8,"desk, staff, floor, bed, location, service, elevator, ask, tell, small, clean, bathroom, say, leave, water",0.0042
+nyc,M6PM,10,1.0,5,3,1552,0.2805,9,"tell, service, staff, ask, say, desk, rude, pay, charge, manager, call, reservation, book, card, customer",0.0042
+nyc,M6PM,10,1.0,5,4,1176,0.2126,7,"bathroom, shower, dirty, clean, bed, towel, water, floor, stain, smell, carpet, wall, old, staff, small",0.0042
+nyc,M6PM,10,1.0,5,5,77,0.0139,1,"bed, book, staff, floor, sleep, booking, suite, lobby, desk, hour, small, tell, location, try, change",0.0042
+chicago,M6PM,7,1.0,2,1,4532,0.9432,33,"tell, desk, service, say, staff, ask, charge, call, pay, book, leave, customer, people, bed, hour",0.0973
+chicago,M6PM,7,1.0,2,2,273,0.0568,5,"clean, service, price, dirty, poor, expensive, clean service, service clean, customer, customer service, not_clean, old, wifi, work, star",0.0973
+chicago,M6PM,7,1.0,3,1,4532,0.9432,33,"tell, desk, service, say, staff, ask, charge, call, pay, book, leave, customer, people, bed, hour",0.0861
+chicago,M6PM,7,1.0,3,2,258,0.0537,4,"clean, service, price, dirty, poor, service clean, not_clean, customer service, customer, clean service, expensive, old, wifi, work, star",0.0861
+chicago,M6PM,7,1.0,3,3,15,0.0031,1,"price, location, value, city, expensive, reasonably, money, service, value money, minimum, charge, beautiful, start, fee, park",0.0861
+chicago,M6PM,7,1.0,4,1,86,0.0179,2,"desk, staff, helpful, rude, service, friendly, helpful staff, thank, customer service, people, customer, help, friendly helpful, desk staff, professional",0.0503
+chicago,M6PM,7,1.0,4,2,4446,0.9253,31,"tell, desk, service, say, ask, staff, charge, call, pay, book, leave, customer, people, bed, hour",0.0503
+chicago,M6PM,7,1.0,4,3,258,0.0537,4,"clean, service, price, dirty, poor, service clean, not_clean, clean service, customer service, customer, expensive, old, wifi, work, star",0.0503
+chicago,M6PM,7,1.0,4,4,15,0.0031,1,"price, location, value, reasonably, city, expensive, money, value money, minimum, service, charge, beautiful, start, fee, park",0.0503
+chicago,M6PM,7,1.0,5,1,86,0.0179,2,"desk, staff, helpful, rude, service, friendly, helpful staff, thank, customer service, people, customer, friendly helpful, help, desk staff, professional",0.044
+chicago,M6PM,7,1.0,5,2,334,0.0695,4,"charge, card, refund, cancel, call, money, book, parking, credit, tell, fee, pay, reservation, credit card, say",0.044
+chicago,M6PM,7,1.0,5,3,4112,0.8558,27,"tell, desk, service, staff, say, ask, call, pay, charge, leave, book, people, customer, bed, hour",0.044
+chicago,M6PM,7,1.0,5,4,258,0.0537,4,"clean, service, price, dirty, poor, service clean, not_clean, clean service, customer service, customer, expensive, old, wifi, work, star",0.044
+chicago,M6PM,7,1.0,5,5,15,0.0031,1,"price, location, value, reasonably, city, expensive, value money, minimum, money, service, charge, beautiful, start, fee, park",0.044
+la,M6PM,9,1.0,2,1,1846,0.2417,5,"clean, smell, dirty, shower, bathroom, staff, stain, bed, service, old, water, look, star, towel, floor",0.0449
+la,M6PM,9,1.0,2,2,5792,0.7583,34,"service, desk, staff, tell, say, charge, ask, pay, parking, call, customer, book, leave, work, hour",0.0449
+la,M6PM,9,1.0,3,1,1846,0.2417,5,"clean, smell, dirty, shower, bathroom, staff, stain, old, bed, water, service, look, star, towel, floor",0.0398
+la,M6PM,9,1.0,3,2,4677,0.6123,33,"service, desk, tell, staff, say, charge, ask, parking, pay, call, book, customer, wait, leave, hour",0.0398
+la,M6PM,9,1.0,3,3,1115,0.146,1,"staff, service, air, work, hot, water, cold, desk, smoke, pay, not_work, clean, wifi, tell, sleep",0.0398
+la,M6PM,9,1.0,4,1,1351,0.1769,4,"smell, clean, shower, dirty, bathroom, stain, bed, water, old, look, staff, towel, floor, carpet, wall",0.0399
+la,M6PM,9,1.0,4,2,495,0.0648,1,"star, service, staff, clean, thank, give, ask, well, upgrade, ve, pool, review, feel, dirty, member",0.0399
+la,M6PM,9,1.0,4,3,4677,0.6123,33,"service, desk, tell, staff, say, charge, ask, parking, pay, call, book, customer, wait, hour, leave",0.0399
+la,M6PM,9,1.0,4,4,1115,0.146,1,"staff, service, air, work, hot, water, cold, desk, smoke, pay, not_work, wifi, clean, sleep, tell",0.0399
+la,M6PM,9,1.0,5,1,1351,0.1769,4,"smell, clean, shower, dirty, bathroom, stain, bed, water, old, look, towel, floor, staff, carpet, wall",0.0303
+la,M6PM,9,1.0,5,2,495,0.0648,1,"star, service, staff, clean, thank, give, well, upgrade, ask, ve, pool, review, member, feel, dirty",0.0303
+la,M6PM,9,1.0,5,3,834,0.1092,2,"charge, reservation, card, cancel, credit, refund, tell, call, credit card, book, service, deposit, pay, money, say",0.0303
+la,M6PM,9,1.0,5,4,3843,0.5031,31,"service, desk, staff, tell, say, ask, parking, pay, call, wait, people, leave, hour, charge, customer",0.0303
+la,M6PM,9,1.0,5,5,1115,0.146,1,"staff, service, air, work, hot, water, cold, smoke, desk, pay, not_work, wifi, clean, sleep, tell",0.0303
+nyc,AF,9,0.818,2,1,7868,0.9861,40,"staff, service, desk, bed, tell, location, clean, ask, floor, bathroom, small, say, pay, charge, elevator",0.0972
+nyc,AF,9,0.818,2,2,111,0.0139,1,"shelter, racist, people, illegal, street, house, homeless, migrant, door, citizen, man, friend, bouncer, american, away",0.0972
+nyc,AF,9,0.818,3,1,603,0.0756,4,"noise, sleep, noisy, loud, floor, hear, location, elevator, small, street, clean, music, door, air, sound",0.0523
+nyc,AF,9,0.818,3,2,7265,0.9105,36,"service, staff, desk, bed, tell, ask, clean, location, bathroom, say, floor, small, pay, charge, leave",0.0523
+nyc,AF,9,0.818,3,3,111,0.0139,1,"shelter, racist, people, illegal, street, house, homeless, migrant, citizen, door, man, friend, bouncer, american, away",0.0523
+nyc,AF,9,0.818,4,1,603,0.0756,4,"noise, sleep, noisy, loud, hear, floor, location, elevator, street, small, clean, music, air, sound, door",0.05
+nyc,AF,9,0.818,4,2,285,0.0357,2,"air, fridge, small, microwave, conditioning, location, air conditioning, no_microwave, refrigerator, cold, work, staff, service, no_fridge, clean",0.05
+nyc,AF,9,0.818,4,3,6980,0.8748,34,"service, staff, desk, tell, bed, ask, clean, location, say, bathroom, floor, pay, small, charge, leave",0.05
+nyc,AF,9,0.818,4,4,111,0.0139,1,"shelter, racist, illegal, people, street, house, homeless, migrant, citizen, door, man, friend, bouncer, american, away",0.05
+nyc,AF,9,0.818,5,1,603,0.0756,4,"noise, sleep, noisy, loud, hear, floor, location, elevator, street, small, clean, music, sound, air, door",0.0518
+nyc,AF,9,0.818,5,2,285,0.0357,2,"air, fridge, small, microwave, conditioning, location, air conditioning, no_microwave, refrigerator, cold, work, staff, service, no_fridge, heat",0.0518
+nyc,AF,9,0.818,5,3,5255,0.6586,24,"service, staff, desk, tell, ask, say, pay, charge, floor, location, leave, elevator, call, wait, clean",0.0518
+nyc,AF,9,0.818,5,4,1725,0.2162,10,"bed, bathroom, clean, dirty, small, location, water, shower, smell, towel, staff, service, old, stain, sheet",0.0518
+nyc,AF,9,0.818,5,5,111,0.0139,1,"shelter, racist, illegal, people, street, house, homeless, migrant, citizen, door, man, friend, bouncer, american, away",0.0518
+chicago,AF,7,0.818,2,1,640,0.0858,4,"breakfast, food, coffee, microwave, service, fridge, no_microwave, restaurant, clean, water, free, staff, pay, price, ask",0.0418
+chicago,AF,7,0.818,2,2,6823,0.9142,32,"desk, service, tell, staff, bed, say, ask, charge, call, pay, clean, leave, book, people, floor",0.0418
+chicago,AF,7,0.818,3,1,640,0.0858,4,"breakfast, food, coffee, microwave, service, fridge, no_microwave, restaurant, clean, water, free, pay, staff, price, ask",0.0411
+chicago,AF,7,0.818,3,2,1909,0.2558,11,"service, parking, charge, shuttle, book, reservation, call, tell, customer, pay, wait, customer service, hour, car, cancel",0.0411
+chicago,AF,7,0.818,3,3,4914,0.6584,21,"desk, bed, staff, tell, say, ask, service, clean, leave, call, floor, door, people, look, pay",0.0411
+chicago,AF,7,0.818,4,1,640,0.0858,4,"breakfast, food, coffee, microwave, service, fridge, no_microwave, restaurant, clean, water, free, pay, staff, price, ask",0.044
+chicago,AF,7,0.818,4,2,1909,0.2558,11,"service, parking, charge, shuttle, book, reservation, call, tell, customer, pay, wait, customer service, car, hour, cancel",0.044
+chicago,AF,7,0.818,4,3,4604,0.6169,20,"desk, bed, staff, tell, say, ask, service, clean, leave, call, floor, door, pay, people, look",0.044
+chicago,AF,7,0.818,4,4,310,0.0415,1,"star, people, look, not_stay, feel, family, love, justice, mask, leave, kid, horrible, small, not_go, away",0.044
+chicago,AF,7,0.818,5,1,640,0.0858,4,"breakfast, food, coffee, microwave, service, fridge, no_microwave, restaurant, clean, water, free, pay, staff, price, ask",0.0375
+chicago,AF,7,0.818,5,2,323,0.0433,2,"parking, car, park, valet, pay, charge, garage, price, service, staff, fee, tell, ask, parking garage, valet parking",0.0375
+chicago,AF,7,0.818,5,3,1586,0.2125,9,"service, charge, shuttle, reservation, book, call, customer, tell, wait, customer service, refund, cancel, hour, airport, flight",0.0375
+chicago,AF,7,0.818,5,4,4604,0.6169,20,"desk, bed, staff, tell, say, ask, service, clean, leave, call, floor, door, pay, people, look",0.0375
+chicago,AF,7,0.818,5,5,310,0.0415,1,"star, people, look, not_stay, feel, family, love, justice, mask, kid, leave, horrible, small, not_go, away",0.0375
+la,AF,7,0.818,2,1,523,0.0655,3,"shuttle, airport, elevator, wait, flight, service, hour, minute, shuttle service, airport shuttle, take, bus, driver, long, floor",0.0552
+la,AF,7,0.818,2,2,7466,0.9345,39,"service, desk, staff, tell, say, charge, ask, parking, bed, pay, call, clean, people, leave, book",0.0552
+la,AF,7,0.818,3,1,523,0.0655,3,"shuttle, airport, elevator, wait, flight, service, hour, minute, shuttle service, airport shuttle, bus, take, driver, long, floor",0.0439
+la,AF,7,0.818,3,2,649,0.0812,4,"noise, loud, sleep, hear, music, noisy, door, people, sound, floor, wake, quiet, desk, staff, protest",0.0439
+la,AF,7,0.818,3,3,6817,0.8533,35,"service, desk, staff, tell, say, charge, ask, parking, bed, pay, call, clean, leave, book, customer",0.0439
+la,AF,7,0.818,4,1,523,0.0655,3,"shuttle, airport, elevator, wait, flight, hour, service, minute, shuttle service, airport shuttle, bus, take, driver, long, floor",0.0417
+la,AF,7,0.818,4,2,649,0.0812,4,"noise, loud, sleep, hear, music, noisy, door, people, sound, floor, wake, quiet, desk, staff, protest",0.0417
+la,AF,7,0.818,4,3,937,0.1173,6,"charge, reservation, book, card, cancel, service, tell, call, wait, credit, customer, say, credit card, refund, deposit",0.0417
+la,AF,7,0.818,4,4,5880,0.736,29,"service, desk, staff, tell, parking, say, ask, bed, pay, clean, charge, call, leave, look, people",0.0417
+la,AF,7,0.818,5,1,363,0.0454,2,"shuttle, airport, wait, flight, hour, shuttle service, service, airport shuttle, minute, bus, driver, long, take, arrive, pick",0.0409
+la,AF,7,0.818,5,2,160,0.02,1,"elevator, floor, work, elevator work, stair, elevator not_work, staff, wait, service, people, friendly, slow, view, take, old",0.0409
+la,AF,7,0.818,5,3,649,0.0812,4,"noise, loud, sleep, hear, music, noisy, door, sound, people, floor, wake, quiet, desk, staff, protest",0.0409
+la,AF,7,0.818,5,4,937,0.1173,6,"charge, reservation, book, card, cancel, service, tell, call, wait, credit, customer, credit card, say, refund, deposit",0.0409
+la,AF,7,0.818,5,5,5880,0.736,29,"service, desk, staff, tell, parking, say, ask, bed, pay, clean, charge, call, leave, look, people",0.0409

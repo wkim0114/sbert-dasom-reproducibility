@@ -1,0 +1,5 @@
+model,n_maps,n_active_nodes,n_neutral_labelled_nodes,n_strict_3star_plurality,n_tie_pos_neg,n_tie_with_3star,n_tie_three_way,n_nodes_3star_above_half,maps_with_neutral_labelled_node,maps_with_strict_node,maps_without_neutral_labelled_node,maps_with_1_node,maps_with_2_or_more_nodes,nodes_on_pos_neg_boundary,max_share_of_3star_reviews_in_neutral_labelled_nodes,max_share_of_3star_reviews_in_strict_nodes,label
+AF,15,1500,1,0,1,0,0,0,1,0,14,1,0,0,0.0189,0.0,"POST_HOC descriptive breakdown of n_neu_nodes (2026-11-26, after the results were known; no test)"
+M10,63,6300,10,0,10,0,0,0,9,0,54,8,1,8,0.0327,0.0,"POST_HOC descriptive breakdown of n_neu_nodes (2026-11-26, after the results were known; no test)"
+M6PM,15,1500,13,2,7,4,0,0,8,2,7,4,4,11,0.0145,0.009,"POST_HOC descriptive breakdown of n_neu_nodes (2026-11-26, after the results were known; no test)"
+all,93,9300,24,2,18,4,0,0,18,2,75,13,5,19,0.0327,0.009,"POST_HOC descriptive breakdown of n_neu_nodes (2026-11-26, after the results were known; no test)"

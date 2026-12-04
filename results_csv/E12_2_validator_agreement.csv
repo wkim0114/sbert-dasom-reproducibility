@@ -1,0 +1,4 @@
+city,n,kappa_3class,agreement_3class,kappa_2class_nonneutral,n_2class,star_neutral_share,text_neutral_share,recall_text_neutral_given_3star
+nyc,17679,0.5739,0.7732,0.8097,14565,0.1255,0.0649,0.1136
+chicago,16926,0.5759,0.8014,0.7861,14488,0.0975,0.0569,0.1061
+la,17135,0.564,0.7786,0.7926,14278,0.1107,0.0682,0.1102

@@ -1,0 +1,91 @@
+item_id,rater,theme_label,coherence,actionability,distinctiveness,order_index
+13331128,r2,Location & Accessibility,5,3,4,1
+63907132,r2,Overall Charm & Experience,5,4,4,2
+58471749,r2,Overall Charm & Experience,3,4,2,3
+28086039,r2,Cleanliness & Comfort,3,3,2,4
+50864515,r2,Bed Bugs / Pests,5,5,5,5
+47813543,r2,Billing / Fees / Charges,5,5,4,6
+61162747,r2,View / Rooftop / Bar,5,3,5,7
+41727958,r2,Noise & Elevator Issues,5,5,5,8
+84390563,r2,Mixed / General Complaints,1,2,2,9
+14177032,r2,Location & Accessibility,5,3,4,10
+20014165,r2,Parking Fees & Costs,5,5,5,11
+65376381,r2,Dirtiness & Room Condition,5,5,4,12
+32665886,r2,Overall Charm & Experience,3,4,2,13
+15177421,r2,Front Desk Service Problems,3,5,3,14
+78166608,r2,Bed Bugs / Pests,5,5,5,15
+98484460,r2,Location & Accessibility,4,3,3,16
+44453492,r2,Overall Charm & Experience,2,2,2,17
+37991623,r2,Breakfast & Food,4,3,3,18
+56293779,r2,Breakfast & Food,5,5,4,19
+57765935,r2,Billing / Fees / Charges,5,5,5,20
+98956513,r2,Noise & Elevator Issues,5,5,5,21
+95405579,r2,Overall Charm & Experience,2,2,2,22
+76482357,r2,Airport / Parking Convenience,5,4,5,23
+24945255,r2,Water / Heating / Utility Failures,4,5,5,24
+24783556,r2,Poor Value / Overpriced,3,3,3,25
+56217210,r2,Staff Friendliness & Service,4,3,2,26
+62685038,r2,Staff Friendliness & Service,5,3,2,27
+10853068,r2,Staff Friendliness & Service,4,3,3,28
+13046094,r2,Mixed / General Complaints,2,3,2,29
+40333727,r2,Front Desk Service Problems,3,5,3,30
+47951142,r2,Noise & Elevator Issues,4,5,4,31
+25306296,r2,View / Rooftop / Bar,4,3,4,32
+28001685,r2,Staff Friendliness & Service,3,4,2,33
+54579449,r2,Poor Value / Overpriced,3,5,3,34
+34129355,r2,Front Desk Service Problems,3,5,3,35
+21519192,r2,Overall Charm & Experience,2,3,2,36
+73137606,r2,Billing / Fees / Charges,3,5,4,37
+32258265,r2,Billing / Fees / Charges,5,5,5,38
+26035804,r2,Overall Charm & Experience,2,3,2,39
+76244357,r2,Bed & Room Comfort,5,4,5,40
+51646377,r2,Staff Friendliness & Service,3,4,2,41
+93871533,r2,Dirtiness & Room Condition,3,5,3,42
+47684662,r2,Staff Friendliness & Service,2,2,2,43
+14582678,r2,Mixed / General Complaints,5,5,5,44
+64006346,r2,Poor Value / Overpriced,4,3,4,45
+91572107,r2,Breakfast & Food,3,4,2,46
+30534961,r2,Overall Charm & Experience,2,3,2,47
+22040166,r2,Staff Friendliness & Service,5,3,2,48
+27654630,r2,Bed & Room Comfort,3,5,3,49
+68253648,r2,Location & Accessibility,3,4,3,50
+66742541,r2,Mixed / General Complaints,1,3,2,51
+41448870,r2,Billing / Fees / Charges,3,5,4,52
+19291019,r2,View / Rooftop / Bar,4,4,3,53
+21884654,r2,Noise & Elevator Issues,4,5,5,54
+19473429,r2,Front Desk Service Problems,3,5,3,55
+24198072,r2,Parking Fees & Costs,3,5,4,56
+72225996,r2,Dirtiness & Room Condition,4,5,4,57
+46746166,r2,Water / Heating / Utility Failures,2,4,3,58
+78354695,r2,Parking Fees & Costs,2,4,3,59
+23954448,r2,Billing / Fees / Charges,5,5,5,60
+18925147,r2,Mixed / General Complaints,2,4,2,61
+29784762,r2,View / Rooftop / Bar,5,3,5,62
+38942452,r2,Location & Accessibility,3,4,3,63
+80584308,r2,Bed Bugs / Pests,5,5,5,64
+90281292,r2,Location & Accessibility,4,4,3,65
+49476915,r2,Mixed / General Complaints,2,3,2,66
+38273020,r2,Overall Charm & Experience,2,4,2,67
+96720207,r2,Breakfast & Food,3,4,3,68
+13895155,r2,Front Desk Service Problems,3,5,3,69
+84181210,r2,Dirtiness & Room Condition,4,5,4,70
+87909985,r2,Noise & Elevator Issues,5,5,5,71
+41244198,r2,Mixed / General Complaints,2,5,2,72
+71194473,r2,Front Desk Service Problems,3,5,4,73
+16694666,r2,Bed & Room Comfort,5,4,5,74
+14077135,r2,Noise & Elevator Issues,3,4,3,75
+18730051,r2,Mixed / General Complaints,1,3,2,76
+42973053,r2,Overall Charm & Experience,2,2,2,77
+25775806,r2,Overall Charm & Experience,3,4,2,78
+39082082,r2,Location & Accessibility,4,4,3,79
+89683181,r2,Airport / Parking Convenience,4,5,4,80
+23317657,r2,Water / Heating / Utility Failures,3,5,4,81
+65186499,r2,Staff Friendliness & Service,4,4,3,82
+58563288,r2,Dirtiness & Room Condition,2,4,2,83
+95154931,r2,Poor Value / Overpriced,4,4,4,84
+80011168,r2,Water / Heating / Utility Failures,5,5,5,85
+20035956,r2,Cleanliness & Comfort,3,3,2,86
+20138173,r2,Overall Charm & Experience,3,3,3,87
+48773691,r2,Mixed / General Complaints,2,5,2,88
+64998453,r2,Front Desk Service Problems,3,5,3,89
+54081692,r2,Bed & Room Comfort,5,5,4,90

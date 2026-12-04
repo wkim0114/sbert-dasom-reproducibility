@@ -1,0 +1,5 @@
+rater,generator,draws,anchors_pos_1_36,anchors_pos_37_72,min_pair_distance,max_run_city,max_run_code,anchor_positions
+r1,"default_rng([43, 1])",15879,6,6,27,3,3,9 10 20 21 26 32 42 55 57 58 63 67
+r2,"default_rng([43, 2])",46975,6,6,12,3,3,4 6 11 17 18 19 46 47 55 56 59 63
+r3,"default_rng([43, 3])",18772,6,6,13,3,3,11 12 19 23 24 33 39 40 41 51 62 67
+r4,"default_rng([43, 4])",57734,6,6,23,3,3,15 17 22 28 30 35 52 55 61 66 67 71

@@ -1,0 +1,235 @@
+section,metric,scale,scope,value,ci_lo,ci_hi,p,n,note
+descriptives,item_mean_mean,coherence,P/anchor,4.2083,,,,6.0,
+descriptives,item_mean_sd,coherence,P/anchor,0.7317,,,,6.0,
+descriptives,item_mean_mean,actionability,P/anchor,4.25,,,,6.0,
+descriptives,item_mean_sd,actionability,P/anchor,0.5477,,,,6.0,
+descriptives,item_mean_mean,distinctiveness,P/anchor,3.6667,,,,6.0,
+descriptives,item_mean_sd,distinctiveness,P/anchor,0.5627,,,,6.0,
+descriptives,item_mean_mean,coherence,P/boundary,3.4833,,,,30.0,
+descriptives,item_mean_sd,coherence,P/boundary,0.9535,,,,30.0,
+descriptives,item_mean_mean,actionability,P/boundary,3.9333,,,,30.0,
+descriptives,item_mean_sd,actionability,P/boundary,0.838,,,,30.0,
+descriptives,item_mean_mean,distinctiveness,P/boundary,3.15,,,,30.0,
+descriptives,item_mean_sd,distinctiveness,P/boundary,1.0162,,,,30.0,
+descriptives,item_mean_mean,coherence,Q/anchor,3.7083,,,,6.0,
+descriptives,item_mean_sd,coherence,Q/anchor,0.7651,,,,6.0,
+descriptives,item_mean_mean,actionability,Q/anchor,4.4583,,,,6.0,
+descriptives,item_mean_sd,actionability,Q/anchor,0.5792,,,,6.0,
+descriptives,item_mean_mean,distinctiveness,Q/anchor,3.375,,,,6.0,
+descriptives,item_mean_sd,distinctiveness,Q/anchor,0.9048,,,,6.0,
+descriptives,item_mean_mean,coherence,Q/boundary,3.025,,,,30.0,
+descriptives,item_mean_sd,coherence,Q/boundary,0.9454,,,,30.0,
+descriptives,item_mean_mean,actionability,Q/boundary,3.875,,,,30.0,
+descriptives,item_mean_sd,actionability,Q/boundary,0.6719,,,,30.0,
+descriptives,item_mean_mean,distinctiveness,Q/boundary,2.7917,,,,30.0,
+descriptives,item_mean_sd,distinctiveness,Q/boundary,0.9516,,,,30.0,
+descriptives,rater_mean,coherence,r1,3.4861,,,,72.0,
+descriptives,rater_mean,actionability,r1,3.6806,,,,72.0,
+descriptives,rater_mean,distinctiveness,r1,3.0139,,,,72.0,
+descriptives,rater_mean,coherence,r2,3.3056,,,,72.0,
+descriptives,rater_mean,actionability,r2,4.4861,,,,72.0,
+descriptives,rater_mean,distinctiveness,r2,3.0,,,,72.0,
+descriptives,rater_mean,coherence,r3,3.2222,,,,72.0,
+descriptives,rater_mean,actionability,r3,3.9861,,,,72.0,
+descriptives,rater_mean,distinctiveness,r3,2.8333,,,,72.0,
+descriptives,rater_mean,coherence,r4,3.4722,,,,72.0,
+descriptives,rater_mean,actionability,r4,3.7639,,,,72.0,
+descriptives,rater_mean,distinctiveness,r4,3.4028,,,,72.0,
+agreement,ICC2k,coherence,all_72,0.9384,0.91,0.96,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,coherence,all_72,0.7919,0.72,0.85,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,coherence,boundary_60,0.9356,0.9,0.96,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,coherence,boundary_60,0.7842,0.7,0.85,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,actionability,all_72,0.8391,0.7,0.91,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,actionability,all_72,0.5659,0.37,0.71,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,actionability,boundary_60,0.8329,0.68,0.91,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,actionability,boundary_60,0.5549,0.35,0.71,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,distinctiveness,all_72,0.9149,0.87,0.95,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,distinctiveness,all_72,0.7288,0.62,0.81,0.0,72.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,distinctiveness,boundary_60,0.9192,0.87,0.95,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,distinctiveness,boundary_60,0.74,0.62,0.83,0.0,60.0,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,fleiss_kappa_theme_label,,all_72,0.7421,,,,72.0,18 distinct labels
+agreement,majority_label_share_ge3of4,,all_72,0.8333,,,,72.0,
+agreement,unanimous_label_share,,all_72,0.6111,,,,72.0,
+agreement,fleiss_kappa_theme_label,,boundary_60,0.7072,,,,60.0,17 distinct labels
+agreement,majority_label_share_ge3of4,,boundary_60,0.8,,,,60.0,
+agreement,unanimous_label_share,,boundary_60,0.5667,,,,60.0,
+anchor,same_rater_mean_diff_r3_minus_r2,coherence,12 items x 4 raters,0.4792,,,,48.0,"same rater CODE in both rounds; the session log confirms the same person for all four codes; per rater: r1:-0.083, r2:+0.417, r3:+1.000, r4:+0.583"
+anchor,same_rater_mean_abs_diff,coherence,12 items x 4 raters,0.6042,,,,48.0,
+anchor,same_rater_share_identical,coherence,12 items x 4 raters,0.4792,,,,48.0,
+anchor,same_rater_share_within_1,coherence,12 items x 4 raters,0.9375,,,,48.0,
+anchor,same_rater_mean_diff_r3_minus_r2,actionability,12 items x 4 raters,0.5,,,,48.0,"same rater CODE in both rounds; the session log confirms the same person for all four codes; per rater: r1:+0.250, r2:+0.250, r3:+1.083, r4:+0.417"
+anchor,same_rater_mean_abs_diff,actionability,12 items x 4 raters,0.5417,,,,48.0,
+anchor,same_rater_share_identical,actionability,12 items x 4 raters,0.5833,,,,48.0,
+anchor,same_rater_share_within_1,actionability,12 items x 4 raters,0.9167,,,,48.0,
+anchor,same_rater_mean_diff_r3_minus_r2,distinctiveness,12 items x 4 raters,-0.125,,,,48.0,"same rater CODE in both rounds; the session log confirms the same person for all four codes; per rater: r1:-0.333, r2:+0.083, r3:-0.250, r4:+0.000"
+anchor,same_rater_mean_abs_diff,distinctiveness,12 items x 4 raters,0.5833,,,,48.0,
+anchor,same_rater_share_identical,distinctiveness,12 items x 4 raters,0.5208,,,,48.0,
+anchor,same_rater_share_within_1,distinctiveness,12 items x 4 raters,0.9375,,,,48.0,
+anchor,same_rater_share_same_label,,12 items x 4 raters,0.8542,,,,48.0,
+session_shift,s_anchor_item_mean_r3_minus_r2,coherence,12 anchors,0.4792,0.3333,0.6458,,12.0,"percentile bootstrap over the 12 anchor items, 10000 resamples, seed 42 (12 units: the interval tends to be too narrow); by code: P:+0.583, Q:+0.375"
+session_shift,s_anchor_item_mean_r3_minus_r2,actionability,12 anchors,0.5,0.2708,0.7292,,12.0,"percentile bootstrap over the 12 anchor items, 10000 resamples, seed 42 (12 units: the interval tends to be too narrow); by code: P:+0.500, Q:+0.500"
+session_shift,s_anchor_item_mean_r3_minus_r2,distinctiveness,12 anchors,-0.125,-0.3125,0.0625,,12.0,"percentile bootstrap over the 12 anchor items, 10000 resamples, seed 42 (12 units: the interval tends to be too narrow); by code: P:-0.125, Q:-0.125"
+main,boundary_r3_minus_random_r2,coherence,P,-0.2083,-0.425,0.025,0.078928,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 2, n_eff 28); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,coherence,P,126.5,,,0.078928,28.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,coherence,P,146.5,,,0.080012,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,coherence,P,0.0805,,,0.080481,28.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,coherence,P,-0.3254,,,,30.0,
+main,mean_boundary_r3,coherence,P,3.4833,,,,30.0,
+main,mean_random_r2,coherence,P,3.6917,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,coherence,P,-0.6875,-0.9625,-0.4167,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+main,boundary_r3_minus_random_r2,actionability,P,0.25,0.0083,0.4917,0.079967,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 4, n_eff 26); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,actionability,P,107.0,,,0.079967,26.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,actionability,P,135.0,,,0.055674,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,actionability,P,0.0806,,,0.08064,26.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,actionability,P,0.3614,,,,30.0,
+main,mean_boundary_r3,actionability,P,3.9333,,,,30.0,
+main,mean_random_r2,actionability,P,3.6833,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,actionability,P,-0.25,-0.5958,0.0833,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+main,boundary_r3_minus_random_r2,distinctiveness,P,-0.4833,-0.7167,-0.2667,0.000518,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 4, n_eff 26); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,distinctiveness,P,40.0,,,0.000518,26.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,distinctiveness,P,64.0,,,0.000705,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,distinctiveness,P,0.0002,,,0.000217,26.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,distinctiveness,P,-0.7516,,,,30.0,
+main,mean_boundary_r3,distinctiveness,P,3.15,,,,30.0,
+main,mean_random_r2,distinctiveness,P,3.6333,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,distinctiveness,P,-0.3583,-0.6542,-0.075,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+main,boundary_r3_minus_random_r2,coherence,Q,-0.1167,-0.425,0.2,0.358883,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 3, n_eff 27); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,coherence,Q,151.0,,,0.358883,27.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,coherence,Q,181.0,,,0.31637,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,coherence,Q,0.3688,,,0.368801,27.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,coherence,Q,-0.1322,,,,30.0,
+main,mean_boundary_r3,coherence,Q,3.025,,,,30.0,
+main,mean_random_r2,coherence,Q,3.1417,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,coherence,Q,-0.5958,-0.95,-0.2458,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+main,boundary_r3_minus_random_r2,actionability,Q,0.2583,0.0917,0.425,0.010213,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 5, n_eff 25); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,actionability,Q,69.0,,,0.010213,25.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,actionability,Q,99.0,,,0.008519,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,actionability,Q,0.0094,,,0.009442,25.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,actionability,Q,0.5484,,,,30.0,
+main,mean_boundary_r3,actionability,Q,3.875,,,,30.0,
+main,mean_random_r2,actionability,Q,3.6167,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,actionability,Q,-0.2417,-0.5375,0.0458,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+main,boundary_r3_minus_random_r2,distinctiveness,Q,-0.4083,-0.6583,-0.1667,0.00467,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 5, n_eff 25); paired bootstrap 10000, seed 42"
+main,wilcoxon_W,distinctiveness,Q,58.0,,,0.00467,25.0,n = n_eff (zeros dropped)
+main,wilcoxon_W_pratt,distinctiveness,Q,88.0,,,0.004565,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+main,wilcoxon_exact_conditional_p,distinctiveness,Q,0.0036,,,0.003598,25.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+main,d_z,distinctiveness,Q,-0.5838,,,,30.0,
+main,mean_boundary_r3,distinctiveness,Q,2.7917,,,,30.0,
+main,mean_random_r2,distinctiveness,Q,3.2,,,,30.0,
+corrected_exploratory,boundary_minus_random_minus_s,distinctiveness,Q,-0.2833,-0.6,0.0208,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+model_comparison_descriptive,diff_P_minus_Q_boundary,coherence,P-Q,0.4583,-0.0167,0.9417,0.077274,60.0,"DESCRIPTIVE; p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42; the boundary sets of the two models differ in how close they lie to a boundary (E12_7_margin_audit.csv)"
+model_comparison_descriptive,mannwhitney_U,coherence,P-Q,569.5,,,0.077274,60.0,
+model_comparison_descriptive,cliffs_delta_P_vs_Q,coherence,P-Q,0.2656,,,,60.0,
+model_comparison_descriptive,diff_P_minus_Q_boundary,actionability,P-Q,0.0583,-0.3167,0.4417,0.754364,60.0,"DESCRIPTIVE; p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42; the boundary sets of the two models differ in how close they lie to a boundary (E12_7_margin_audit.csv)"
+model_comparison_descriptive,mannwhitney_U,actionability,P-Q,471.5,,,0.754364,60.0,
+model_comparison_descriptive,cliffs_delta_P_vs_Q,actionability,P-Q,0.0478,,,,60.0,
+model_comparison_descriptive,diff_P_minus_Q_boundary,distinctiveness,P-Q,0.3583,-0.1333,0.85,0.174255,60.0,"DESCRIPTIVE; p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42; the boundary sets of the two models differ in how close they lie to a boundary (E12_7_margin_audit.csv)"
+model_comparison_descriptive,mannwhitney_U,distinctiveness,P-Q,542.0,,,0.174255,60.0,
+model_comparison_descriptive,cliffs_delta_P_vs_Q,distinctiveness,P-Q,0.2044,,,,60.0,
+order,mixedlm_slope_order_index_crossed_rater_item,coherence,all_72,0.0024,-0.0006,0.0053,0.116189,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; PRIMARY (plan: crossed rater x item)"
+order,mixedlm_slope_order_index_rater_only,coherence,all_72,0.0052,-0.0006,0.011,0.079081,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; secondary"
+order,mixedlm_slope_order_index_crossed_rater_item,actionability,all_72,0.003,-0.0001,0.0061,0.05665,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; PRIMARY (plan: crossed rater x item)"
+order,mixedlm_slope_order_index_rater_only,actionability,all_72,0.0064,0.0017,0.0111,0.007869,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; secondary"
+order,mixedlm_slope_order_index_crossed_rater_item,distinctiveness,all_72,-0.0012,-0.0045,0.0021,0.475493,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; PRIMARY (plan: crossed rater x item)"
+order,mixedlm_slope_order_index_rater_only,distinctiveness,all_72,0.0021,-0.0038,0.0081,0.485372,288.0,"REML; the fit with the highest log-likelihood among three optimiser sequences (default, powell/lbfgs, nm/lbfgs); BLAS pinned to one thread; secondary"
+unblinded,M6PM:boundary_r3_minus_random_r2,coherence,M6PM,-0.1167,-0.425,0.2,0.358883,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 3, n_eff 27); paired bootstrap 10000, seed 42"
+unblinded,M6PM:boundary_r3_minus_random_r2,actionability,M6PM,0.2583,0.0917,0.425,0.010213,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 5, n_eff 25); paired bootstrap 10000, seed 42"
+unblinded,M6PM:boundary_r3_minus_random_r2,distinctiveness,M6PM,-0.4083,-0.6583,-0.1667,0.00467,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 5, n_eff 25); paired bootstrap 10000, seed 42"
+unblinded,M6PM:wilcoxon_W,coherence,M6PM,151.0,,,0.358883,27.0,n = n_eff (zeros dropped)
+unblinded,M6PM:wilcoxon_W,actionability,M6PM,69.0,,,0.010213,25.0,n = n_eff (zeros dropped)
+unblinded,M6PM:wilcoxon_W,distinctiveness,M6PM,58.0,,,0.00467,25.0,n = n_eff (zeros dropped)
+unblinded,M6PM:wilcoxon_W_pratt,coherence,M6PM,181.0,,,0.31637,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,M6PM:wilcoxon_W_pratt,actionability,M6PM,99.0,,,0.008519,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,M6PM:wilcoxon_W_pratt,distinctiveness,M6PM,88.0,,,0.004565,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,M6PM:wilcoxon_exact_conditional_p,coherence,M6PM,0.3688,,,0.368801,27.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,M6PM:wilcoxon_exact_conditional_p,actionability,M6PM,0.0094,,,0.009442,25.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,M6PM:wilcoxon_exact_conditional_p,distinctiveness,M6PM,0.0036,,,0.003598,25.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,M6PM:d_z,coherence,M6PM,-0.1322,,,,30.0,
+unblinded,M6PM:d_z,actionability,M6PM,0.5484,,,,30.0,
+unblinded,M6PM:d_z,distinctiveness,M6PM,-0.5838,,,,30.0,
+unblinded,M6PM:mean_boundary_r3,coherence,M6PM,3.025,,,,30.0,
+unblinded,M6PM:mean_boundary_r3,actionability,M6PM,3.875,,,,30.0,
+unblinded,M6PM:mean_boundary_r3,distinctiveness,M6PM,2.7917,,,,30.0,
+unblinded,M6PM:mean_random_r2,coherence,M6PM,3.1417,,,,30.0,
+unblinded,M6PM:mean_random_r2,actionability,M6PM,3.6167,,,,30.0,
+unblinded,M6PM:mean_random_r2,distinctiveness,M6PM,3.2,,,,30.0,
+unblinded,M6PM:boundary_minus_random_minus_s,coherence,M6PM,-0.5958,-0.95,-0.2458,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,M6PM:boundary_minus_random_minus_s,actionability,M6PM,-0.2417,-0.5375,0.0458,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,M6PM:boundary_minus_random_minus_s,distinctiveness,M6PM,-0.2833,-0.6,0.0208,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,AF:boundary_r3_minus_random_r2,coherence,AF,-0.2083,-0.425,0.025,0.078928,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 2, n_eff 28); paired bootstrap 10000, seed 42"
+unblinded,AF:boundary_r3_minus_random_r2,actionability,AF,0.25,0.0083,0.4917,0.079967,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 4, n_eff 26); paired bootstrap 10000, seed 42"
+unblinded,AF:boundary_r3_minus_random_r2,distinctiveness,AF,-0.4833,-0.7167,-0.2667,0.000518,30.0,"paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox, scipy method=auto -> asymptotic (zeros 4, n_eff 26); paired bootstrap 10000, seed 42"
+unblinded,AF:wilcoxon_W,coherence,AF,126.5,,,0.078928,28.0,n = n_eff (zeros dropped)
+unblinded,AF:wilcoxon_W,actionability,AF,107.0,,,0.079967,26.0,n = n_eff (zeros dropped)
+unblinded,AF:wilcoxon_W,distinctiveness,AF,40.0,,,0.000518,26.0,n = n_eff (zeros dropped)
+unblinded,AF:wilcoxon_W_pratt,coherence,AF,146.5,,,0.080012,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,AF:wilcoxon_W_pratt,actionability,AF,135.0,,,0.055674,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,AF:wilcoxon_W_pratt,distinctiveness,AF,64.0,,,0.000705,30.0,ROBUSTNESS: zero_method=pratt (zeros kept)
+unblinded,AF:wilcoxon_exact_conditional_p,coherence,AF,0.0805,,,0.080481,28.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,AF:wilcoxon_exact_conditional_p,actionability,AF,0.0806,,,0.08064,26.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,AF:wilcoxon_exact_conditional_p,distinctiveness,AF,0.0002,,,0.000217,26.0,"ROBUSTNESS: exact sign-flip distribution given |d| (average ranks, zeros dropped)"
+unblinded,AF:d_z,coherence,AF,-0.3254,,,,30.0,
+unblinded,AF:d_z,actionability,AF,0.3614,,,,30.0,
+unblinded,AF:d_z,distinctiveness,AF,-0.7516,,,,30.0,
+unblinded,AF:mean_boundary_r3,coherence,AF,3.4833,,,,30.0,
+unblinded,AF:mean_boundary_r3,actionability,AF,3.9333,,,,30.0,
+unblinded,AF:mean_boundary_r3,distinctiveness,AF,3.15,,,,30.0,
+unblinded,AF:mean_random_r2,coherence,AF,3.6917,,,,30.0,
+unblinded,AF:mean_random_r2,actionability,AF,3.6833,,,,30.0,
+unblinded,AF:mean_random_r2,distinctiveness,AF,3.6333,,,,30.0,
+unblinded,AF:boundary_minus_random_minus_s,coherence,AF,-0.6875,-0.9625,-0.4167,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,AF:boundary_minus_random_minus_s,actionability,AF,-0.25,-0.5958,0.0833,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,AF:boundary_minus_random_minus_s,distinctiveness,AF,-0.3583,-0.6542,-0.075,,30.0,EXPLORATORY: main difference minus the session shift s; CI from independent resampling of the 30 pairs and the 12 anchors (approximate: 6 of the 30 round-2 partners are also anchors and the same raters enter both)
+unblinded,diff_AF_minus_M6PM_boundary,coherence,boundary,0.4583,-0.0167,0.9417,0.077274,60.0,DESCRIPTIVE
+unblinded,cliffs_delta_AF_vs_M6PM_boundary,coherence,boundary,0.2656,,,,60.0,
+unblinded,mannwhitney_U_AF,coherence,boundary,569.5,,,0.077274,60.0,U of AF against M6PM (30 x 30)
+unblinded,diff_AF_minus_M6PM_boundary,actionability,boundary,0.0583,-0.3167,0.4417,0.754364,60.0,DESCRIPTIVE
+unblinded,cliffs_delta_AF_vs_M6PM_boundary,actionability,boundary,0.0478,,,,60.0,
+unblinded,mannwhitney_U_AF,actionability,boundary,471.5,,,0.754364,60.0,U of AF against M6PM (30 x 30)
+unblinded,diff_AF_minus_M6PM_boundary,distinctiveness,boundary,0.3583,-0.1333,0.85,0.174255,60.0,DESCRIPTIVE
+unblinded,cliffs_delta_AF_vs_M6PM_boundary,distinctiveness,boundary,0.2044,,,,60.0,
+unblinded,mannwhitney_U_AF,distinctiveness,boundary,542.0,,,0.174255,60.0,U of AF against M6PM (30 x 30)
+unblinded,code_to_model,,key,"P=AF, Q=M6PM",,,,,
+unblinded,unblinded_at,,,2026-11-20 20:18:28,,,,,key read after 133 rows were saved and frozen; snapshot sha256=0923f312a38a6370
+sensitivity_margin,mean_abs_m_cluster_mean,,M6PM,0.002329,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_sd,,M6PM,0.006053,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_median,,M6PM,0.000564,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_min,,M6PM,6.1e-05,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_max,,M6PM,0.03267,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,n_clusters_max_abs_m_le_0.01,,M6PM,27.0,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) clusters whose largest selected |m| is <= 0.01 (E12_7_margin_audit.csv, selected_abs_m_max); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_mean,,AF,0.01568,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_sd,,AF,0.025063,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_median,,AF,0.002388,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_min,,AF,8.1e-05,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,mean_abs_m_cluster_max,,AF,0.084769,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) cluster-level mean |m| of the 8 selected reviews (E12_7_selection_checks.csv, mean_abs_m_boundary, as stored at 6 decimals); no rating enters this row"
+sensitivity_margin,n_clusters_max_abs_m_le_0.01,,AF,20.0,,,,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (i) clusters whose largest selected |m| is <= 0.01 (E12_7_margin_audit.csv, selected_abs_m_max); no rating enters this row"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,coherence,M6PM,-0.0648,-0.3889,0.2593,0.570188,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 2, n_eff 25); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,coherence,M6PM,-0.072,,,,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,actionability,M6PM,0.287,0.1111,0.463,0.010189,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 4, n_eff 23); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,actionability,M6PM,0.5932,,,,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,distinctiveness,M6PM,-0.4167,-0.6852,-0.1481,0.008573,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 4, n_eff 23); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,distinctiveness,M6PM,-0.5678,,,,27.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,coherence,AF,-0.3,-0.5875,0.0,0.059345,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 1, n_eff 19); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,coherence,AF,-0.4341,,,,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,actionability,AF,0.25,-0.075,0.5875,0.202543,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 2, n_eff 18); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,actionability,AF,0.3196,,,,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,boundary_r3_minus_random_r2_subset,distinctiveness,AF,-0.675,-0.975,-0.375,0.001017,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) clusters with largest selected |m| <= 0.01; paired by cluster; p = Wilcoxon signed-rank, zero_method=wilcox (zeros 2, n_eff 18); paired bootstrap 10000, seed 42"
+sensitivity_margin,d_z_subset,distinctiveness,AF,-0.9801,,,,20.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,diff_AF_minus_M6PM_boundary_subset,coherence,boundary,-0.0681,-0.4912,0.3759,0.753554,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) DESCRIPTIVE; clusters with largest selected |m| <= 0.01 (AF 20, M6PM 27); p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42"
+sensitivity_margin,cliffs_delta_AF_vs_M6PM_boundary_subset,coherence,boundary,-0.0556,,,,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,mannwhitney_U_AF_subset,coherence,boundary,255.0,,,0.753554,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) U of AF against M6PM (20 x 27)"
+sensitivity_margin,diff_AF_minus_M6PM_boundary_subset,actionability,boundary,-0.0116,-0.4301,0.4106,0.965404,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) DESCRIPTIVE; clusters with largest selected |m| <= 0.01 (AF 20, M6PM 27); p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42"
+sensitivity_margin,cliffs_delta_AF_vs_M6PM_boundary_subset,actionability,boundary,-0.0093,,,,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,mannwhitney_U_AF_subset,actionability,boundary,267.5,,,0.965404,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) U of AF against M6PM (20 x 27)"
+sensitivity_margin,diff_AF_minus_M6PM_boundary_subset,distinctiveness,boundary,-0.1532,-0.5792,0.2806,0.649079,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) DESCRIPTIVE; clusters with largest selected |m| <= 0.01 (AF 20, M6PM 27); p = Mann-Whitney U; independent cluster-level bootstrap 10000, seed 42"
+sensitivity_margin,cliffs_delta_AF_vs_M6PM_boundary_subset,distinctiveness,boundary,-0.0796,,,,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii)"
+sensitivity_margin,mannwhitney_U_AF_subset,distinctiveness,boundary,248.5,,,0.649079,47.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (ii) U of AF against M6PM (20 x 27)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,coherence,M6PM,-0.1973,,,0.295952,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,actionability,M6PM,-0.1718,,,0.363946,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,distinctiveness,M6PM,0.2278,,,0.225979,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,coherence,AF,0.2434,,,0.195016,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,actionability,AF,-0.0316,,,0.868159,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,distinctiveness,AF,0.5386,,,0.002135,30.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences)"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,coherence,pooled_60,0.0307,,,0.815718,60.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences); pooled over both models: confounded with the model"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,actionability,pooled_60,-0.0813,,,0.536686,60.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences); pooled over both models: confounded with the model"
+sensitivity_margin,spearman_diff_vs_log10_mean_abs_m,distinctiveness,pooled_60,0.3693,,,0.00369,60.0,"SENSITIVITY, specified before rating (author decision D2 of 2026-11-14); (iii) Spearman correlation of the cluster-level difference boundary(r3) − random(r2) with log10(mean |m|); mean |m| as stored at 6 decimals in E12_7_selection_checks.csv; p from scipy (t approximation; ties in the differences); pooled over both models: confounded with the model"

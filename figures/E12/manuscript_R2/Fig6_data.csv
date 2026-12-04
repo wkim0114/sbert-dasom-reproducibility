@@ -1,0 +1,20 @@
+panel,quantity,city,city_label,stat,value,value_recomputed_from_runs,n_runs,source
+left,jaccard,nyc,New York,mean,0.2989,0.29889758285576096,20,outputs/E6_attention_stability.csv
+left,jaccard,nyc,New York,sd,0.202,0.20200332204109567,20,outputs/E6_attention_stability.csv
+left,jaccard,chicago,Chicago,mean,0.3055,0.30553149110683775,20,outputs/E6_attention_stability.csv
+left,jaccard,chicago,Chicago,sd,0.1815,0.1814844231404425,20,outputs/E6_attention_stability.csv
+left,jaccard,la,Los Angeles,mean,0.3046,0.304556882131225,20,outputs/E6_attention_stability.csv
+left,jaccard,la,Los Angeles,sd,0.1763,0.1762796945155173,20,outputs/E6_attention_stability.csv
+centre,pearson,nyc,New York,mean,0.9697,0.9696621991750497,20,outputs/E6_attention_stability.csv
+centre,pearson,nyc,New York,sd,0.0217,0.021717453575979713,20,outputs/E6_attention_stability.csv
+centre,pearson,chicago,Chicago,mean,0.973,0.9730193766919129,20,outputs/E6_attention_stability.csv
+centre,pearson,chicago,Chicago,sd,0.0238,0.023809879914196724,20,outputs/E6_attention_stability.csv
+centre,pearson,la,Los Angeles,mean,0.9667,0.9666651314438898,20,outputs/E6_attention_stability.csv
+centre,pearson,la,Los Angeles,sd,0.0319,0.031866699469961395,20,outputs/E6_attention_stability.csv
+right,entropy,nyc,New York,mean,5.6826,5.682581639289856,20,outputs/E6_attention_stability.csv
+right,entropy,nyc,New York,sd,0.0529,0.05293558558261586,20,outputs/E6_attention_stability.csv
+right,entropy,chicago,Chicago,mean,5.6813,5.681295418739319,20,outputs/E6_attention_stability.csv
+right,entropy,chicago,Chicago,sd,0.0571,0.05707696770684118,20,outputs/E6_attention_stability.csv
+right,entropy,la,Los Angeles,mean,5.6777,5.677691245079041,20,outputs/E6_attention_stability.csv
+right,entropy,la,Los Angeles,sd,0.0651,0.06507633536225033,20,outputs/E6_attention_stability.csv
+right,entropy_uniform_bound,all,all,bound,5.9506,5.950642552587727,20,outputs/E6_attention_stability.csv

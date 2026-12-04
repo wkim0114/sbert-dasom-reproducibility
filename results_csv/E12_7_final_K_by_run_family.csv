@@ -1,0 +1,38 @@
+run_family,model,target_K,n_runs,n_final_K_equal_target,n_final_K_not_target,final_K_min,final_K_max,note
+"E0 primary (seed 42, 3 cities)",M6PM_polarity_merged,10,3,3,0,10,10,
+E3 (20 resample seeds x 3 cities),M6PM,10,60,60,0,10,10,"min pos nodes 40, min neg nodes 43"
+"E5 (merge comparison, 60 runs)",NM,10,60,60,0,10,10,
+"E5 (merge comparison, 60 runs)",PM,10,60,60,0,10,10,
+"E10 (Arm A downstream, 60 runs)",armA_NM,10,60,60,0,10,10,
+"E10 (Arm A downstream, 60 runs)",armA_PM,10,60,60,0,10,10,
+"E10 (Arm A downstream, 60 runs)",m6_NM,10,60,60,0,10,10,
+"E10 (Arm A downstream, 60 runs)",m6_PM,10,60,60,0,10,10,
+"E11 (M10, 60 runs per condition)",M10_km/PM,10,60,60,0,10,10,
+"E11 (M10, 60 runs per condition)",M10_rand/PM,10,60,60,0,10,10,
+E12-1 (raw vs lemma),AF/lemma,10,15,15,0,10,10,
+E12-1 (raw vs lemma),AF/raw,10,15,15,0,10,10,
+E12-1 (raw vs lemma),M10/lemma,10,63,63,0,10,10,
+E12-1 (raw vs lemma),M10/raw,10,63,63,0,10,10,
+E12-1 (raw vs lemma),M6PM/lemma,10,15,15,0,10,10,
+E12-1 (raw vs lemma),M6PM/raw,10,15,15,0,10,10,
+"E12-2 (natural sample, 3-class)",AF/4+2+4,10,15,0,15,8,9,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-2 (natural sample, 3-class)",AF/5+0+5,10,15,15,0,10,10,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-2 (natural sample, 3-class)",M10/4+2+4,10,63,1,62,8,10,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-2 (natural sample, 3-class)",M10/5+0+5,10,63,63,0,10,10,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-2 (natural sample, 3-class)",M6PM/4+2+4,10,15,4,11,8,10,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-2 (natural sample, 3-class)",M6PM/5+0+5,10,15,15,0,10,10,"4+2+4: K = 8, 9 or 10 with 0, 1 or at least 2 nodes labelled neutral (3-star plurality or a tie for the largest count; see C3 and E12_2_neutral_node_summary.csv)"
+"E12-3 (grid x K, all grids)",AF/3+3,6,45,45,0,6,6,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",AF/4+4,8,45,45,0,8,8,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",AF/5+5,10,45,45,0,10,10,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",AF/6+6,12,45,45,0,12,12,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",AF/8+8,16,45,45,0,16,16,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",M10/3+3,6,315,315,0,6,6,"by grid, runs below target: 6x6:0/63, 8x8:0/63, 10x10:0/63, 12x12:0/63, 15x15:0/63"
+"E12-3 (grid x K, all grids)",M10/4+4,8,315,315,0,8,8,"by grid, runs below target: 6x6:0/63, 8x8:0/63, 10x10:0/63, 12x12:0/63, 15x15:0/63"
+"E12-3 (grid x K, all grids)",M10/5+5,10,315,315,0,10,10,"by grid, runs below target: 6x6:0/63, 8x8:0/63, 10x10:0/63, 12x12:0/63, 15x15:0/63"
+"E12-3 (grid x K, all grids)",M10/6+6,12,315,315,0,12,12,"by grid, runs below target: 6x6:0/63, 8x8:0/63, 10x10:0/63, 12x12:0/63, 15x15:0/63"
+"E12-3 (grid x K, all grids)",M10/8+8,16,315,315,0,16,16,"by grid, runs below target: 6x6:0/63, 8x8:0/63, 10x10:0/63, 12x12:0/63, 15x15:0/63"
+"E12-3 (grid x K, all grids)",M6PM/3+3,6,45,45,0,6,6,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",M6PM/4+4,8,45,45,0,8,8,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",M6PM/5+5,10,45,45,0,10,10,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",M6PM/6+6,12,45,45,0,12,12,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"
+"E12-3 (grid x K, all grids)",M6PM/8+8,16,45,45,0,16,16,"by grid, runs below target: 6x6:0/15, 10x10:0/15, 15x15:0/15"

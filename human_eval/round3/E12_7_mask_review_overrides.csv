@@ -1,0 +1,9 @@
+city,row_index,masked_sha256,n_spans,spans,reason
+nyc,1758,7ec056e382f66f0cae2a61f90b73f741fcdeaea4a0dc4f32d425d8c6460a766e,1,113-120,residual personal name(s) found by the independent post-masking review (2026-11-14): N2
+nyc,4479,296716d4f3e513e7837f6fbf73347a5a4912311297131e4d8ea53c490dcd02db,10,160-167;172-178;733-740;995-1001;1222-1229;1857-1864;2663-2670;2752-2759;2761-2767;2772-2779,residual personal name(s) found by the independent post-masking review (2026-11-14): N1
+nyc,16172,e6d33ab11dd72cc3fd61e8b90288b9b521a9ad2214ac9b2e9ce1aa958057caf9,1,51-53,residual personal name(s) found by the independent post-masking review (2026-11-14): N3
+chicago,6922,68d4f9ad224b34f923b18263b9c1036a7b628185c6240f02477ee53c42328f0f,1,0-7,residual personal name(s) found by the independent post-masking review (2026-11-14): C1
+chicago,9856,c81ee99ddac39cee01058ce60c568346e7b745eeec51a701aeecbdbd534a0588,1,0-6,residual personal name(s) found by the independent post-masking review (2026-11-14): C2
+chicago,12551,d19532bdd183887100070e4d3e47043c1fb3c6d7fb636f2a973155d27c6484c5,1,130-135,residual personal name(s) found by the independent post-masking review (2026-11-14): C4
+chicago,16987,47ba36f98f52cca025844bd9b50b38ceeacfbe08e0bf700e088ab2e5551551c9,1,0-6,residual personal name(s) found by the independent post-masking review (2026-11-14): C3
+la,3098,08878a328012b7efffb755513ebd96819f9965af240dd996eea62e605c63c17b,1,11-25,residual personal name(s) found by the independent post-masking review (2026-11-14): L1

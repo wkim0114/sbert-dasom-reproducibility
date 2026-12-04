@@ -1,0 +1,7 @@
+model,seed_system,n,mean,sd,min,max,regression
+AF,"init (fixed E0 sample, E12-3 10x10)",5,4.4,1.14,3,6,
+AF,resample (E3 sets 0-19),20,6.0,1.257,3,8,
+M10,"init (fixed E0 sample, E12-3 10x10)",21,4.238,1.261,2,6,
+M10,resample (E3 sets 0-19),20,4.45,1.146,3,6,"re-fit purity == E11 in 60/60 (re-fit, not archived labels)"
+M6PM,"init (fixed E0 sample, E12-3 10x10)",5,6.2,1.483,4,8,
+M6PM,resample (E3 sets 0-19),20,7.1,0.912,6,9,recomputed == stored E11-f in 20/20

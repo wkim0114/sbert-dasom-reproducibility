@@ -37,8 +37,178 @@
   ],
   "sample": "20,000 per city (10k pos 4-5 star + 10k neg 1-2 star, 3-star excluded)",
   "sentiment_validators": {
-    "primary": "siebert/sentiment-roberta-large-english (local safetensors snapshot; SHA-256 in manuscript)",
-    "aux": "j-hartmann/sentiment-roberta-large-english-3-classes",
+    "primary": "siebert/sentiment-roberta-large-english (local safetensors snapshot; SHA-256 and upstream commit in configs/validator_snapshots.md)",
+    "aux": "j-hartmann/sentiment-roberta-large-english-3-classes (local safetensors snapshot; SHA-256 and upstream commit in configs/validator_snapshots.md)",
     "inference": "transformers pipeline, truncation=True max_length=512, batch 64, fp32"
+  },
+  "second_revision_v1.1.0": {
+    "models": {
+      "M6PM": "proposed model (attention + L2-normalised context vector), polarity-aware merge 5+5",
+      "AF": "same architecture with uniform attention weights (alpha = 1/d) and L2 normalisation",
+      "M10": "KMeans-initialised MiniSom 10x10 on L2-normalised SBERT embeddings (CPU baseline)"
+    },
+    "seed_systems": {
+      "resampling": "E3 resample seeds 0-19 plus the E0 sample (42): main tables, E12-1, E12-2 (E12-2: model-init seeds on the natural sample)",
+      "init": "model-initialisation seeds on the FIXED E0 sample: E12-3 (M10: 42 and 0-19; AF / M6PM: 42, 0, 1, 2, 3)"
+    },
+    "E12_3": {
+      "grids_M10": [
+        6,
+        8,
+        10,
+        12,
+        15
+      ],
+      "grids_AF_M6PM": [
+        6,
+        10,
+        15
+      ],
+      "merge_K": [
+        "3+3",
+        "4+4",
+        "5+5",
+        "6+6",
+        "8+8"
+      ],
+      "universal_theme_threshold_tau": 0.15
+    },
+    "second_round_panel": {
+      "raters": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "items": "30 AF random + 30 M6PM random + 30 M6PM most-separated exemplars",
+      "exemplar_set_naming": "the CSV value set_type = 'boundary' denotes the most-separated exemplars (the 8 cluster members with the smallest signed margin d(x, own centroid) - min d(x, other centroid of the same polarity group)); it does not denote reviews near a cluster boundary; see the erratum and the data dictionary in human_eval/round2/protocol_round2.md",
+      "exemplars_per_item": 8,
+      "bootstrap": {
+        "resamples": 10000,
+        "seed": 42,
+        "unit": "cluster (item)"
+      },
+      "blind_snapshot_sha256": "735b077adc18ad408b1f070bbfb441c1a9ec77287d1e91f35a0e9ed6dd396f75",
+      "key": {
+        "A": "AF",
+        "B": "M6PM"
+      }
+    },
+    "third_round_panel": {
+      "folder": "human_eval/round3",
+      "protocol": "human_eval/round3/protocol_round3.md",
+      "raters": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "same_raters_as_second_round": true,
+      "items": "72 = 30 M6PM boundary + 30 AF boundary + 12 anchors (second-round random-exemplar items shown again with the same keywords and reviews: 6 per model, 2 per city and model; linked by r2_random_item_id)",
+      "boundary_exemplars": "the 8 members of a merged cluster with the smallest |m|, m = d(x, own centroid) - min d(x, other centroid of the same polarity group), cosine distance on unit-normalised SBERT input embeddings; ties by ascending row index; no other filter. In the round-3 files set_type = 'boundary' has this meaning (in the round-2 files the same value denotes the most-separated exemplars)",
+      "exemplars_per_item": 8,
+      "label_candidates": "human_eval/round2/E12_5_label_candidates.csv (the same 20 candidates; pinned by the round-3 design freeze)",
+      "design_freeze": {
+        "file": "human_eval/round3/E12_7_design_freeze.csv",
+        "sha256": "e8f869e8068e36cb06b44941461ee110ede4b2b0671076881ecb71129cc19206",
+        "logged_local_time": "2026-11-15 18:23:07",
+        "pinned_files": 30,
+        "later_refreezes_logged": 0,
+        "session_dates_in_the_session_log": [
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-20"
+        ],
+        "workbooks_registered_local_time": {
+          "first": "2026-11-20 20:05:51",
+          "last": "2026-11-20 20:05:59"
+        },
+        "note": "the freeze was logged before the session dates recorded in the session log and before the workbooks were registered; the session log was written after the sessions (see the protocol, section on sessions and registration). The SHA-256 values are those of the files in the authors' working tree. Released copies that are not byte-identical to a pinned file: the two item tables (review-text columns removed), the round-2 response files (notes column removed) and the scripts (path lines relativised; CRLF instead of LF line endings; in 36_e12_5_exemplars.py also comment and docstring examples removed, no executable statement changed). The four distributed workbooks are pinned but not released"
+      },
+      "blind_snapshot": {
+        "file": "human_eval/round3/E12_7_panel_stats_blind.csv",
+        "sha256": "0923f312a38a6370877b73428343cbaae20d50926ab252b3d89b6a073ed6fd91",
+        "rows": 133,
+        "note": "code-level results (P / Q), stored and hashed before the key was read"
+      },
+      "key_read_local_time": "2026-11-20 20:18:28",
+      "key": {
+        "P": "AF",
+        "Q": "M6PM"
+      },
+      "registered_table": {
+        "file": "human_eval/round3/E12_7_panel_stats.csv",
+        "rows": 234,
+        "script": "scripts/61_e12_7_panel_aggregate.py",
+        "composition": {
+          "rows_of_the_blind_snapshot": 133,
+          "section_unblinded": 59,
+          "section_sensitivity_margin": 42,
+          "note": "the rows of the blind snapshot hold the same values in both files; the column n is written as integer text in the snapshot and as decimal text in the final table"
+        },
+        "note": "the analysis specified before the first session: primary contrast boundary (round 3) minus random (round 2) paired by cluster, session shift on the 12 anchors, shift-corrected contrast (exploratory), model comparison on boundary items (descriptive), presentation-order model, and the three boundary-proximity sensitivity analyses (section sensitivity_margin)"
+      },
+      "post_hoc_tables": {
+        "files": [
+          "human_eval/round3/E12_7_stage2_agreement.csv",
+          "human_eval/round3/E12_7_stage2_rater_sensitivity.csv",
+          "human_eval/round3/E12_7_stage2_duplicate_reviews.csv",
+          "human_eval/round3/E12_7_stage2_item_notes.csv",
+          "human_eval/round3/E12_7_stage2_session_facts.csv"
+        ],
+        "script": "scripts/64_e12_7_stage2_descriptives.py",
+        "note": "computed after the key had been read; not part of the analysis specified before the first session; every row carries the label POST_HOC"
+      },
+      "bootstrap": {
+        "resamples": 10000,
+        "seed": 42
+      },
+      "times": "local time (KST), as written in the run log of the working tree"
+    },
+    "universal_theme_rules": {
+      "one_to_one_rule": "top-15 c-TF-IDF keywords; within a polarity group the NYC clusters are taken in descending size and each takes the best not-yet-used Chicago cluster and the best not-yet-used LA cluster; universal iff both Jaccard values >= tau",
+      "best_match_rule": "top-10 c-TF-IDF keywords; every NYC cluster takes its best Chicago and its best LA cluster of the same polarity group, partners may be reused; universal iff both Jaccard values >= tau",
+      "tau": 0.15,
+      "document": "results_csv/UNIVERSAL_THEMES.md",
+      "tables": [
+        "results_csv/E12_7_C6_universal_by_run.csv",
+        "results_csv/E12_7_C6_universal_summary.csv",
+        "results_csv/E12_7_C6_regression.csv",
+        "results_csv/E12_7_C6_tie_resolutions.csv"
+      ],
+      "script": "scripts/63_e12_7_c6_theme_definitions.py"
+    },
+    "manuscript_figures": {
+      "folder": "figures/E12/manuscript_R2",
+      "script": "scripts/66_manuscript_figures_r2.py",
+      "figures": "Fig. 2-7 of the second revised manuscript",
+      "files": [
+        "Fig2_architecture.pdf",
+        "Fig2_architecture.png",
+        "Fig3_data.csv",
+        "Fig3_model_comparison.pdf",
+        "Fig3_model_comparison.png",
+        "Fig4_data.csv",
+        "Fig4_som_maps.pdf",
+        "Fig4_som_maps.png",
+        "Fig5_data.csv",
+        "Fig5_nyc_ctfidf_keywords.pdf",
+        "Fig5_nyc_ctfidf_keywords.png",
+        "Fig6_attention_stability.pdf",
+        "Fig6_attention_stability.png",
+        "Fig6_data.csv",
+        "Fig7_cross_city_matching.pdf",
+        "Fig7_cross_city_matching.png",
+        "Fig7_data.csv"
+      ],
+      "note": "PNG at 300 dpi and PDF (vector, text kept as text; in Fig. 4 the heat-map cells and the colour bar are embedded 600-dpi images); Fig<N>_data.csv holds the plotted values of Fig. 3-7 (Fig. 2 is a drawing without data); the script also writes TIFF and SVG files, which are not part of the release",
+      "licence": "the PNG and PDF image files are the figures of the associated article: (c) the authors, not covered by the MIT License of the release, provided for reference only (see figures/E12/manuscript_R2/LICENSE_NOTE.md); the data files and the script are covered by the MIT License"
+    },
+    "verification_gate": {
+      "script": "scripts/14_collect_and_verify.py --strict",
+      "checks": 248,
+      "failed": 0
+    }
   }
 }

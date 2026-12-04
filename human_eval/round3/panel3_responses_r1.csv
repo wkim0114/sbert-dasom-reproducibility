@@ -1,0 +1,73 @@
+item_id,rater,theme_label,coherence,actionability,distinctiveness,order_index
+97125831,r1,Dirtiness & Room Condition,3,4,2,1
+91887463,r1,Front Desk Service Problems,3,4,3,2
+87903455,r1,Billing / Fees / Charges,4,5,4,3
+76896173,r1,Bed & Room Comfort,5,4,4,4
+77492401,r1,Overall Charm & Experience,2,2,2,5
+46125749,r1,Overall Charm & Experience,3,3,2,6
+56276819,r1,Overall Charm & Experience,3,2,2,7
+64335343,r1,Location & Accessibility,3,3,3,8
+89397156,r1,Staff Friendliness & Service,4,4,3,9
+41518899,r1,Water / Heating / Utility Failures,3,4,4,10
+71902990,r1,Bed & Room Comfort,4,4,4,11
+62819740,r1,Poor Value / Overpriced,3,4,3,12
+47481637,r1,Overall Charm & Experience,2,2,2,13
+28981329,r1,Water / Heating / Utility Failures,5,5,4,14
+71166300,r1,Water / Heating / Utility Failures,3,4,3,15
+80037914,r1,Staff Friendliness & Service,3,3,2,16
+76716643,r1,Overall Charm & Experience,2,2,2,17
+20106754,r1,Overall Charm & Experience,3,2,2,18
+96427635,r1,Noise & Elevator Issues,4,5,4,19
+63788493,r1,Front Desk Service Problems,4,5,3,20
+73374874,r1,Bed & Room Comfort,5,3,4,21
+60165180,r1,Bed Bugs / Pests,5,5,5,22
+43985466,r1,Airport / Parking Convenience,4,5,4,23
+55169876,r1,Location & Accessibility,3,3,2,24
+29262821,r1,View / Rooftop / Bar,4,3,4,25
+38920707,r1,Bed & Room Comfort,4,4,3,26
+16255932,r1,Staff Friendliness & Service,3,3,2,27
+45050341,r1,Airport / Parking Convenience,3,4,3,28
+70272887,r1,Poor Value / Overpriced,4,3,4,29
+83409567,r1,Noise & Elevator Issues,4,4,4,30
+70822000,r1,Water / Heating / Utility Failures,4,5,4,31
+54749027,r1,Noise & Elevator Issues,3,4,3,32
+82032053,r1,Mixed / General Complaints,2,3,2,33
+22550479,r1,Cleanliness & Comfort,4,3,2,34
+40392116,r1,Water / Heating / Utility Failures,5,5,5,35
+65460781,r1,Staff Friendliness & Service,5,5,5,36
+10880641,r1,Front Desk Service Problems,4,4,3,37
+38051654,r1,Mixed / General Complaints,2,4,2,38
+37285968,r1,Front Desk Service Problems,4,5,3,39
+70983079,r1,Cleanliness & Comfort,4,3,2,40
+10735091,r1,Poor Value / Overpriced,3,3,3,41
+89766164,r1,Bed & Room Comfort,5,3,4,42
+60679046,r1,Dirtiness & Room Condition,3,4,3,43
+41850457,r1,Staff Friendliness & Service,4,3,2,44
+29326828,r1,Dirtiness & Room Condition,3,4,2,45
+72771543,r1,Front Desk Service Problems,3,4,3,46
+31893240,r1,Mixed / General Complaints,2,4,2,47
+99459505,r1,Bed & Room Comfort,3,3,2,48
+53586513,r1,Front Desk Service Problems,3,4,3,49
+79853043,r1,Staff Friendliness & Service,4,3,3,50
+95266730,r1,Mixed / General Complaints,2,4,2,51
+38933173,r1,Overall Charm & Experience,3,2,2,52
+27498727,r1,Cleanliness & Comfort,4,2,2,53
+97986838,r1,Water / Heating / Utility Failures,2,4,3,54
+45139203,r1,Bed & Room Comfort,5,5,4,55
+20810371,r1,Poor Value / Overpriced,2,3,2,56
+91587802,r1,Bed Bugs / Pests,5,5,5,57
+43513369,r1,Breakfast & Food,4,3,4,58
+18367242,r1,Staff Friendliness & Service,4,4,3,59
+87587860,r1,Airport / Parking Convenience,4,5,4,60
+36993868,r1,Billing / Fees / Charges,2,4,3,61
+16226264,r1,Dirtiness & Room Condition,3,5,3,62
+21746469,r1,Dirtiness & Room Condition,4,5,2,63
+84749998,r1,View / Rooftop / Bar,5,3,5,64
+64938058,r1,Parking Fees & Costs,3,4,3,65
+47838347,r1,Bed & Room Comfort,5,3,4,66
+84285926,r1,Dirtiness & Room Condition,3,4,2,67
+50611209,r1,Location & Accessibility,4,3,3,68
+59746481,r1,Mixed / General Complaints,1,3,2,69
+38577400,r1,Staff Friendliness & Service,3,4,2,70
+64150954,r1,Staff Friendliness & Service,4,4,3,71
+47182143,r1,Overall Charm & Experience,4,2,3,72

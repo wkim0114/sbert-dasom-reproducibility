@@ -1,0 +1,7 @@
+city,seed,condition,stage,purity,SI,DBI,CHI,n_clusters,active_nodes,max_node_pct,collapsed,mixed_clusters_10pct,mixed_review_share_10pct,mixed_clusters_25pct,mixed_review_share_25pct,topographic_error,trustworthiness,continuity,fit_sec
+nyc,42,M10_km,stage1,0.8372,0.0157,4.2819,65.18,100,100.0,2.69,False,66,0.6136,29,0.2492,0.5908,0.8839,0.7925,13.7
+nyc,42,M10_km,PM,0.8372,0.0374,4.2881,151.67,10,,,,9,0.992,2,0.0354,,,,
+chicago,42,M10_km,stage1,0.8292,0.0199,4.3834,62.96,100,100.0,3.13,False,66,0.589,33,0.2918,0.6611,0.889,0.7557,12.8
+chicago,42,M10_km,PM,0.8292,0.0273,4.2116,122.27,10,,,,10,1.0,6,0.0621,,,,
+la,42,M10_km,stage1,0.826,0.0203,4.3801,63.96,100,100.0,2.55,False,65,0.5943,30,0.2647,0.6146,0.9005,0.7753,12.1
+la,42,M10_km,PM,0.826,0.0242,4.2969,115.68,10,,,,10,1.0,6,0.0546,,,,

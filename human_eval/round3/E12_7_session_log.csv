@@ -1,0 +1,5 @@
+﻿rater,date,start_time,end_time,mode,supervisor,same_person_as_round2,round2_materials_closed,round2_results_known_to_rater,notes
+r1,2026-11-16,11:30,12:30,대면,S1,yes,yes,no,"values dictated by the corresponding author on 2026-11-20 and entered by Claude Code; workbook registered on 2026-11-20, after the session"
+r2,2026-11-17,17:00,18:00,대면,S1,yes,yes,no,"values dictated by the corresponding author on 2026-11-20 and entered by Claude Code; workbook registered on 2026-11-20, after the session"
+r3,2026-11-20,16:30,17:30,대면,S1,yes,yes,no,"values dictated by the corresponding author on 2026-11-20 and entered by Claude Code; workbook registered on 2026-11-20, after the session"
+r4,2026-11-18,17:00,18:00,대면,S1,yes,yes,no,"values dictated by the corresponding author on 2026-11-20 and entered by Claude Code; workbook registered on 2026-11-20, after the session"

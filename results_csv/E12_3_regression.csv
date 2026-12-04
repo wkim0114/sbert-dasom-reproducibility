@@ -1,0 +1,7 @@
+model,city,grid,seed,new_pm_purity,archived_pm_purity,delta,abs_delta_gt_0.01,archived_source,ari_node_vs_archived,ari_merged_vs_archived,label_flip_share_node
+M6PM,nyc,10,42,0.8068,0.8123,-0.0055,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.2932,0.3435,0.999
+M6PM,chicago,10,42,0.7933,0.7864,0.0069,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.1941,0.472,0.9931
+M6PM,la,10,42,0.7937,0.7932,0.0005,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.2533,0.3048,0.9962
+AF,nyc,10,42,0.8373,0.8366,0.0007,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.6522,0.5865,0.3021
+AF,chicago,10,42,0.836,0.838,-0.002,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.5683,0.7027,0.6573
+AF,la,10,42,0.8268,0.826,0.0008,False,E12_1_metrics.csv lemma arm seed42 (E0 primary / U3 AF),0.9011,0.9189,0.0531

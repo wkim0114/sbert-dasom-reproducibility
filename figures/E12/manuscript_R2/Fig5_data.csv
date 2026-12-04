@@ -1,0 +1,81 @@
+panel,cluster,polarity,theme,size,rank,keyword,score,source
+C1,1,positive,Location–staff satisfaction,2816,1,location,0.13525,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,2,staff,0.05245,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,3,clean,0.04999,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,4,excellent,0.04731,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,5,friendly,0.04274,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,6,view,0.03897,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,7,locate,0.03596,E7_nyc_ctfidf_scores.csv
+C1,1,positive,Location–staff satisfaction,2816,8,close,0.03324,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,1,breakfast,0.04477,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,2,location,0.04064,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,3,staff,0.03287,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,4,small,0.0316,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,5,clean,0.03137,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,6,food,0.02866,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,7,view,0.02766,E7_nyc_ctfidf_scores.csv
+C2,2,positive,Food & breakfast,3135,8,price,0.0276,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,1,staff,0.09245,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,2,clean,0.08246,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,3,bed,0.06994,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,4,friendly,0.05274,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,5,comfortable,0.05153,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,6,service,0.04236,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,7,helpful,0.03657,E7_nyc_ctfidf_scores.csv
+C3,3,positive,Staff warmth & comfort,1737,8,small,0.03378,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,1,love,0.06357,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,2,beautiful,0.04664,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,3,small,0.03685,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,4,fun,0.03195,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,5,star,0.0319,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,6,old,0.0308,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,7,amazing,0.03029,E7_nyc_ctfidf_scores.csv
+C4,4,positive,Affective boutique praise,844,8,excellent,0.02822,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,1,rooftop,0.2114,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,2,view,0.18796,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,3,bar,0.17545,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,4,rooftop bar,0.13678,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,5,roof,0.07171,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,6,amazing,0.05175,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,7,view rooftop,0.03684,E7_nyc_ctfidf_scores.csv
+C5,5,positive,Rooftop & views,404,8,beautiful,0.03639,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,1,star,0.09471,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,2,price,0.07194,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,3,service,0.05273,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,4,dirty,0.03298,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,5,money,0.02947,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,6,clean,0.02513,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,7,small,0.02507,E7_nyc_ctfidf_scores.csv
+C6,6,negative,Value-for-money complaints,381,8,give,0.02361,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,1,elevator,0.13714,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,2,wait,0.04938,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,3,floor,0.03877,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,4,noise,0.03451,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,5,minute,0.03304,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,6,work,0.02734,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,7,noisy,0.02731,E7_nyc_ctfidf_scores.csv
+C7,7,negative,Infrastructure & noise,821,8,location,0.02626,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,1,charge,0.06594,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,2,card,0.03461,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,3,fee,0.03177,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,4,pay,0.03069,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,5,reservation,0.02877,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,6,tell,0.02807,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,7,service,0.02621,E7_nyc_ctfidf_scores.csv
+C8,8,negative,Billing disputes,1813,8,cancel,0.02498,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,1,bug,0.04572,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,2,bed,0.04111,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,3,bed bug,0.03946,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,4,location,0.02658,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,5,bite,0.02608,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,6,door,0.02453,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,7,service,0.02291,E7_nyc_ctfidf_scores.csv
+C9,9,negative,Pests & hygiene,688,8,staff,0.0228,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,1,desk,0.02342,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,2,service,0.02273,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,3,tell,0.02088,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,4,staff,0.02046,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,5,ask,0.02042,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,6,bed,0.01854,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,7,say,0.0184,E7_nyc_ctfidf_scores.csv
+C10,10,negative,Front-desk service,5532,8,bathroom,0.01821,E7_nyc_ctfidf_scores.csv

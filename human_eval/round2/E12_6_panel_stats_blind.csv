@@ -1,0 +1,118 @@
+section,metric,scale,scope,value,ci_lo,ci_hi,p,n,note
+descriptives,item_mean_mean,coherence,A/random,3.6917,,,,30,
+descriptives,item_mean_sd,coherence,A/random,0.8577,,,,30,
+descriptives,rating_mean,coherence,A/random,3.6917,,,,120,
+descriptives,rating_sd,coherence,A/random,1.1287,,,,120,
+descriptives,item_mean_mean,actionability,A/random,3.6833,,,,30,
+descriptives,item_mean_sd,actionability,A/random,0.9736,,,,30,
+descriptives,rating_mean,actionability,A/random,3.6833,,,,120,
+descriptives,rating_sd,actionability,A/random,1.2366,,,,120,
+descriptives,item_mean_mean,distinctiveness,A/random,3.6333,,,,30,
+descriptives,item_mean_sd,distinctiveness,A/random,0.8802,,,,30,
+descriptives,rating_mean,distinctiveness,A/random,3.6333,,,,120,
+descriptives,rating_sd,distinctiveness,A/random,1.1518,,,,120,
+descriptives,item_mean_mean,coherence,B/boundary,3.925,,,,30,
+descriptives,item_mean_sd,coherence,B/boundary,1.225,,,,30,
+descriptives,rating_mean,coherence,B/boundary,3.925,,,,120,
+descriptives,rating_sd,coherence,B/boundary,1.3294,,,,120,
+descriptives,item_mean_mean,actionability,B/boundary,3.4583,,,,30,
+descriptives,item_mean_sd,actionability,B/boundary,1.1163,,,,30,
+descriptives,rating_mean,actionability,B/boundary,3.4583,,,,120,
+descriptives,rating_sd,actionability,B/boundary,1.3022,,,,120,
+descriptives,item_mean_mean,distinctiveness,B/boundary,3.575,,,,30,
+descriptives,item_mean_sd,distinctiveness,B/boundary,1.1028,,,,30,
+descriptives,rating_mean,distinctiveness,B/boundary,3.575,,,,120,
+descriptives,rating_sd,distinctiveness,B/boundary,1.1858,,,,120,
+descriptives,item_mean_mean,coherence,B/random,3.1417,,,,30,
+descriptives,item_mean_sd,coherence,B/random,0.9885,,,,30,
+descriptives,rating_mean,coherence,B/random,3.1417,,,,120,
+descriptives,rating_sd,coherence,B/random,1.2589,,,,120,
+descriptives,item_mean_mean,actionability,B/random,3.6167,,,,30,
+descriptives,item_mean_sd,actionability,B/random,0.8375,,,,30,
+descriptives,rating_mean,actionability,B/random,3.6167,,,,120,
+descriptives,rating_sd,actionability,B/random,1.1463,,,,120,
+descriptives,item_mean_mean,distinctiveness,B/random,3.2,,,,30,
+descriptives,item_mean_sd,distinctiveness,B/random,0.9613,,,,30,
+descriptives,rating_mean,distinctiveness,B/random,3.2,,,,120,
+descriptives,rating_sd,distinctiveness,B/random,1.1994,,,,120,
+descriptives,rater_mean,coherence,r1,4.0778,,,,90,
+descriptives,rater_mean,actionability,r1,3.6778,,,,90,
+descriptives,rater_mean,distinctiveness,r1,3.4333,,,,90,
+descriptives,rater_mean,coherence,r2,3.5222,,,,90,
+descriptives,rater_mean,actionability,r2,4.0556,,,,90,
+descriptives,rater_mean,distinctiveness,r2,3.3222,,,,90,
+descriptives,rater_mean,coherence,r3,3.1889,,,,90,
+descriptives,rater_mean,actionability,r3,2.9778,,,,90,
+descriptives,rater_mean,distinctiveness,r3,3.5667,,,,90,
+descriptives,rater_mean,coherence,r4,3.5556,,,,90,
+descriptives,rater_mean,actionability,r4,3.6333,,,,90,
+descriptives,rater_mean,distinctiveness,r4,3.5556,,,,90,
+agreement,ICC2k,coherence,all_90,0.8615,0.79,0.91,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,coherence,all_90,0.6086,0.48,0.72,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,coherence,random,0.7946,0.68,0.87,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,coherence,random,0.4917,0.34,0.63,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,coherence,boundary,0.9339,0.87,0.97,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,coherence,boundary,0.7793,0.63,0.88,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,actionability,all_90,0.8111,0.7,0.88,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,actionability,all_90,0.5177,0.36,0.65,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,actionability,random,0.7627,0.62,0.86,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,actionability,random,0.4455,0.29,0.6,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,actionability,boundary,0.8771,0.75,0.94,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,actionability,boundary,0.6407,0.43,0.8,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,distinctiveness,all_90,0.8518,0.79,0.9,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,distinctiveness,all_90,0.5897,0.49,0.68,0.0,90,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,distinctiveness,random,0.7925,0.69,0.87,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,distinctiveness,random,0.4885,0.36,0.62,0.0,60,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,ICC2k,distinctiveness,boundary,0.9402,0.9,0.97,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,k); CI95 reported by pingouin at 2 dp)"
+agreement,ICC21,distinctiveness,boundary,0.7972,0.68,0.89,0.0,30,"two-way random, absolute agreement (pingouin label ICC(A,1); CI95 reported by pingouin at 2 dp)"
+agreement,fleiss_kappa_theme_label,,all_90,0.7609,,,,90,20 distinct labels
+agreement,majority_label_share_ge3of4,,all_90,0.9111,,,,90,
+agreement,unanimous_label_share,,all_90,0.6,,,,90,
+agreement,fleiss_kappa_theme_label,,random,0.7457,,,,60,19 distinct labels
+agreement,majority_label_share_ge3of4,,random,0.9,,,,60,
+agreement,unanimous_label_share,,random,0.5833,,,,60,
+agreement,fleiss_kappa_theme_label,,boundary,0.7881,,,,30,18 distinct labels
+agreement,majority_label_share_ge3of4,,boundary,0.9333,,,,30,
+agreement,unanimous_label_share,,boundary,0.6333,,,,30,
+main_random,mean,coherence,A,3.6917,3.3917,3.9917,,30,
+main_random,mean,coherence,B,3.1417,2.7917,3.4917,,30,
+main_random,diff_A_minus_B,coherence,A-B,0.55,0.0917,1.0167,,60,"cluster-level bootstrap 10000 resamples, seed 42"
+main_random,mannwhitney_U,coherence,A-B,595.5,,,0.031314,60,
+main_random,cliffs_delta_A_vs_B,coherence,A-B,0.3233,,,,60,
+main_random,mean,actionability,A,3.6833,3.3333,4.0167,,30,
+main_random,mean,actionability,B,3.6167,3.3167,3.9083,,30,
+main_random,diff_A_minus_B,actionability,A-B,0.0667,-0.3917,0.5167,,60,"cluster-level bootstrap 10000 resamples, seed 42"
+main_random,mannwhitney_U,actionability,A-B,478.0,,,0.682885,60,
+main_random,cliffs_delta_A_vs_B,actionability,A-B,0.0622,,,,60,
+main_random,mean,distinctiveness,A,3.6333,3.3083,3.9333,,30,
+main_random,mean,distinctiveness,B,3.2,2.8583,3.5417,,30,
+main_random,diff_A_minus_B,distinctiveness,A-B,0.4333,-0.025,0.8833,,60,"cluster-level bootstrap 10000 resamples, seed 42"
+main_random,mannwhitney_U,distinctiveness,A-B,575.0,,,0.064195,60,
+main_random,cliffs_delta_A_vs_B,distinctiveness,A-B,0.2778,,,,60,
+exemplar_effect,random_minus_boundary_mean,coherence,B,-0.7833,-1.1167,-0.4583,,30,paired bootstrap CI; 30 same-cluster pairs
+exemplar_effect,d_z,coherence,B,-0.8507,,,,30,
+exemplar_effect,wilcoxon_W,coherence,B,40.5,,,0.000205,28,"zero_method=wilcox; n_zero=2, n_eff=28"
+exemplar_effect,wilcoxon_W_pratt,coherence,B,50.5,,,0.000196,30,"zero_method=pratt (zeros kept), robustness"
+exemplar_effect,random_minus_boundary_mean,actionability,B,0.1583,-0.1167,0.4333,,30,paired bootstrap CI; 30 same-cluster pairs
+exemplar_effect,d_z,actionability,B,0.2013,,,,30,
+exemplar_effect,wilcoxon_W,actionability,B,121.5,,,0.267553,25,"zero_method=wilcox; n_zero=5, n_eff=25"
+exemplar_effect,wilcoxon_W_pratt,actionability,B,166.5,,,0.22616,30,"zero_method=pratt (zeros kept), robustness"
+exemplar_effect,random_minus_boundary_mean,distinctiveness,B,-0.375,-0.625,-0.1417,,30,paired bootstrap CI; 30 same-cluster pairs
+exemplar_effect,d_z,distinctiveness,B,-0.5477,,,,30,
+exemplar_effect,wilcoxon_W,distinctiveness,B,54.5,,,0.00608,24,"zero_method=wilcox; n_zero=6, n_eff=24"
+exemplar_effect,wilcoxon_W_pratt,distinctiveness,B,96.5,,,0.00929,30,"zero_method=pratt (zeros kept), robustness"
+order,mixedlm_slope_order_index_raw,coherence,all,0.0002,-0.0048,0.0051,0.947508,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_adjusted_for_set_type,coherence,all,0.0002,-0.0047,0.005,0.946576,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_crossed_rater_item,coherence,all,-0.0008,-0.0039,0.0022,0.595043,360,"PRIMARY: crossed random intercepts (rater, item) + C(set_type); converged=True"
+order,last45_minus_first45_mean,coherence,all,-0.0167,,,,4,"per-rater means, ALL items (confounded with block composition: r1/r3 last45 = 15 random + 30 boundary; r2/r4 mirrored); r1:+0.467, r2:-0.556, r3:+0.467, r4:-0.444"
+order,last45_minus_first45_mean_random_only,coherence,random,0.1444,,,,4,"per-rater means on random items only; r1:+0.556, r2:-0.156, r3:+0.311, r4:-0.133"
+order,mixedlm_slope_order_index_raw,actionability,all,0.0003,-0.0043,0.005,0.893454,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_adjusted_for_set_type,actionability,all,0.0003,-0.0043,0.005,0.893285,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_crossed_rater_item,actionability,all,-0.0005,-0.0037,0.0026,0.732531,360,"PRIMARY: crossed random intercepts (rater, item) + C(set_type); converged=True"
+order,last45_minus_first45_mean,actionability,all,0.05,,,,4,"per-rater means, ALL items (confounded with block composition: r1/r3 last45 = 15 random + 30 boundary; r2/r4 mirrored); r1:-0.022, r2:+0.289, r3:-0.044, r4:-0.022"
+order,last45_minus_first45_mean_random_only,actionability,random,0.1,,,,4,"per-rater means on random items only; r1:+0.111, r2:+0.133, r3:+0.267, r4:-0.111"
+order,mixedlm_slope_order_index_raw,distinctiveness,all,0.0017,-0.003,0.0064,0.481222,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_adjusted_for_set_type,distinctiveness,all,0.0017,-0.003,0.0064,0.480964,360,random intercept per rater; converged=True; order_index is aliased with block within rater
+order,mixedlm_slope_order_index_crossed_rater_item,distinctiveness,all,0.001,-0.0022,0.0042,0.534045,360,"PRIMARY: crossed random intercepts (rater, item) + C(set_type); converged=True"
+order,last45_minus_first45_mean,distinctiveness,all,0.0278,,,,4,"per-rater means, ALL items (confounded with block composition: r1/r3 last45 = 15 random + 30 boundary; r2/r4 mirrored); r1:+0.200, r2:-0.244, r3:+0.378, r4:-0.222"
+order,last45_minus_first45_mean_random_only,distinctiveness,random,0.1333,,,,4,"per-rater means on random items only; r1:+0.467, r2:-0.133, r3:+0.422, r4:-0.222"

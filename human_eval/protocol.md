@@ -2,13 +2,16 @@
 
 ## Panel & collection
 - Raters: 4-person panel = 1 external hotel-management professor (domain expert) + 3 raters who are
-  not authors (anonymous ids hotel_prof, ext1-3). 6 workbooks were returned in total; panel selection
+  not authors (anonymous ids hotel_prof, ext1-3). 6 workbooks were completed in total; panel selection
   was content-blind and independence-first, fixed before agreement was computed (scripts/19).
-- Mode: **remote, file-based, individual** — each rater received a separate protected Excel workbook
-  (instructions + rating sheet + representative-review cards) and returned it independently; raters
-  were instructed not to confer (independence stated in the workbook instructions sheet).
-  There were NO joint/face-to-face sessions.
-- Rating window (file timestamps of returned workbooks): 2026-08-01 .. 2026-08-24.
+- Mode: **separate, individually scheduled and supervised sessions, with no communication among raters** —
+  each rater completed a separate protected Excel workbook (instructions + rating sheet +
+  representative-review cards); raters were instructed not to confer (independence stated in the
+  workbook instructions sheet).
+  [Corrected in release v1.1.0. The v1.0.0 text read 'remote, file-based, individual ... There were NO
+  joint/face-to-face sessions'; that wording had been inferred from file records when this note was
+  generated and was wrong. The mode stated here was confirmed by the corresponding author on 2026-11-13.]
+- Rating window (last-saved timestamps of the completed workbooks): 2026-08-01 .. 2026-08-24.
 
 ## Materials & presentation
 - Items: 30 clusters (3 cities x K=10, primary seed-42 M6-PM), each presented as top-15 c-TF-IDF

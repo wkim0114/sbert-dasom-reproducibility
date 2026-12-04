@@ -1,0 +1,10 @@
+record,top_n,polarity,partner_city,step,nyc_cl,tied_partners,code_takes,J,prior_assignments_in_chain,on_code_path,resolution_id,is_code_resolution,tie_choices,match_chicago,match_la,n_universal_tau_0.10,universal_nyc_ids_tau_0.10,n_universal_tau_0.15,universal_nyc_ids_tau_0.15,n_universal_tau_0.20,universal_nyc_ids_tau_0.20,n_universal_tau_0.25,universal_nyc_ids_tau_0.25
+tie,10,negative,chicago,3,7,6|8|10,6,0.0,NYC10->9; NYC8->7,True,,,,,,,,,,,,,
+resolution,10,,,,,,,,,,1,True,negative/chicago: NYC7->6 (tied 6|8|10),2>3|1>2|3>5|4>1|5>4|10>9|8>7|7>6|9>8|6>10,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,7,"1,2,3,4,8,9,10",7,"1,2,3,4,8,9,10",5,"1,2,3,9,10",5,"1,2,3,9,10"
+resolution,10,,,,,,,,,,2,False,negative/chicago: NYC7->8 (tied 6|8|10),2>3|1>2|3>5|4>1|5>4|10>9|8>7|7>8|9>6|6>10,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,6,"1,2,3,4,8,10",6,"1,2,3,4,8,10",4,"1,2,3,10",4,"1,2,3,10"
+resolution,10,,,,,,,,,,3,False,negative/chicago: NYC7->10 (tied 6|8|10),2>3|1>2|3>5|4>1|5>4|10>9|8>7|7>10|9>8|6>6,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,7,"1,2,3,4,8,9,10",7,"1,2,3,4,8,9,10",5,"1,2,3,9,10",5,"1,2,3,9,10"
+tie,15,negative,chicago,1,10,7|9,7,0.428571,,True,,,,,,,,,,,,,
+tie,15,negative,chicago,2,8,6|9,6,0.034483,NYC10->7,True,,,,,,,,,,,,,
+resolution,15,,,,,,,,,,1,True,negative/chicago: NYC10->7 (tied 7|9); negative/chicago: NYC8->6 (tied 6|9),2>3|1>5|3>4|4>1|5>2|10>7|8>6|7>9|9>8|6>10,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,7,"1,2,3,4,7,9,10",7,"1,2,3,4,7,9,10",7,"1,2,3,4,7,9,10",6,"1,2,3,4,7,10"
+resolution,15,,,,,,,,,,2,False,negative/chicago: NYC10->7 (tied 7|9); negative/chicago: NYC8->9 (tied 6|9),2>3|1>5|3>4|4>1|5>2|10>7|8>9|7>8|9>6|6>10,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,6,"1,2,3,4,9,10",5,"1,2,3,4,10",5,"1,2,3,4,10",5,"1,2,3,4,10"
+resolution,15,,,,,,,,,,3,False,negative/chicago: NYC10->9 (tied 7|9),2>3|1>5|3>4|4>1|5>2|10>9|8>7|7>8|9>6|6>10,2>3|1>1|3>2|4>5|5>4|10>9|8>7|7>8|9>10|6>6,7,"1,2,3,4,8,9,10",6,"1,2,3,4,8,10",6,"1,2,3,4,8,10",5,"1,2,3,4,10"

@@ -1,0 +1,901 @@
+city,city_label,i,j,node_id,panel,quantity,value,value_exact,printed,colour
+nyc,New York,0,0,0,Stage 1 (positive ratio),n_reviews,172.0,172.0,172,#2aa054
+nyc,New York,0,0,0,Stage 1 (positive ratio),share_positive,0.8779,0.877906976744186,,#2aa054
+nyc,New York,0,0,0,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,0,1,1,Stage 1 (positive ratio),n_reviews,145.0,145.0,145,#0e8245
+nyc,New York,0,1,1,Stage 1 (positive ratio),share_positive,0.9448,0.9448275862068966,,#0e8245
+nyc,New York,0,1,1,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,0,2,2,Stage 1 (positive ratio),n_reviews,553.0,553.0,553,#5db961
+nyc,New York,0,2,2,Stage 1 (positive ratio),share_positive,0.8101,0.810126582278481,,#5db961
+nyc,New York,0,2,2,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,0,3,3,Stage 1 (positive ratio),n_reviews,271.0,271.0,271,#0a7b41
+nyc,New York,0,3,3,Stage 1 (positive ratio),share_positive,0.9594,0.959409594095941,,#0a7b41
+nyc,New York,0,3,3,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,0,4,4,Stage 1 (positive ratio),n_reviews,189.0,189.0,189,#219c52
+nyc,New York,0,4,4,Stage 1 (positive ratio),share_positive,0.8889,0.8888888888888888,,#219c52
+nyc,New York,0,4,4,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,0,5,5,Stage 1 (positive ratio),n_reviews,313.0,313.0,313,#96d268
+nyc,New York,0,5,5,Stage 1 (positive ratio),share_positive,0.7252,0.7252396166134185,,#96d268
+nyc,New York,0,5,5,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,0,6,6,Stage 1 (positive ratio),n_reviews,134.0,134.0,134,#bbe278
+nyc,New York,0,6,6,Stage 1 (positive ratio),share_positive,0.6567,0.6567164179104478,,#bbe278
+nyc,New York,0,6,6,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,0,7,7,Stage 1 (positive ratio),n_reviews,295.0,295.0,295,#fff0a6
+nyc,New York,0,7,7,Stage 1 (positive ratio),share_positive,0.4508,0.45084745762711864,,#fff0a6
+nyc,New York,0,7,7,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+nyc,New York,0,8,8,Stage 1 (positive ratio),n_reviews,166.0,166.0,166,#c1e57b
+nyc,New York,0,8,8,Stage 1 (positive ratio),share_positive,0.6446,0.6445783132530121,,#c1e57b
+nyc,New York,0,8,8,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,0,9,9,Stage 1 (positive ratio),n_reviews,90.0,90.0,90,#fff5ae
+nyc,New York,0,9,9,Stage 1 (positive ratio),share_positive,0.4667,0.4666666666666667,,#fff5ae
+nyc,New York,0,9,9,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+nyc,New York,1,0,10,Stage 1 (positive ratio),n_reviews,124.0,124.0,124,#0c7f43
+nyc,New York,1,0,10,Stage 1 (positive ratio),share_positive,0.9516,0.9516129032258065,,#0c7f43
+nyc,New York,1,0,10,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,1,1,11,Stage 1 (positive ratio),n_reviews,90.0,90.0,90,#0b7d42
+nyc,New York,1,1,11,Stage 1 (positive ratio),share_positive,0.9556,0.9555555555555556,,#0b7d42
+nyc,New York,1,1,11,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,1,2,12,Stage 1 (positive ratio),n_reviews,261.0,261.0,261,#9bd469
+nyc,New York,1,2,12,Stage 1 (positive ratio),share_positive,0.7165,0.7164750957854407,,#9bd469
+nyc,New York,1,2,12,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,1,3,13,Stage 1 (positive ratio),n_reviews,178.0,178.0,178,#0e8245
+nyc,New York,1,3,13,Stage 1 (positive ratio),share_positive,0.9438,0.9438202247191011,,#0e8245
+nyc,New York,1,3,13,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,1,4,14,Stage 1 (positive ratio),n_reviews,122.0,122.0,122,#04703b
+nyc,New York,1,4,14,Stage 1 (positive ratio),share_positive,0.9836,0.9836065573770492,,#04703b
+nyc,New York,1,4,14,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,1,5,15,Stage 1 (positive ratio),n_reviews,43.0,43.0,43,#249d53
+nyc,New York,1,5,15,Stage 1 (positive ratio),share_positive,0.8837,0.8837209302325582,,#249d53
+nyc,New York,1,5,15,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,1,6,16,Stage 1 (positive ratio),n_reviews,69.0,69.0,69,#07753e
+nyc,New York,1,6,16,Stage 1 (positive ratio),share_positive,0.971,0.9710144927536232,,#07753e
+nyc,New York,1,6,16,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,1,7,17,Stage 1 (positive ratio),n_reviews,15.0,15.0,15,#f2faae
+nyc,New York,1,7,17,Stage 1 (positive ratio),share_positive,0.5333,0.5333333333333333,,#f2faae
+nyc,New York,1,7,17,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,1,8,18,Stage 1 (positive ratio),n_reviews,26.0,26.0,26,#e2f397
+nyc,New York,1,8,18,Stage 1 (positive ratio),share_positive,0.5769,0.5769230769230769,,#e2f397
+nyc,New York,1,8,18,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,1,9,19,Stage 1 (positive ratio),n_reviews,403.0,403.0,403,#ef633f
+nyc,New York,1,9,19,Stage 1 (positive ratio),share_positive,0.1836,0.18362282878411912,,#ef633f
+nyc,New York,1,9,19,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+nyc,New York,2,0,20,Stage 1 (positive ratio),n_reviews,68.0,68.0,68,#0b7d42
+nyc,New York,2,0,20,Stage 1 (positive ratio),share_positive,0.9559,0.9558823529411765,,#0b7d42
+nyc,New York,2,0,20,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,2,1,21,Stage 1 (positive ratio),n_reviews,230.0,230.0,230,#016a38
+nyc,New York,2,1,21,Stage 1 (positive ratio),share_positive,0.9957,0.9956521739130435,,#016a38
+nyc,New York,2,1,21,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,2,2,22,Stage 1 (positive ratio),n_reviews,215.0,215.0,215,#5ab760
+nyc,New York,2,2,22,Stage 1 (positive ratio),share_positive,0.814,0.813953488372093,,#5ab760
+nyc,New York,2,2,22,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,2,3,23,Stage 1 (positive ratio),n_reviews,198.0,198.0,198,#097940
+nyc,New York,2,3,23,Stage 1 (positive ratio),share_positive,0.9646,0.9646464646464646,,#097940
+nyc,New York,2,3,23,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+nyc,New York,2,4,24,Stage 1 (positive ratio),n_reviews,171.0,171.0,171,#d5ed88
+nyc,New York,2,4,24,Stage 1 (positive ratio),share_positive,0.6082,0.6081871345029239,,#d5ed88
+nyc,New York,2,4,24,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,2,5,25,Stage 1 (positive ratio),n_reviews,23.0,23.0,23,#0b7d42
+nyc,New York,2,5,25,Stage 1 (positive ratio),share_positive,0.9565,0.9565217391304348,,#0b7d42
+nyc,New York,2,5,25,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,2,6,26,Stage 1 (positive ratio),n_reviews,38.0,38.0,38,#006837
+nyc,New York,2,6,26,Stage 1 (positive ratio),share_positive,1.0,1.0,,#006837
+nyc,New York,2,6,26,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,2,7,27,Stage 1 (positive ratio),n_reviews,84.0,84.0,84,#279f53
+nyc,New York,2,7,27,Stage 1 (positive ratio),share_positive,0.881,0.8809523809523809,,#279f53
+nyc,New York,2,7,27,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,2,8,28,Stage 1 (positive ratio),n_reviews,274.0,274.0,274,#fdbf6f
+nyc,New York,2,8,28,Stage 1 (positive ratio),share_positive,0.3321,0.33211678832116787,,#fdbf6f
+nyc,New York,2,8,28,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,2,9,29,Stage 1 (positive ratio),n_reviews,33.0,33.0,33,#e54e35
+nyc,New York,2,9,29,Stage 1 (positive ratio),share_positive,0.1515,0.15151515151515152,,#e54e35
+nyc,New York,2,9,29,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+nyc,New York,3,0,30,Stage 1 (positive ratio),n_reviews,129.0,129.0,129,#118848
+nyc,New York,3,0,30,Stage 1 (positive ratio),share_positive,0.9302,0.9302325581395349,,#118848
+nyc,New York,3,0,30,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,1,31,Stage 1 (positive ratio),n_reviews,106.0,106.0,106,#138c4a
+nyc,New York,3,1,31,Stage 1 (positive ratio),share_positive,0.9245,0.9245283018867925,,#138c4a
+nyc,New York,3,1,31,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,2,32,Stage 1 (positive ratio),n_reviews,82.0,82.0,82,#097940
+nyc,New York,3,2,32,Stage 1 (positive ratio),share_positive,0.9634,0.9634146341463414,,#097940
+nyc,New York,3,2,32,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,3,33,Stage 1 (positive ratio),n_reviews,117.0,117.0,117,#c3e67d
+nyc,New York,3,3,33,Stage 1 (positive ratio),share_positive,0.641,0.6410256410256411,,#c3e67d
+nyc,New York,3,3,33,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,4,34,Stage 1 (positive ratio),n_reviews,481.0,481.0,481,#dcf08f
+nyc,New York,3,4,34,Stage 1 (positive ratio),share_positive,0.5925,0.5925155925155925,,#dcf08f
+nyc,New York,3,4,34,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,3,5,35,Stage 1 (positive ratio),n_reviews,85.0,85.0,85,#afdd70
+nyc,New York,3,5,35,Stage 1 (positive ratio),share_positive,0.6824,0.6823529411764706,,#afdd70
+nyc,New York,3,5,35,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,6,36,Stage 1 (positive ratio),n_reviews,115.0,115.0,115,#fffdbc
+nyc,New York,3,6,36,Stage 1 (positive ratio),share_positive,0.4957,0.4956521739130435,,#fffdbc
+nyc,New York,3,6,36,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,3,7,37,Stage 1 (positive ratio),n_reviews,157.0,157.0,157,#e65036
+nyc,New York,3,7,37,Stage 1 (positive ratio),share_positive,0.1529,0.15286624203821655,,#e65036
+nyc,New York,3,7,37,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,3,8,38,Stage 1 (positive ratio),n_reviews,8.0,8.0,8,#84ca66
+nyc,New York,3,8,38,Stage 1 (positive ratio),share_positive,0.75,0.75,,#84ca66
+nyc,New York,3,8,38,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,3,9,39,Stage 1 (positive ratio),n_reviews,73.0,73.0,73,#fff8b4
+nyc,New York,3,9,39,Stage 1 (positive ratio),share_positive,0.4795,0.4794520547945205,,#fff8b4
+nyc,New York,3,9,39,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,0,40,Stage 1 (positive ratio),n_reviews,127.0,127.0,127,#a9da6c
+nyc,New York,4,0,40,Stage 1 (positive ratio),share_positive,0.6929,0.6929133858267716,,#a9da6c
+nyc,New York,4,0,40,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,4,1,41,Stage 1 (positive ratio),n_reviews,132.0,132.0,132,#15904c
+nyc,New York,4,1,41,Stage 1 (positive ratio),share_positive,0.9167,0.9166666666666666,,#15904c
+nyc,New York,4,1,41,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,4,2,42,Stage 1 (positive ratio),n_reviews,656.0,656.0,656,#d9ef8b
+nyc,New York,4,2,42,Stage 1 (positive ratio),share_positive,0.5991,0.5990853658536586,,#d9ef8b
+nyc,New York,4,2,42,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,4,3,43,Stage 1 (positive ratio),n_reviews,77.0,77.0,77,#f99355
+nyc,New York,4,3,43,Stage 1 (positive ratio),share_positive,0.2597,0.2597402597402597,,#f99355
+nyc,New York,4,3,43,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,4,44,Stage 1 (positive ratio),n_reviews,213.0,213.0,213,#d02927
+nyc,New York,4,4,44,Stage 1 (positive ratio),share_positive,0.0892,0.0892018779342723,,#d02927
+nyc,New York,4,4,44,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+nyc,New York,4,5,45,Stage 1 (positive ratio),n_reviews,231.0,231.0,231,#b30d26
+nyc,New York,4,5,45,Stage 1 (positive ratio),share_positive,0.0303,0.030303030303030304,,#b30d26
+nyc,New York,4,5,45,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,6,46,Stage 1 (positive ratio),n_reviews,279.0,279.0,279,#bb1526
+nyc,New York,4,6,46,Stage 1 (positive ratio),share_positive,0.0466,0.04659498207885305,,#bb1526
+nyc,New York,4,6,46,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,7,47,Stage 1 (positive ratio),n_reviews,184.0,184.0,184,#e34933
+nyc,New York,4,7,47,Stage 1 (positive ratio),share_positive,0.1413,0.14130434782608695,,#e34933
+nyc,New York,4,7,47,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,8,48,Stage 1 (positive ratio),n_reviews,249.0,249.0,249,#e44c34
+nyc,New York,4,8,48,Stage 1 (positive ratio),share_positive,0.1446,0.14457831325301204,,#e44c34
+nyc,New York,4,8,48,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,4,9,49,Stage 1 (positive ratio),n_reviews,286.0,286.0,286,#c82227
+nyc,New York,4,9,49,Stage 1 (positive ratio),share_positive,0.0734,0.07342657342657342,,#c82227
+nyc,New York,4,9,49,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,5,0,50,Stage 1 (positive ratio),n_reviews,87.0,87.0,87,#1b9950
+nyc,New York,5,0,50,Stage 1 (positive ratio),share_positive,0.8966,0.896551724137931,,#1b9950
+nyc,New York,5,0,50,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,5,1,51,Stage 1 (positive ratio),n_reviews,71.0,71.0,71,#42ac5a
+nyc,New York,5,1,51,Stage 1 (positive ratio),share_positive,0.8451,0.8450704225352113,,#42ac5a
+nyc,New York,5,1,51,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,5,2,52,Stage 1 (positive ratio),n_reviews,14.0,14.0,14,#39a758
+nyc,New York,5,2,52,Stage 1 (positive ratio),share_positive,0.8571,0.8571428571428571,,#39a758
+nyc,New York,5,2,52,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,5,3,53,Stage 1 (positive ratio),n_reviews,0.0,0.0,,#bdbdbd
+nyc,New York,5,3,53,Stage 1 (positive ratio),share_positive,,,,#bdbdbd
+nyc,New York,5,3,53,Polarity-aware merge (K = 5 + 5),merged_cluster,,,,#bdbdbd
+nyc,New York,5,4,54,Stage 1 (positive ratio),n_reviews,250.0,250.0,250,#be1827
+nyc,New York,5,4,54,Stage 1 (positive ratio),share_positive,0.052,0.052,,#be1827
+nyc,New York,5,4,54,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,5,5,55,Stage 1 (positive ratio),n_reviews,42.0,42.0,42,#e34933
+nyc,New York,5,5,55,Stage 1 (positive ratio),share_positive,0.1429,0.14285714285714285,,#e34933
+nyc,New York,5,5,55,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,5,6,56,Stage 1 (positive ratio),n_reviews,38.0,38.0,38,#7dc765
+nyc,New York,5,6,56,Stage 1 (positive ratio),share_positive,0.7632,0.7631578947368421,,#7dc765
+nyc,New York,5,6,56,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,5,7,57,Stage 1 (positive ratio),n_reviews,204.0,204.0,204,#e44c34
+nyc,New York,5,7,57,Stage 1 (positive ratio),share_positive,0.1471,0.14705882352941177,,#e44c34
+nyc,New York,5,7,57,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,5,8,58,Stage 1 (positive ratio),n_reviews,14.0,14.0,14,#c82227
+nyc,New York,5,8,58,Stage 1 (positive ratio),share_positive,0.0714,0.07142857142857142,,#c82227
+nyc,New York,5,8,58,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,5,9,59,Stage 1 (positive ratio),n_reviews,195.0,195.0,195,#e75337
+nyc,New York,5,9,59,Stage 1 (positive ratio),share_positive,0.159,0.15897435897435896,,#e75337
+nyc,New York,5,9,59,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,0,60,Stage 1 (positive ratio),n_reviews,155.0,155.0,155,#18954f
+nyc,New York,6,0,60,Stage 1 (positive ratio),share_positive,0.9032,0.9032258064516129,,#18954f
+nyc,New York,6,0,60,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,6,1,61,Stage 1 (positive ratio),n_reviews,198.0,198.0,198,#30a356
+nyc,New York,6,1,61,Stage 1 (positive ratio),share_positive,0.8687,0.8686868686868687,,#30a356
+nyc,New York,6,1,61,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,6,2,62,Stage 1 (positive ratio),n_reviews,48.0,48.0,48,#feffbe
+nyc,New York,6,2,62,Stage 1 (positive ratio),share_positive,0.5,0.5,,#feffbe
+nyc,New York,6,2,62,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+nyc,New York,6,3,63,Stage 1 (positive ratio),n_reviews,475.0,475.0,475,#f8864f
+nyc,New York,6,3,63,Stage 1 (positive ratio),share_positive,0.2421,0.24210526315789474,,#f8864f
+nyc,New York,6,3,63,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+nyc,New York,6,4,64,Stage 1 (positive ratio),n_reviews,94.0,94.0,94,#f99153
+nyc,New York,6,4,64,Stage 1 (positive ratio),share_positive,0.2553,0.2553191489361702,,#f99153
+nyc,New York,6,4,64,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,5,65,Stage 1 (positive ratio),n_reviews,106.0,106.0,106,#dd3d2d
+nyc,New York,6,5,65,Stage 1 (positive ratio),share_positive,0.1226,0.12264150943396226,,#dd3d2d
+nyc,New York,6,5,65,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,6,66,Stage 1 (positive ratio),n_reviews,116.0,116.0,116,#e44c34
+nyc,New York,6,6,66,Stage 1 (positive ratio),share_positive,0.1466,0.14655172413793102,,#e44c34
+nyc,New York,6,6,66,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,7,67,Stage 1 (positive ratio),n_reviews,305.0,305.0,305,#b91326
+nyc,New York,6,7,67,Stage 1 (positive ratio),share_positive,0.0393,0.03934426229508197,,#b91326
+nyc,New York,6,7,67,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,8,68,Stage 1 (positive ratio),n_reviews,125.0,125.0,125,#cc2627
+nyc,New York,6,8,68,Stage 1 (positive ratio),share_positive,0.08,0.08,,#cc2627
+nyc,New York,6,8,68,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,6,9,69,Stage 1 (positive ratio),n_reviews,1017.0,1017.0,1017,#ea5739
+nyc,New York,6,9,69,Stage 1 (positive ratio),share_positive,0.1652,0.16519174041297935,,#ea5739
+nyc,New York,6,9,69,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,7,0,70,Stage 1 (positive ratio),n_reviews,278.0,278.0,278,#219c52
+nyc,New York,7,0,70,Stage 1 (positive ratio),share_positive,0.8885,0.8884892086330936,,#219c52
+nyc,New York,7,0,70,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+nyc,New York,7,1,71,Stage 1 (positive ratio),n_reviews,126.0,126.0,126,#18954f
+nyc,New York,7,1,71,Stage 1 (positive ratio),share_positive,0.9048,0.9047619047619048,,#18954f
+nyc,New York,7,1,71,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+nyc,New York,7,2,72,Stage 1 (positive ratio),n_reviews,87.0,87.0,87,#249d53
+nyc,New York,7,2,72,Stage 1 (positive ratio),share_positive,0.8851,0.8850574712643678,,#249d53
+nyc,New York,7,2,72,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+nyc,New York,7,3,73,Stage 1 (positive ratio),n_reviews,53.0,53.0,53,#3faa59
+nyc,New York,7,3,73,Stage 1 (positive ratio),share_positive,0.8491,0.8490566037735849,,#3faa59
+nyc,New York,7,3,73,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,7,4,74,Stage 1 (positive ratio),n_reviews,239.0,239.0,239,#f98e52
+nyc,New York,7,4,74,Stage 1 (positive ratio),share_positive,0.251,0.2510460251046025,,#f98e52
+nyc,New York,7,4,74,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,7,5,75,Stage 1 (positive ratio),n_reviews,214.0,214.0,214,#b30d26
+nyc,New York,7,5,75,Stage 1 (positive ratio),share_positive,0.028,0.028037383177570093,,#b30d26
+nyc,New York,7,5,75,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,7,6,76,Stage 1 (positive ratio),n_reviews,118.0,118.0,118,#b10b26
+nyc,New York,7,6,76,Stage 1 (positive ratio),share_positive,0.0254,0.025423728813559324,,#b10b26
+nyc,New York,7,6,76,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,7,7,77,Stage 1 (positive ratio),n_reviews,659.0,659.0,659,#f16640
+nyc,New York,7,7,77,Stage 1 (positive ratio),share_positive,0.1897,0.18968133535660092,,#f16640
+nyc,New York,7,7,77,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+nyc,New York,7,8,78,Stage 1 (positive ratio),n_reviews,21.0,21.0,21,#bd1726
+nyc,New York,7,8,78,Stage 1 (positive ratio),share_positive,0.0476,0.047619047619047616,,#bd1726
+nyc,New York,7,8,78,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,7,9,79,Stage 1 (positive ratio),n_reviews,355.0,355.0,355,#b91326
+nyc,New York,7,9,79,Stage 1 (positive ratio),share_positive,0.0423,0.04225352112676056,,#b91326
+nyc,New York,7,9,79,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+nyc,New York,8,0,80,Stage 1 (positive ratio),n_reviews,142.0,142.0,142,#a7d96b
+nyc,New York,8,0,80,Stage 1 (positive ratio),share_positive,0.6972,0.6971830985915493,,#a7d96b
+nyc,New York,8,0,80,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+nyc,New York,8,1,81,Stage 1 (positive ratio),n_reviews,62.0,62.0,62,#a9da6c
+nyc,New York,8,1,81,Stage 1 (positive ratio),share_positive,0.6935,0.6935483870967742,,#a9da6c
+nyc,New York,8,1,81,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+nyc,New York,8,2,82,Stage 1 (positive ratio),n_reviews,94.0,94.0,94,#7ac665
+nyc,New York,8,2,82,Stage 1 (positive ratio),share_positive,0.766,0.7659574468085106,,#7ac665
+nyc,New York,8,2,82,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,8,3,83,Stage 1 (positive ratio),n_reviews,189.0,189.0,189,#73c264
+nyc,New York,8,3,83,Stage 1 (positive ratio),share_positive,0.7778,0.7777777777777778,,#73c264
+nyc,New York,8,3,83,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,8,4,84,Stage 1 (positive ratio),n_reviews,147.0,147.0,147,#f5fbb2
+nyc,New York,8,4,84,Stage 1 (positive ratio),share_positive,0.5238,0.5238095238095238,,#f5fbb2
+nyc,New York,8,4,84,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,8,5,85,Stage 1 (positive ratio),n_reviews,68.0,68.0,68,#ed5f3c
+nyc,New York,8,5,85,Stage 1 (positive ratio),share_positive,0.1765,0.17647058823529413,,#ed5f3c
+nyc,New York,8,5,85,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,8,6,86,Stage 1 (positive ratio),n_reviews,78.0,78.0,78,#feffbe
+nyc,New York,8,6,86,Stage 1 (positive ratio),share_positive,0.5,0.5,,#feffbe
+nyc,New York,8,6,86,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,8,7,87,Stage 1 (positive ratio),n_reviews,110.0,110.0,110,#fa9b58
+nyc,New York,8,7,87,Stage 1 (positive ratio),share_positive,0.2727,0.2727272727272727,,#fa9b58
+nyc,New York,8,7,87,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,8,8,88,Stage 1 (positive ratio),n_reviews,369.0,369.0,369,#a90426
+nyc,New York,8,8,88,Stage 1 (positive ratio),share_positive,0.0081,0.008130081300813009,,#a90426
+nyc,New York,8,8,88,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+nyc,New York,8,9,89,Stage 1 (positive ratio),n_reviews,160.0,160.0,160,#bb1526
+nyc,New York,8,9,89,Stage 1 (positive ratio),share_positive,0.0437,0.04375,,#bb1526
+nyc,New York,8,9,89,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+nyc,New York,9,0,90,Stage 1 (positive ratio),n_reviews,286.0,286.0,286,#bfe47a
+nyc,New York,9,0,90,Stage 1 (positive ratio),share_positive,0.6503,0.6503496503496503,,#bfe47a
+nyc,New York,9,0,90,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+nyc,New York,9,1,91,Stage 1 (positive ratio),n_reviews,267.0,267.0,267,#d5ed88
+nyc,New York,9,1,91,Stage 1 (positive ratio),share_positive,0.6067,0.6067415730337079,,#d5ed88
+nyc,New York,9,1,91,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+nyc,New York,9,2,92,Stage 1 (positive ratio),n_reviews,188.0,188.0,188,#9bd469
+nyc,New York,9,2,92,Stage 1 (positive ratio),share_positive,0.7181,0.7180851063829787,,#9bd469
+nyc,New York,9,2,92,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,9,3,93,Stage 1 (positive ratio),n_reviews,204.0,204.0,204,#148e4b
+nyc,New York,9,3,93,Stage 1 (positive ratio),share_positive,0.9216,0.9215686274509803,,#148e4b
+nyc,New York,9,3,93,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,9,4,94,Stage 1 (positive ratio),n_reviews,171.0,171.0,171,#0d8044
+nyc,New York,9,4,94,Stage 1 (positive ratio),share_positive,0.9474,0.9473684210526315,,#0d8044
+nyc,New York,9,4,94,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,9,5,95,Stage 1 (positive ratio),n_reviews,132.0,132.0,132,#a7d96b
+nyc,New York,9,5,95,Stage 1 (positive ratio),share_positive,0.697,0.696969696969697,,#a7d96b
+nyc,New York,9,5,95,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+nyc,New York,9,6,96,Stage 1 (positive ratio),n_reviews,120.0,120.0,120,#fffcba
+nyc,New York,9,6,96,Stage 1 (positive ratio),share_positive,0.4917,0.49166666666666664,,#fffcba
+nyc,New York,9,6,96,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+nyc,New York,9,7,97,Stage 1 (positive ratio),n_reviews,261.0,261.0,261,#f98e52
+nyc,New York,9,7,97,Stage 1 (positive ratio),share_positive,0.2529,0.25287356321839083,,#f98e52
+nyc,New York,9,7,97,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+nyc,New York,9,8,98,Stage 1 (positive ratio),n_reviews,467.0,467.0,467,#ce2827
+nyc,New York,9,8,98,Stage 1 (positive ratio),share_positive,0.0857,0.08565310492505353,,#ce2827
+nyc,New York,9,8,98,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+nyc,New York,9,9,99,Stage 1 (positive ratio),n_reviews,172.0,172.0,172,#da362a
+nyc,New York,9,9,99,Stage 1 (positive ratio),share_positive,0.1105,0.11046511627906977,,#da362a
+nyc,New York,9,9,99,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,0,0,0,Stage 1 (positive ratio),n_reviews,249.0,249.0,249,#249d53
+chicago,Chicago,0,0,0,Stage 1 (positive ratio),share_positive,0.8835,0.8835341365461847,,#249d53
+chicago,Chicago,0,0,0,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,0,1,1,Stage 1 (positive ratio),n_reviews,138.0,138.0,138,#7ac665
+chicago,Chicago,0,1,1,Stage 1 (positive ratio),share_positive,0.7681,0.7681159420289855,,#7ac665
+chicago,Chicago,0,1,1,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,0,2,2,Stage 1 (positive ratio),n_reviews,311.0,311.0,311,#98d368
+chicago,Chicago,0,2,2,Stage 1 (positive ratio),share_positive,0.7203,0.7202572347266881,,#98d368
+chicago,Chicago,0,2,2,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,0,3,3,Stage 1 (positive ratio),n_reviews,213.0,213.0,213,#c41e27
+chicago,Chicago,0,3,3,Stage 1 (positive ratio),share_positive,0.0657,0.06572769953051644,,#c41e27
+chicago,Chicago,0,3,3,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,0,4,4,Stage 1 (positive ratio),n_reviews,131.0,131.0,131,#e65036
+chicago,Chicago,0,4,4,Stage 1 (positive ratio),share_positive,0.1527,0.15267175572519084,,#e65036
+chicago,Chicago,0,4,4,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,0,5,5,Stage 1 (positive ratio),n_reviews,120.0,120.0,120,#f57245
+chicago,Chicago,0,5,5,Stage 1 (positive ratio),share_positive,0.2083,0.20833333333333334,,#f57245
+chicago,Chicago,0,5,5,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,0,6,6,Stage 1 (positive ratio),n_reviews,19.0,19.0,19,#f57245
+chicago,Chicago,0,6,6,Stage 1 (positive ratio),share_positive,0.2105,0.21052631578947367,,#f57245
+chicago,Chicago,0,6,6,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,0,7,7,Stage 1 (positive ratio),n_reviews,295.0,295.0,295,#d1ec86
+chicago,Chicago,0,7,7,Stage 1 (positive ratio),share_positive,0.6136,0.6135593220338983,,#d1ec86
+chicago,Chicago,0,7,7,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+chicago,Chicago,0,8,8,Stage 1 (positive ratio),n_reviews,225.0,225.0,225,#addc6f
+chicago,Chicago,0,8,8,Stage 1 (positive ratio),share_positive,0.6844,0.6844444444444444,,#addc6f
+chicago,Chicago,0,8,8,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+chicago,Chicago,0,9,9,Stage 1 (positive ratio),n_reviews,86.0,86.0,86,#a7d96b
+chicago,Chicago,0,9,9,Stage 1 (positive ratio),share_positive,0.6977,0.6976744186046512,,#a7d96b
+chicago,Chicago,0,9,9,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+chicago,Chicago,1,0,10,Stage 1 (positive ratio),n_reviews,184.0,184.0,184,#4eb15d
+chicago,Chicago,1,0,10,Stage 1 (positive ratio),share_positive,0.8315,0.8315217391304348,,#4eb15d
+chicago,Chicago,1,0,10,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,1,11,Stage 1 (positive ratio),n_reviews,187.0,187.0,187,#63bc62
+chicago,Chicago,1,1,11,Stage 1 (positive ratio),share_positive,0.8021,0.8021390374331551,,#63bc62
+chicago,Chicago,1,1,11,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,2,12,Stage 1 (positive ratio),n_reviews,199.0,199.0,199,#d9ef8b
+chicago,Chicago,1,2,12,Stage 1 (positive ratio),share_positive,0.598,0.5979899497487438,,#d9ef8b
+chicago,Chicago,1,2,12,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,3,13,Stage 1 (positive ratio),n_reviews,324.0,324.0,324,#e8f59f
+chicago,Chicago,1,3,13,Stage 1 (positive ratio),share_positive,0.5617,0.5617283950617284,,#e8f59f
+chicago,Chicago,1,3,13,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,4,14,Stage 1 (positive ratio),n_reviews,422.0,422.0,422,#ebf7a3
+chicago,Chicago,1,4,14,Stage 1 (positive ratio),share_positive,0.5521,0.5521327014218009,,#ebf7a3
+chicago,Chicago,1,4,14,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,5,15,Stage 1 (positive ratio),n_reviews,251.0,251.0,251,#c9e881
+chicago,Chicago,1,5,15,Stage 1 (positive ratio),share_positive,0.6295,0.6294820717131474,,#c9e881
+chicago,Chicago,1,5,15,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,1,6,16,Stage 1 (positive ratio),n_reviews,170.0,170.0,170,#fff0a6
+chicago,Chicago,1,6,16,Stage 1 (positive ratio),share_positive,0.4529,0.45294117647058824,,#fff0a6
+chicago,Chicago,1,6,16,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,1,7,17,Stage 1 (positive ratio),n_reviews,137.0,137.0,137,#cfeb85
+chicago,Chicago,1,7,17,Stage 1 (positive ratio),share_positive,0.6204,0.6204379562043796,,#cfeb85
+chicago,Chicago,1,7,17,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+chicago,Chicago,1,8,18,Stage 1 (positive ratio),n_reviews,8.0,8.0,8,#fed481
+chicago,Chicago,1,8,18,Stage 1 (positive ratio),share_positive,0.375,0.375,,#fed481
+chicago,Chicago,1,8,18,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+chicago,Chicago,1,9,19,Stage 1 (positive ratio),n_reviews,14.0,14.0,14,#feca79
+chicago,Chicago,1,9,19,Stage 1 (positive ratio),share_positive,0.3571,0.35714285714285715,,#feca79
+chicago,Chicago,1,9,19,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+chicago,Chicago,2,0,20,Stage 1 (positive ratio),n_reviews,57.0,57.0,57,#2aa054
+chicago,Chicago,2,0,20,Stage 1 (positive ratio),share_positive,0.8772,0.8771929824561403,,#2aa054
+chicago,Chicago,2,0,20,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,2,1,21,Stage 1 (positive ratio),n_reviews,257.0,257.0,257,#249d53
+chicago,Chicago,2,1,21,Stage 1 (positive ratio),share_positive,0.8833,0.8832684824902723,,#249d53
+chicago,Chicago,2,1,21,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,2,2,22,Stage 1 (positive ratio),n_reviews,351.0,351.0,351,#128a49
+chicago,Chicago,2,2,22,Stage 1 (positive ratio),share_positive,0.9259,0.9259259259259259,,#128a49
+chicago,Chicago,2,2,22,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,2,3,23,Stage 1 (positive ratio),n_reviews,249.0,249.0,249,#fffab6
+chicago,Chicago,2,3,23,Stage 1 (positive ratio),share_positive,0.4819,0.4819277108433735,,#fffab6
+chicago,Chicago,2,3,23,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,2,4,24,Stage 1 (positive ratio),n_reviews,327.0,327.0,327,#36a657
+chicago,Chicago,2,4,24,Stage 1 (positive ratio),share_positive,0.8624,0.8623853211009175,,#36a657
+chicago,Chicago,2,4,24,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,2,5,25,Stage 1 (positive ratio),n_reviews,314.0,314.0,314,#3faa59
+chicago,Chicago,2,5,25,Stage 1 (positive ratio),share_positive,0.8503,0.8503184713375797,,#3faa59
+chicago,Chicago,2,5,25,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,2,6,26,Stage 1 (positive ratio),n_reviews,157.0,157.0,157,#0e8245
+chicago,Chicago,2,6,26,Stage 1 (positive ratio),share_positive,0.9427,0.9426751592356688,,#0e8245
+chicago,Chicago,2,6,26,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+chicago,Chicago,2,7,27,Stage 1 (positive ratio),n_reviews,189.0,189.0,189,#2da155
+chicago,Chicago,2,7,27,Stage 1 (positive ratio),share_positive,0.873,0.873015873015873,,#2da155
+chicago,Chicago,2,7,27,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+chicago,Chicago,2,8,28,Stage 1 (positive ratio),n_reviews,18.0,18.0,18,#fba05b
+chicago,Chicago,2,8,28,Stage 1 (positive ratio),share_positive,0.2778,0.2777777777777778,,#fba05b
+chicago,Chicago,2,8,28,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+chicago,Chicago,2,9,29,Stage 1 (positive ratio),n_reviews,1.0,1.0,1,#a50026
+chicago,Chicago,2,9,29,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+chicago,Chicago,2,9,29,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+chicago,Chicago,3,0,30,Stage 1 (positive ratio),n_reviews,275.0,275.0,275,#73c264
+chicago,Chicago,3,0,30,Stage 1 (positive ratio),share_positive,0.7782,0.7781818181818182,,#73c264
+chicago,Chicago,3,0,30,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,3,1,31,Stage 1 (positive ratio),n_reviews,329.0,329.0,329,#54b45f
+chicago,Chicago,3,1,31,Stage 1 (positive ratio),share_positive,0.8237,0.8237082066869301,,#54b45f
+chicago,Chicago,3,1,31,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,3,2,32,Stage 1 (positive ratio),n_reviews,209.0,209.0,209,#17934e
+chicago,Chicago,3,2,32,Stage 1 (positive ratio),share_positive,0.9091,0.9090909090909091,,#17934e
+chicago,Chicago,3,2,32,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,3,3,33,Stage 1 (positive ratio),n_reviews,157.0,157.0,157,#fee999
+chicago,Chicago,3,3,33,Stage 1 (positive ratio),share_positive,0.4268,0.4267515923566879,,#fee999
+chicago,Chicago,3,3,33,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,3,4,34,Stage 1 (positive ratio),n_reviews,245.0,245.0,245,#4bb05c
+chicago,Chicago,3,4,34,Stage 1 (positive ratio),share_positive,0.8327,0.8326530612244898,,#4bb05c
+chicago,Chicago,3,4,34,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,3,5,35,Stage 1 (positive ratio),n_reviews,79.0,79.0,79,#16914d
+chicago,Chicago,3,5,35,Stage 1 (positive ratio),share_positive,0.9114,0.9113924050632911,,#16914d
+chicago,Chicago,3,5,35,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,3,6,36,Stage 1 (positive ratio),n_reviews,373.0,373.0,373,#9dd569
+chicago,Chicago,3,6,36,Stage 1 (positive ratio),share_positive,0.7131,0.7131367292225201,,#9dd569
+chicago,Chicago,3,6,36,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+chicago,Chicago,3,7,37,Stage 1 (positive ratio),n_reviews,29.0,29.0,29,#fffab6
+chicago,Chicago,3,7,37,Stage 1 (positive ratio),share_positive,0.4828,0.4827586206896552,,#fffab6
+chicago,Chicago,3,7,37,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,3,8,38,Stage 1 (positive ratio),n_reviews,218.0,218.0,218,#d3ec87
+chicago,Chicago,3,8,38,Stage 1 (positive ratio),share_positive,0.6101,0.6100917431192661,,#d3ec87
+chicago,Chicago,3,8,38,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+chicago,Chicago,3,9,39,Stage 1 (positive ratio),n_reviews,36.0,36.0,36,#fff6b0
+chicago,Chicago,3,9,39,Stage 1 (positive ratio),share_positive,0.4722,0.4722222222222222,,#fff6b0
+chicago,Chicago,3,9,39,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+chicago,Chicago,4,0,40,Stage 1 (positive ratio),n_reviews,212.0,212.0,212,#89cc67
+chicago,Chicago,4,0,40,Stage 1 (positive ratio),share_positive,0.7453,0.7452830188679245,,#89cc67
+chicago,Chicago,4,0,40,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,4,1,41,Stage 1 (positive ratio),n_reviews,260.0,260.0,260,#1b9950
+chicago,Chicago,4,1,41,Stage 1 (positive ratio),share_positive,0.8962,0.8961538461538462,,#1b9950
+chicago,Chicago,4,1,41,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,4,2,42,Stage 1 (positive ratio),n_reviews,562.0,562.0,562,#63bc62
+chicago,Chicago,4,2,42,Stage 1 (positive ratio),share_positive,0.8043,0.8042704626334519,,#63bc62
+chicago,Chicago,4,2,42,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,4,3,43,Stage 1 (positive ratio),n_reviews,469.0,469.0,469,#63bc62
+chicago,Chicago,4,3,43,Stage 1 (positive ratio),share_positive,0.8038,0.8038379530916845,,#63bc62
+chicago,Chicago,4,3,43,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,4,4,44,Stage 1 (positive ratio),n_reviews,44.0,44.0,44,#78c565
+chicago,Chicago,4,4,44,Stage 1 (positive ratio),share_positive,0.7727,0.7727272727272727,,#78c565
+chicago,Chicago,4,4,44,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,4,5,45,Stage 1 (positive ratio),n_reviews,69.0,69.0,69,#96d268
+chicago,Chicago,4,5,45,Stage 1 (positive ratio),share_positive,0.7246,0.7246376811594203,,#96d268
+chicago,Chicago,4,5,45,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,4,6,46,Stage 1 (positive ratio),n_reviews,57.0,57.0,57,#f88950
+chicago,Chicago,4,6,46,Stage 1 (positive ratio),share_positive,0.2456,0.24561403508771928,,#f88950
+chicago,Chicago,4,6,46,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,4,7,47,Stage 1 (positive ratio),n_reviews,54.0,54.0,54,#feda86
+chicago,Chicago,4,7,47,Stage 1 (positive ratio),share_positive,0.3889,0.3888888888888889,,#feda86
+chicago,Chicago,4,7,47,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,4,8,48,Stage 1 (positive ratio),n_reviews,128.0,128.0,128,#c1e57b
+chicago,Chicago,4,8,48,Stage 1 (positive ratio),share_positive,0.6484,0.6484375,,#c1e57b
+chicago,Chicago,4,8,48,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+chicago,Chicago,4,9,49,Stage 1 (positive ratio),n_reviews,15.0,15.0,15,#fff5ae
+chicago,Chicago,4,9,49,Stage 1 (positive ratio),share_positive,0.4667,0.4666666666666667,,#fff5ae
+chicago,Chicago,4,9,49,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,5,0,50,Stage 1 (positive ratio),n_reviews,259.0,259.0,259,#fff5ae
+chicago,Chicago,5,0,50,Stage 1 (positive ratio),share_positive,0.4672,0.4671814671814672,,#fff5ae
+chicago,Chicago,5,0,50,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,5,1,51,Stage 1 (positive ratio),n_reviews,194.0,194.0,194,#feea9b
+chicago,Chicago,5,1,51,Stage 1 (positive ratio),share_positive,0.433,0.4329896907216495,,#feea9b
+chicago,Chicago,5,1,51,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,5,2,52,Stage 1 (positive ratio),n_reviews,371.0,371.0,371,#daf08d
+chicago,Chicago,5,2,52,Stage 1 (positive ratio),share_positive,0.5957,0.5956873315363881,,#daf08d
+chicago,Chicago,5,2,52,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,5,3,53,Stage 1 (positive ratio),n_reviews,249.0,249.0,249,#e5f49b
+chicago,Chicago,5,3,53,Stage 1 (positive ratio),share_positive,0.5703,0.570281124497992,,#e5f49b
+chicago,Chicago,5,3,53,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+chicago,Chicago,5,4,54,Stage 1 (positive ratio),n_reviews,39.0,39.0,39,#f1f9ac
+chicago,Chicago,5,4,54,Stage 1 (positive ratio),share_positive,0.5385,0.5384615384615384,,#f1f9ac
+chicago,Chicago,5,4,54,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,5,5,55,Stage 1 (positive ratio),n_reviews,51.0,51.0,51,#fff6b0
+chicago,Chicago,5,5,55,Stage 1 (positive ratio),share_positive,0.4706,0.47058823529411764,,#fff6b0
+chicago,Chicago,5,5,55,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,5,6,56,Stage 1 (positive ratio),n_reviews,184.0,184.0,184,#c82227
+chicago,Chicago,5,6,56,Stage 1 (positive ratio),share_positive,0.0707,0.07065217391304347,,#c82227
+chicago,Chicago,5,6,56,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,5,7,57,Stage 1 (positive ratio),n_reviews,109.0,109.0,109,#bb1526
+chicago,Chicago,5,7,57,Stage 1 (positive ratio),share_positive,0.0459,0.045871559633027525,,#bb1526
+chicago,Chicago,5,7,57,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,5,8,58,Stage 1 (positive ratio),n_reviews,60.0,60.0,60,#ea5739
+chicago,Chicago,5,8,58,Stage 1 (positive ratio),share_positive,0.1667,0.16666666666666666,,#ea5739
+chicago,Chicago,5,8,58,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,5,9,59,Stage 1 (positive ratio),n_reviews,54.0,54.0,54,#fba05b
+chicago,Chicago,5,9,59,Stage 1 (positive ratio),share_positive,0.2778,0.2777777777777778,,#fba05b
+chicago,Chicago,5,9,59,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,0,60,Stage 1 (positive ratio),n_reviews,117.0,117.0,117,#f16640
+chicago,Chicago,6,0,60,Stage 1 (positive ratio),share_positive,0.188,0.18803418803418803,,#f16640
+chicago,Chicago,6,0,60,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+chicago,Chicago,6,1,61,Stage 1 (positive ratio),n_reviews,224.0,224.0,224,#fdad60
+chicago,Chicago,6,1,61,Stage 1 (positive ratio),share_positive,0.2991,0.29910714285714285,,#fdad60
+chicago,Chicago,6,1,61,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,6,2,62,Stage 1 (positive ratio),n_reviews,411.0,411.0,411,#fdad60
+chicago,Chicago,6,2,62,Stage 1 (positive ratio),share_positive,0.2993,0.29927007299270075,,#fdad60
+chicago,Chicago,6,2,62,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,6,3,63,Stage 1 (positive ratio),n_reviews,409.0,409.0,409,#fee18d
+chicago,Chicago,6,3,63,Stage 1 (positive ratio),share_positive,0.4034,0.4034229828850856,,#fee18d
+chicago,Chicago,6,3,63,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,6,4,64,Stage 1 (positive ratio),n_reviews,216.0,216.0,216,#e34933
+chicago,Chicago,6,4,64,Stage 1 (positive ratio),share_positive,0.1435,0.14351851851851852,,#e34933
+chicago,Chicago,6,4,64,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,5,65,Stage 1 (positive ratio),n_reviews,101.0,101.0,101,#d93429
+chicago,Chicago,6,5,65,Stage 1 (positive ratio),share_positive,0.1089,0.10891089108910891,,#d93429
+chicago,Chicago,6,5,65,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,6,66,Stage 1 (positive ratio),n_reviews,154.0,154.0,154,#dd3d2d
+chicago,Chicago,6,6,66,Stage 1 (positive ratio),share_positive,0.1234,0.12337662337662338,,#dd3d2d
+chicago,Chicago,6,6,66,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,7,67,Stage 1 (positive ratio),n_reviews,99.0,99.0,99,#e0422f
+chicago,Chicago,6,7,67,Stage 1 (positive ratio),share_positive,0.1313,0.13131313131313133,,#e0422f
+chicago,Chicago,6,7,67,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,8,68,Stage 1 (positive ratio),n_reviews,60.0,60.0,60,#bd1726
+chicago,Chicago,6,8,68,Stage 1 (positive ratio),share_positive,0.05,0.05,,#bd1726
+chicago,Chicago,6,8,68,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,6,9,69,Stage 1 (positive ratio),n_reviews,15.0,15.0,15,#fff5ae
+chicago,Chicago,6,9,69,Stage 1 (positive ratio),share_positive,0.4667,0.4666666666666667,,#fff5ae
+chicago,Chicago,6,9,69,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,0,70,Stage 1 (positive ratio),n_reviews,223.0,223.0,223,#d83128
+chicago,Chicago,7,0,70,Stage 1 (positive ratio),share_positive,0.1031,0.1031390134529148,,#d83128
+chicago,Chicago,7,0,70,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,7,1,71,Stage 1 (positive ratio),n_reviews,180.0,180.0,180,#ca2427
+chicago,Chicago,7,1,71,Stage 1 (positive ratio),share_positive,0.0778,0.07777777777777778,,#ca2427
+chicago,Chicago,7,1,71,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,7,2,72,Stage 1 (positive ratio),n_reviews,512.0,512.0,512,#ca2427
+chicago,Chicago,7,2,72,Stage 1 (positive ratio),share_positive,0.0781,0.078125,,#ca2427
+chicago,Chicago,7,2,72,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,7,3,73,Stage 1 (positive ratio),n_reviews,206.0,206.0,206,#f16640
+chicago,Chicago,7,3,73,Stage 1 (positive ratio),share_positive,0.1893,0.18932038834951456,,#f16640
+chicago,Chicago,7,3,73,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+chicago,Chicago,7,4,74,Stage 1 (positive ratio),n_reviews,241.0,241.0,241,#da362a
+chicago,Chicago,7,4,74,Stage 1 (positive ratio),share_positive,0.112,0.11203319502074689,,#da362a
+chicago,Chicago,7,4,74,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,5,75,Stage 1 (positive ratio),n_reviews,216.0,216.0,216,#b91326
+chicago,Chicago,7,5,75,Stage 1 (positive ratio),share_positive,0.0417,0.041666666666666664,,#b91326
+chicago,Chicago,7,5,75,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,6,76,Stage 1 (positive ratio),n_reviews,173.0,173.0,173,#db382b
+chicago,Chicago,7,6,76,Stage 1 (positive ratio),share_positive,0.1156,0.11560693641618497,,#db382b
+chicago,Chicago,7,6,76,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,7,77,Stage 1 (positive ratio),n_reviews,144.0,144.0,144,#c62027
+chicago,Chicago,7,7,77,Stage 1 (positive ratio),share_positive,0.0694,0.06944444444444445,,#c62027
+chicago,Chicago,7,7,77,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,8,78,Stage 1 (positive ratio),n_reviews,115.0,115.0,115,#fee08b
+chicago,Chicago,7,8,78,Stage 1 (positive ratio),share_positive,0.4,0.4,,#fee08b
+chicago,Chicago,7,8,78,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,7,9,79,Stage 1 (positive ratio),n_reviews,63.0,63.0,63,#51b35e
+chicago,Chicago,7,9,79,Stage 1 (positive ratio),share_positive,0.8254,0.8253968253968254,,#51b35e
+chicago,Chicago,7,9,79,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+chicago,Chicago,8,0,80,Stage 1 (positive ratio),n_reviews,184.0,184.0,184,#e75337
+chicago,Chicago,8,0,80,Stage 1 (positive ratio),share_positive,0.1576,0.15760869565217392,,#e75337
+chicago,Chicago,8,0,80,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,8,1,81,Stage 1 (positive ratio),n_reviews,193.0,193.0,193,#bb1526
+chicago,Chicago,8,1,81,Stage 1 (positive ratio),share_positive,0.0466,0.046632124352331605,,#bb1526
+chicago,Chicago,8,1,81,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,8,2,82,Stage 1 (positive ratio),n_reviews,362.0,362.0,362,#bd1726
+chicago,Chicago,8,2,82,Stage 1 (positive ratio),share_positive,0.0497,0.049723756906077346,,#bd1726
+chicago,Chicago,8,2,82,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,3,83,Stage 1 (positive ratio),n_reviews,340.0,340.0,340,#c82227
+chicago,Chicago,8,3,83,Stage 1 (positive ratio),share_positive,0.0735,0.07352941176470588,,#c82227
+chicago,Chicago,8,3,83,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,4,84,Stage 1 (positive ratio),n_reviews,263.0,263.0,263,#bb1526
+chicago,Chicago,8,4,84,Stage 1 (positive ratio),share_positive,0.0456,0.045627376425855515,,#bb1526
+chicago,Chicago,8,4,84,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,5,85,Stage 1 (positive ratio),n_reviews,237.0,237.0,237,#b30d26
+chicago,Chicago,8,5,85,Stage 1 (positive ratio),share_positive,0.0295,0.029535864978902954,,#b30d26
+chicago,Chicago,8,5,85,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,6,86,Stage 1 (positive ratio),n_reviews,192.0,192.0,192,#a70226
+chicago,Chicago,8,6,86,Stage 1 (positive ratio),share_positive,0.0052,0.005208333333333333,,#a70226
+chicago,Chicago,8,6,86,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,7,87,Stage 1 (positive ratio),n_reviews,62.0,62.0,62,#d42d27
+chicago,Chicago,8,7,87,Stage 1 (positive ratio),share_positive,0.0968,0.0967741935483871,,#d42d27
+chicago,Chicago,8,7,87,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,8,88,Stage 1 (positive ratio),n_reviews,47.0,47.0,47,#eb5a3a
+chicago,Chicago,8,8,88,Stage 1 (positive ratio),share_positive,0.1702,0.1702127659574468,,#eb5a3a
+chicago,Chicago,8,8,88,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,8,9,89,Stage 1 (positive ratio),n_reviews,48.0,48.0,48,#fca85e
+chicago,Chicago,8,9,89,Stage 1 (positive ratio),share_positive,0.2917,0.2916666666666667,,#fca85e
+chicago,Chicago,8,9,89,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,0,90,Stage 1 (positive ratio),n_reviews,130.0,130.0,130,#f8864f
+chicago,Chicago,9,0,90,Stage 1 (positive ratio),share_positive,0.2385,0.23846153846153847,,#f8864f
+chicago,Chicago,9,0,90,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+chicago,Chicago,9,1,91,Stage 1 (positive ratio),n_reviews,119.0,119.0,119,#d22b27
+chicago,Chicago,9,1,91,Stage 1 (positive ratio),share_positive,0.0924,0.09243697478991597,,#d22b27
+chicago,Chicago,9,1,91,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,2,92,Stage 1 (positive ratio),n_reviews,108.0,108.0,108,#da362a
+chicago,Chicago,9,2,92,Stage 1 (positive ratio),share_positive,0.1111,0.1111111111111111,,#da362a
+chicago,Chicago,9,2,92,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,3,93,Stage 1 (positive ratio),n_reviews,148.0,148.0,148,#d42d27
+chicago,Chicago,9,3,93,Stage 1 (positive ratio),share_positive,0.0946,0.0945945945945946,,#d42d27
+chicago,Chicago,9,3,93,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,4,94,Stage 1 (positive ratio),n_reviews,59.0,59.0,59,#fca55d
+chicago,Chicago,9,4,94,Stage 1 (positive ratio),share_positive,0.2881,0.288135593220339,,#fca55d
+chicago,Chicago,9,4,94,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,5,95,Stage 1 (positive ratio),n_reviews,197.0,197.0,197,#ca2427
+chicago,Chicago,9,5,95,Stage 1 (positive ratio),share_positive,0.0761,0.07614213197969544,,#ca2427
+chicago,Chicago,9,5,95,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,6,96,Stage 1 (positive ratio),n_reviews,151.0,151.0,151,#c21c27
+chicago,Chicago,9,6,96,Stage 1 (positive ratio),share_positive,0.0596,0.059602649006622516,,#c21c27
+chicago,Chicago,9,6,96,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,7,97,Stage 1 (positive ratio),n_reviews,90.0,90.0,90,#c62027
+chicago,Chicago,9,7,97,Stage 1 (positive ratio),share_positive,0.0667,0.06666666666666667,,#c62027
+chicago,Chicago,9,7,97,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,8,98,Stage 1 (positive ratio),n_reviews,46.0,46.0,46,#c41e27
+chicago,Chicago,9,8,98,Stage 1 (positive ratio),share_positive,0.0652,0.06521739130434782,,#c41e27
+chicago,Chicago,9,8,98,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+chicago,Chicago,9,9,99,Stage 1 (positive ratio),n_reviews,5.0,5.0,5,#f46d43
+chicago,Chicago,9,9,99,Stage 1 (positive ratio),share_positive,0.2,0.2,,#f46d43
+chicago,Chicago,9,9,99,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+la,Los Angeles,0,0,0,Stage 1 (positive ratio),n_reviews,364.0,364.0,364,#fee797
+la,Los Angeles,0,0,0,Stage 1 (positive ratio),share_positive,0.4231,0.4230769230769231,,#fee797
+la,Los Angeles,0,0,0,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+la,Los Angeles,0,1,1,Stage 1 (positive ratio),n_reviews,146.0,146.0,146,#84ca66
+la,Los Angeles,0,1,1,Stage 1 (positive ratio),share_positive,0.7534,0.7534246575342466,,#84ca66
+la,Los Angeles,0,1,1,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,0,2,2,Stage 1 (positive ratio),n_reviews,168.0,168.0,168,#b3df72
+la,Los Angeles,0,2,2,Stage 1 (positive ratio),share_positive,0.6726,0.6726190476190477,,#b3df72
+la,Los Angeles,0,2,2,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,0,3,3,Stage 1 (positive ratio),n_reviews,143.0,143.0,143,#a70226
+la,Los Angeles,0,3,3,Stage 1 (positive ratio),share_positive,0.007,0.006993006993006993,,#a70226
+la,Los Angeles,0,3,3,Polarity-aware merge (K = 5 + 5),merged_cluster,10.0,10.0,10,#993404
+la,Los Angeles,0,4,4,Stage 1 (positive ratio),n_reviews,204.0,204.0,204,#0c7f43
+la,Los Angeles,0,4,4,Stage 1 (positive ratio),share_positive,0.951,0.9509803921568627,,#0c7f43
+la,Los Angeles,0,4,4,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,0,5,5,Stage 1 (positive ratio),n_reviews,422.0,422.0,422,#18954f
+la,Los Angeles,0,5,5,Stage 1 (positive ratio),share_positive,0.9052,0.9052132701421801,,#18954f
+la,Los Angeles,0,5,5,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,0,6,6,Stage 1 (positive ratio),n_reviews,80.0,80.0,80,#006837
+la,Los Angeles,0,6,6,Stage 1 (positive ratio),share_positive,1.0,1.0,,#006837
+la,Los Angeles,0,6,6,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,0,7,7,Stage 1 (positive ratio),n_reviews,249.0,249.0,249,#108647
+la,Los Angeles,0,7,7,Stage 1 (positive ratio),share_positive,0.9357,0.9357429718875502,,#108647
+la,Los Angeles,0,7,7,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,0,8,8,Stage 1 (positive ratio),n_reviews,148.0,148.0,148,#06733d
+la,Los Angeles,0,8,8,Stage 1 (positive ratio),share_positive,0.973,0.972972972972973,,#06733d
+la,Los Angeles,0,8,8,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,0,9,9,Stage 1 (positive ratio),n_reviews,319.0,319.0,319,#cfeb85
+la,Los Angeles,0,9,9,Stage 1 (positive ratio),share_positive,0.6176,0.6175548589341693,,#cfeb85
+la,Los Angeles,0,9,9,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,1,0,10,Stage 1 (positive ratio),n_reviews,23.0,23.0,23,#bfe47a
+la,Los Angeles,1,0,10,Stage 1 (positive ratio),share_positive,0.6522,0.6521739130434783,,#bfe47a
+la,Los Angeles,1,0,10,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,1,1,11,Stage 1 (positive ratio),n_reviews,5.0,5.0,5,#d9ef8b
+la,Los Angeles,1,1,11,Stage 1 (positive ratio),share_positive,0.6,0.6,,#d9ef8b
+la,Los Angeles,1,1,11,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,1,2,12,Stage 1 (positive ratio),n_reviews,163.0,163.0,163,#fee593
+la,Los Angeles,1,2,12,Stage 1 (positive ratio),share_positive,0.4172,0.4171779141104294,,#fee593
+la,Los Angeles,1,2,12,Polarity-aware merge (K = 5 + 5),merged_cluster,6.0,6.0,6,#67000d
+la,Los Angeles,1,3,13,Stage 1 (positive ratio),n_reviews,154.0,154.0,154,#42ac5a
+la,Los Angeles,1,3,13,Stage 1 (positive ratio),share_positive,0.8442,0.8441558441558441,,#42ac5a
+la,Los Angeles,1,3,13,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,1,4,14,Stage 1 (positive ratio),n_reviews,128.0,128.0,128,#219c52
+la,Los Angeles,1,4,14,Stage 1 (positive ratio),share_positive,0.8906,0.890625,,#219c52
+la,Los Angeles,1,4,14,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,1,5,15,Stage 1 (positive ratio),n_reviews,87.0,87.0,87,#51b35e
+la,Los Angeles,1,5,15,Stage 1 (positive ratio),share_positive,0.8276,0.8275862068965517,,#51b35e
+la,Los Angeles,1,5,15,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,1,6,16,Stage 1 (positive ratio),n_reviews,25.0,25.0,25,#006837
+la,Los Angeles,1,6,16,Stage 1 (positive ratio),share_positive,1.0,1.0,,#006837
+la,Los Angeles,1,6,16,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,1,7,17,Stage 1 (positive ratio),n_reviews,103.0,103.0,103,#0c7f43
+la,Los Angeles,1,7,17,Stage 1 (positive ratio),share_positive,0.9515,0.9514563106796117,,#0c7f43
+la,Los Angeles,1,7,17,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,1,8,18,Stage 1 (positive ratio),n_reviews,29.0,29.0,29,#1b9950
+la,Los Angeles,1,8,18,Stage 1 (positive ratio),share_positive,0.8966,0.896551724137931,,#1b9950
+la,Los Angeles,1,8,18,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,1,9,19,Stage 1 (positive ratio),n_reviews,291.0,291.0,291,#78c565
+la,Los Angeles,1,9,19,Stage 1 (positive ratio),share_positive,0.7732,0.7731958762886598,,#78c565
+la,Los Angeles,1,9,19,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,2,0,20,Stage 1 (positive ratio),n_reviews,134.0,134.0,134,#fdc776
+la,Los Angeles,2,0,20,Stage 1 (positive ratio),share_positive,0.3507,0.35074626865671643,,#fdc776
+la,Los Angeles,2,0,20,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+la,Los Angeles,2,1,21,Stage 1 (positive ratio),n_reviews,94.0,94.0,94,#4eb15d
+la,Los Angeles,2,1,21,Stage 1 (positive ratio),share_positive,0.8298,0.8297872340425532,,#4eb15d
+la,Los Angeles,2,1,21,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,2,2,22,Stage 1 (positive ratio),n_reviews,23.0,23.0,23,#51b35e
+la,Los Angeles,2,2,22,Stage 1 (positive ratio),share_positive,0.8261,0.8260869565217391,,#51b35e
+la,Los Angeles,2,2,22,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,2,3,23,Stage 1 (positive ratio),n_reviews,192.0,192.0,192,#8ecf67
+la,Los Angeles,2,3,23,Stage 1 (positive ratio),share_positive,0.7344,0.734375,,#8ecf67
+la,Los Angeles,2,3,23,Polarity-aware merge (K = 5 + 5),merged_cluster,5.0,5.0,5,#54278f
+la,Los Angeles,2,4,24,Stage 1 (positive ratio),n_reviews,161.0,161.0,161,#219c52
+la,Los Angeles,2,4,24,Stage 1 (positive ratio),share_positive,0.8882,0.8881987577639752,,#219c52
+la,Los Angeles,2,4,24,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,2,5,25,Stage 1 (positive ratio),n_reviews,189.0,189.0,189,#fec877
+la,Los Angeles,2,5,25,Stage 1 (positive ratio),share_positive,0.3545,0.3544973544973545,,#fec877
+la,Los Angeles,2,5,25,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+la,Los Angeles,2,6,26,Stage 1 (positive ratio),n_reviews,223.0,223.0,223,#f99355
+la,Los Angeles,2,6,26,Stage 1 (positive ratio),share_positive,0.2601,0.2600896860986547,,#f99355
+la,Los Angeles,2,6,26,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+la,Los Angeles,2,7,27,Stage 1 (positive ratio),n_reviews,151.0,151.0,151,#0a7b41
+la,Los Angeles,2,7,27,Stage 1 (positive ratio),share_positive,0.9603,0.9602649006622517,,#0a7b41
+la,Los Angeles,2,7,27,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,2,8,28,Stage 1 (positive ratio),n_reviews,53.0,53.0,53,#30a356
+la,Los Angeles,2,8,28,Stage 1 (positive ratio),share_positive,0.8679,0.8679245283018868,,#30a356
+la,Los Angeles,2,8,28,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,2,9,29,Stage 1 (positive ratio),n_reviews,491.0,491.0,491,#c1e57b
+la,Los Angeles,2,9,29,Stage 1 (positive ratio),share_positive,0.6456,0.6456211812627292,,#c1e57b
+la,Los Angeles,2,9,29,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,3,0,30,Stage 1 (positive ratio),n_reviews,83.0,83.0,83,#f67f4b
+la,Los Angeles,3,0,30,Stage 1 (positive ratio),share_positive,0.2289,0.2289156626506024,,#f67f4b
+la,Los Angeles,3,0,30,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+la,Los Angeles,3,1,31,Stage 1 (positive ratio),n_reviews,126.0,126.0,126,#feca79
+la,Los Angeles,3,1,31,Stage 1 (positive ratio),share_positive,0.3571,0.35714285714285715,,#feca79
+la,Los Angeles,3,1,31,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+la,Los Angeles,3,2,32,Stage 1 (positive ratio),n_reviews,455.0,455.0,455,#63bc62
+la,Los Angeles,3,2,32,Stage 1 (positive ratio),share_positive,0.8044,0.8043956043956044,,#63bc62
+la,Los Angeles,3,2,32,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+la,Los Angeles,3,3,33,Stage 1 (positive ratio),n_reviews,32.0,32.0,32,#daf08d
+la,Los Angeles,3,3,33,Stage 1 (positive ratio),share_positive,0.5938,0.59375,,#daf08d
+la,Los Angeles,3,3,33,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,3,4,34,Stage 1 (positive ratio),n_reviews,204.0,204.0,204,#199750
+la,Los Angeles,3,4,34,Stage 1 (positive ratio),share_positive,0.902,0.9019607843137255,,#199750
+la,Los Angeles,3,4,34,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,3,5,35,Stage 1 (positive ratio),n_reviews,583.0,583.0,583,#3ca959
+la,Los Angeles,3,5,35,Stage 1 (positive ratio),share_positive,0.8542,0.8542024013722127,,#3ca959
+la,Los Angeles,3,5,35,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,3,6,36,Stage 1 (positive ratio),n_reviews,63.0,63.0,63,#148e4b
+la,Los Angeles,3,6,36,Stage 1 (positive ratio),share_positive,0.9206,0.9206349206349206,,#148e4b
+la,Los Angeles,3,6,36,Polarity-aware merge (K = 5 + 5),merged_cluster,1.0,1.0,1,#08306b
+la,Los Angeles,3,7,37,Stage 1 (positive ratio),n_reviews,270.0,270.0,270,#c3e67d
+la,Los Angeles,3,7,37,Stage 1 (positive ratio),share_positive,0.6407,0.6407407407407407,,#c3e67d
+la,Los Angeles,3,7,37,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,3,8,38,Stage 1 (positive ratio),n_reviews,39.0,39.0,39,#06733d
+la,Los Angeles,3,8,38,Stage 1 (positive ratio),share_positive,0.9744,0.9743589743589743,,#06733d
+la,Los Angeles,3,8,38,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,3,9,39,Stage 1 (positive ratio),n_reviews,159.0,159.0,159,#57b65f
+la,Los Angeles,3,9,39,Stage 1 (positive ratio),share_positive,0.8176,0.8176100628930818,,#57b65f
+la,Los Angeles,3,9,39,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+la,Los Angeles,4,0,40,Stage 1 (positive ratio),n_reviews,231.0,231.0,231,#fee491
+la,Los Angeles,4,0,40,Stage 1 (positive ratio),share_positive,0.4113,0.41125541125541126,,#fee491
+la,Los Angeles,4,0,40,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+la,Los Angeles,4,1,41,Stage 1 (positive ratio),n_reviews,384.0,384.0,384,#d7ee8a
+la,Los Angeles,4,1,41,Stage 1 (positive ratio),share_positive,0.6016,0.6015625,,#d7ee8a
+la,Los Angeles,4,1,41,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+la,Los Angeles,4,2,42,Stage 1 (positive ratio),n_reviews,225.0,225.0,225,#f16640
+la,Los Angeles,4,2,42,Stage 1 (positive ratio),share_positive,0.1911,0.19111111111111112,,#f16640
+la,Los Angeles,4,2,42,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,4,3,43,Stage 1 (positive ratio),n_reviews,9.0,9.0,9,#feeda1
+la,Los Angeles,4,3,43,Stage 1 (positive ratio),share_positive,0.4444,0.4444444444444444,,#feeda1
+la,Los Angeles,4,3,43,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,4,4,44,Stage 1 (positive ratio),n_reviews,69.0,69.0,69,#bfe47a
+la,Los Angeles,4,4,44,Stage 1 (positive ratio),share_positive,0.6522,0.6521739130434783,,#bfe47a
+la,Los Angeles,4,4,44,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,4,5,45,Stage 1 (positive ratio),n_reviews,87.0,87.0,87,#05713c
+la,Los Angeles,4,5,45,Stage 1 (positive ratio),share_positive,0.977,0.9770114942528736,,#05713c
+la,Los Angeles,4,5,45,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,4,6,46,Stage 1 (positive ratio),n_reviews,202.0,202.0,202,#148e4b
+la,Los Angeles,4,6,46,Stage 1 (positive ratio),share_positive,0.9208,0.9207920792079208,,#148e4b
+la,Los Angeles,4,6,46,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,4,7,47,Stage 1 (positive ratio),n_reviews,284.0,284.0,284,#eef8a8
+la,Los Angeles,4,7,47,Stage 1 (positive ratio),share_positive,0.5458,0.545774647887324,,#eef8a8
+la,Los Angeles,4,7,47,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,4,8,48,Stage 1 (positive ratio),n_reviews,121.0,121.0,121,#0c7f43
+la,Los Angeles,4,8,48,Stage 1 (positive ratio),share_positive,0.9504,0.9504132231404959,,#0c7f43
+la,Los Angeles,4,8,48,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,4,9,49,Stage 1 (positive ratio),n_reviews,165.0,165.0,165,#097940
+la,Los Angeles,4,9,49,Stage 1 (positive ratio),share_positive,0.9636,0.9636363636363636,,#097940
+la,Los Angeles,4,9,49,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,5,0,50,Stage 1 (positive ratio),n_reviews,282.0,282.0,282,#da362a
+la,Los Angeles,5,0,50,Stage 1 (positive ratio),share_positive,0.1099,0.1099290780141844,,#da362a
+la,Los Angeles,5,0,50,Polarity-aware merge (K = 5 + 5),merged_cluster,7.0,7.0,7,#cb181d
+la,Los Angeles,5,1,51,Stage 1 (positive ratio),n_reviews,34.0,34.0,34,#feffbe
+la,Los Angeles,5,1,51,Stage 1 (positive ratio),share_positive,0.5,0.5,,#feffbe
+la,Los Angeles,5,1,51,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+la,Los Angeles,5,2,52,Stage 1 (positive ratio),n_reviews,74.0,74.0,74,#daf08d
+la,Los Angeles,5,2,52,Stage 1 (positive ratio),share_positive,0.5946,0.5945945945945946,,#daf08d
+la,Los Angeles,5,2,52,Polarity-aware merge (K = 5 + 5),merged_cluster,4.0,4.0,4,#00695c
+la,Los Angeles,5,3,53,Stage 1 (positive ratio),n_reviews,26.0,26.0,26,#db382b
+la,Los Angeles,5,3,53,Stage 1 (positive ratio),share_positive,0.1154,0.11538461538461539,,#db382b
+la,Los Angeles,5,3,53,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,5,4,54,Stage 1 (positive ratio),n_reviews,41.0,41.0,41,#d3ec87
+la,Los Angeles,5,4,54,Stage 1 (positive ratio),share_positive,0.6098,0.6097560975609756,,#d3ec87
+la,Los Angeles,5,4,54,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,5,5,55,Stage 1 (positive ratio),n_reviews,1.0,1.0,1,#a50026
+la,Los Angeles,5,5,55,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,5,5,55,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,5,6,56,Stage 1 (positive ratio),n_reviews,3.0,3.0,3,#006837
+la,Los Angeles,5,6,56,Stage 1 (positive ratio),share_positive,1.0,1.0,,#006837
+la,Los Angeles,5,6,56,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,5,7,57,Stage 1 (positive ratio),n_reviews,10.0,10.0,10,#199750
+la,Los Angeles,5,7,57,Stage 1 (positive ratio),share_positive,0.9,0.9,,#199750
+la,Los Angeles,5,7,57,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,5,8,58,Stage 1 (positive ratio),n_reviews,77.0,77.0,77,#c7e77f
+la,Los Angeles,5,8,58,Stage 1 (positive ratio),share_positive,0.6364,0.6363636363636364,,#c7e77f
+la,Los Angeles,5,8,58,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,5,9,59,Stage 1 (positive ratio),n_reviews,161.0,161.0,161,#148e4b
+la,Los Angeles,5,9,59,Stage 1 (positive ratio),share_positive,0.9193,0.9192546583850931,,#148e4b
+la,Los Angeles,5,9,59,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,6,0,60,Stage 1 (positive ratio),n_reviews,222.0,222.0,222,#f99153
+la,Los Angeles,6,0,60,Stage 1 (positive ratio),share_positive,0.2568,0.25675675675675674,,#f99153
+la,Los Angeles,6,0,60,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,1,61,Stage 1 (positive ratio),n_reviews,109.0,109.0,109,#b71126
+la,Los Angeles,6,1,61,Stage 1 (positive ratio),share_positive,0.0367,0.03669724770642202,,#b71126
+la,Los Angeles,6,1,61,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,2,62,Stage 1 (positive ratio),n_reviews,3.0,3.0,3,#a50026
+la,Los Angeles,6,2,62,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,6,2,62,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,3,63,Stage 1 (positive ratio),n_reviews,44.0,44.0,44,#bb1526
+la,Los Angeles,6,3,63,Stage 1 (positive ratio),share_positive,0.0455,0.045454545454545456,,#bb1526
+la,Los Angeles,6,3,63,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,4,64,Stage 1 (positive ratio),n_reviews,54.0,54.0,54,#addc6f
+la,Los Angeles,6,4,64,Stage 1 (positive ratio),share_positive,0.6852,0.6851851851851852,,#addc6f
+la,Los Angeles,6,4,64,Polarity-aware merge (K = 5 + 5),merged_cluster,3.0,3.0,3,#6baed6
+la,Los Angeles,6,5,65,Stage 1 (positive ratio),n_reviews,224.0,224.0,224,#ce2827
+la,Los Angeles,6,5,65,Stage 1 (positive ratio),share_positive,0.0848,0.08482142857142858,,#ce2827
+la,Los Angeles,6,5,65,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,6,66,Stage 1 (positive ratio),n_reviews,80.0,80.0,80,#e54e35
+la,Los Angeles,6,6,66,Stage 1 (positive ratio),share_positive,0.15,0.15,,#e54e35
+la,Los Angeles,6,6,66,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,7,67,Stage 1 (positive ratio),n_reviews,2.0,2.0,2,#a50026
+la,Los Angeles,6,7,67,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,6,7,67,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,6,8,68,Stage 1 (positive ratio),n_reviews,76.0,76.0,76,#4eb15d
+la,Los Angeles,6,8,68,Stage 1 (positive ratio),share_positive,0.8289,0.8289473684210527,,#4eb15d
+la,Los Angeles,6,8,68,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+la,Los Angeles,6,9,69,Stage 1 (positive ratio),n_reviews,287.0,287.0,287,#3ca959
+la,Los Angeles,6,9,69,Stage 1 (positive ratio),share_positive,0.8537,0.8536585365853658,,#3ca959
+la,Los Angeles,6,9,69,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+la,Los Angeles,7,0,70,Stage 1 (positive ratio),n_reviews,156.0,156.0,156,#d42d27
+la,Los Angeles,7,0,70,Stage 1 (positive ratio),share_positive,0.0962,0.09615384615384616,,#d42d27
+la,Los Angeles,7,0,70,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,1,71,Stage 1 (positive ratio),n_reviews,9.0,9.0,9,#a50026
+la,Los Angeles,7,1,71,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,7,1,71,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,2,72,Stage 1 (positive ratio),n_reviews,102.0,102.0,102,#af0926
+la,Los Angeles,7,2,72,Stage 1 (positive ratio),share_positive,0.0196,0.0196078431372549,,#af0926
+la,Los Angeles,7,2,72,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,3,73,Stage 1 (positive ratio),n_reviews,54.0,54.0,54,#ad0826
+la,Los Angeles,7,3,73,Stage 1 (positive ratio),share_positive,0.0185,0.018518518518518517,,#ad0826
+la,Los Angeles,7,3,73,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,4,74,Stage 1 (positive ratio),n_reviews,251.0,251.0,251,#d83128
+la,Los Angeles,7,4,74,Stage 1 (positive ratio),share_positive,0.1036,0.10358565737051793,,#d83128
+la,Los Angeles,7,4,74,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,5,75,Stage 1 (positive ratio),n_reviews,97.0,97.0,97,#d22b27
+la,Los Angeles,7,5,75,Stage 1 (positive ratio),share_positive,0.0928,0.09278350515463918,,#d22b27
+la,Los Angeles,7,5,75,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,6,76,Stage 1 (positive ratio),n_reviews,87.0,87.0,87,#db382b
+la,Los Angeles,7,6,76,Stage 1 (positive ratio),share_positive,0.1149,0.11494252873563218,,#db382b
+la,Los Angeles,7,6,76,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,7,77,Stage 1 (positive ratio),n_reviews,35.0,35.0,35,#db382b
+la,Los Angeles,7,7,77,Stage 1 (positive ratio),share_positive,0.1143,0.11428571428571428,,#db382b
+la,Los Angeles,7,7,77,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,8,78,Stage 1 (positive ratio),n_reviews,495.0,495.0,495,#fdc171
+la,Los Angeles,7,8,78,Stage 1 (positive ratio),share_positive,0.3374,0.3373737373737374,,#fdc171
+la,Los Angeles,7,8,78,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,7,9,79,Stage 1 (positive ratio),n_reviews,272.0,272.0,272,#feffbe
+la,Los Angeles,7,9,79,Stage 1 (positive ratio),share_positive,0.5,0.5,,#feffbe
+la,Los Angeles,7,9,79,Polarity-aware merge (K = 5 + 5),merged_cluster,2.0,2.0,2,#2171b5
+la,Los Angeles,8,0,80,Stage 1 (positive ratio),n_reviews,757.0,757.0,757,#e44c34
+la,Los Angeles,8,0,80,Stage 1 (positive ratio),share_positive,0.1453,0.1453104359313078,,#e44c34
+la,Los Angeles,8,0,80,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,1,81,Stage 1 (positive ratio),n_reviews,56.0,56.0,56,#a50026
+la,Los Angeles,8,1,81,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,8,1,81,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,2,82,Stage 1 (positive ratio),n_reviews,24.0,24.0,24,#b91326
+la,Los Angeles,8,2,82,Stage 1 (positive ratio),share_positive,0.0417,0.041666666666666664,,#b91326
+la,Los Angeles,8,2,82,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,3,83,Stage 1 (positive ratio),n_reviews,135.0,135.0,135,#af0926
+la,Los Angeles,8,3,83,Stage 1 (positive ratio),share_positive,0.0222,0.022222222222222223,,#af0926
+la,Los Angeles,8,3,83,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,4,84,Stage 1 (positive ratio),n_reviews,73.0,73.0,73,#ab0626
+la,Los Angeles,8,4,84,Stage 1 (positive ratio),share_positive,0.0137,0.0136986301369863,,#ab0626
+la,Los Angeles,8,4,84,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,5,85,Stage 1 (positive ratio),n_reviews,205.0,205.0,205,#c01a27
+la,Los Angeles,8,5,85,Stage 1 (positive ratio),share_positive,0.0585,0.05853658536585366,,#c01a27
+la,Los Angeles,8,5,85,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,6,86,Stage 1 (positive ratio),n_reviews,18.0,18.0,18,#a50026
+la,Los Angeles,8,6,86,Stage 1 (positive ratio),share_positive,0.0,0.0,,#a50026
+la,Los Angeles,8,6,86,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,7,87,Stage 1 (positive ratio),n_reviews,227.0,227.0,227,#bd1726
+la,Los Angeles,8,7,87,Stage 1 (positive ratio),share_positive,0.0485,0.048458149779735685,,#bd1726
+la,Los Angeles,8,7,87,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,8,88,Stage 1 (positive ratio),n_reviews,297.0,297.0,297,#fba05b
+la,Los Angeles,8,8,88,Stage 1 (positive ratio),share_positive,0.2795,0.27946127946127947,,#fba05b
+la,Los Angeles,8,8,88,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,8,9,89,Stage 1 (positive ratio),n_reviews,86.0,86.0,86,#fdb567
+la,Los Angeles,8,9,89,Stage 1 (positive ratio),share_positive,0.314,0.313953488372093,,#fdb567
+la,Los Angeles,8,9,89,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,0,90,Stage 1 (positive ratio),n_reviews,573.0,573.0,573,#cc2627
+la,Los Angeles,9,0,90,Stage 1 (positive ratio),share_positive,0.0803,0.08027923211169284,,#cc2627
+la,Los Angeles,9,0,90,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,1,91,Stage 1 (positive ratio),n_reviews,261.0,261.0,261,#be1827
+la,Los Angeles,9,1,91,Stage 1 (positive ratio),share_positive,0.0536,0.05363984674329502,,#be1827
+la,Los Angeles,9,1,91,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,2,92,Stage 1 (positive ratio),n_reviews,54.0,54.0,54,#fed07e
+la,Los Angeles,9,2,92,Stage 1 (positive ratio),share_positive,0.3704,0.37037037037037035,,#fed07e
+la,Los Angeles,9,2,92,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,3,93,Stage 1 (positive ratio),n_reviews,110.0,110.0,110,#ad0826
+la,Los Angeles,9,3,93,Stage 1 (positive ratio),share_positive,0.0182,0.01818181818181818,,#ad0826
+la,Los Angeles,9,3,93,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,4,94,Stage 1 (positive ratio),n_reviews,26.0,26.0,26,#b71126
+la,Los Angeles,9,4,94,Stage 1 (positive ratio),share_positive,0.0385,0.038461538461538464,,#b71126
+la,Los Angeles,9,4,94,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,5,95,Stage 1 (positive ratio),n_reviews,422.0,422.0,422,#feea9b
+la,Los Angeles,9,5,95,Stage 1 (positive ratio),share_positive,0.4313,0.4312796208530806,,#feea9b
+la,Los Angeles,9,5,95,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,6,96,Stage 1 (positive ratio),n_reviews,339.0,339.0,339,#fdc372
+la,Los Angeles,9,6,96,Stage 1 (positive ratio),share_positive,0.3422,0.3421828908554572,,#fdc372
+la,Los Angeles,9,6,96,Polarity-aware merge (K = 5 + 5),merged_cluster,8.0,8.0,8,#ef6548
+la,Los Angeles,9,7,97,Stage 1 (positive ratio),n_reviews,1115.0,1115.0,1115,#f57547
+la,Los Angeles,9,7,97,Stage 1 (positive ratio),share_positive,0.2117,0.2116591928251121,,#f57547
+la,Los Angeles,9,7,97,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,8,98,Stage 1 (positive ratio),n_reviews,368.0,368.0,368,#db382b
+la,Los Angeles,9,8,98,Stage 1 (positive ratio),share_positive,0.1141,0.11413043478260869,,#db382b
+la,Los Angeles,9,8,98,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c
+la,Los Angeles,9,9,99,Stage 1 (positive ratio),n_reviews,600.0,600.0,600,#f7844e
+la,Los Angeles,9,9,99,Stage 1 (positive ratio),share_positive,0.235,0.235,,#f7844e
+la,Los Angeles,9,9,99,Polarity-aware merge (K = 5 + 5),merged_cluster,9.0,9.0,9,#fd8d3c

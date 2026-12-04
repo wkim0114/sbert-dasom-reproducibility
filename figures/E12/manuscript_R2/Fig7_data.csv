@@ -1,0 +1,11 @@
+theme,polarity,nyc_cl,chicago_cl,la_cl,J_nyc_chi,J_nyc_la,J_chi_la,mean_jaccard,universal
+Food & breakfast satisfaction (+),positive,2,3,3,0.5,0.42857142857142855,0.7647058823529411,0.5644257703081232,True
+Location–staff satisfaction (+),positive,1,5,1,0.30434782608695654,0.36363636363636365,0.25,0.3059947299077734,True
+Staff warmth & comfort (+),positive,3,4,2,0.25,0.42857142857142855,0.36363636363636365,0.3474025974025974,True
+Affective boutique praise (+),positive,4,1,5,0.36363636363636365,0.25,0.25,0.2878787878787879,True
+Rooftop & views (+),positive,5,2,4,0.1111111111111111,0.07142857142857142,0.2,0.1275132275132275,False
+Front-desk service interactions (−),negative,10,7,9,0.42857142857142855,0.5,0.6666666666666666,0.5317460317460317,True
+Billing disputes (−),negative,8,6,7,0.034482758620689655,0.2,0.0,0.0781609195402299,False
+Infrastructure & noise (−),negative,7,9,8,0.30434782608695654,0.25,0.2,0.2514492753623188,True
+Pests & hygiene incidents (−),negative,9,8,10,0.25,0.2,0.1111111111111111,0.18703703703703703,True
+Value-for-money complaints (−),negative,6,10,6,0.0,0.15384615384615385,0.0,0.05128205128205129,False

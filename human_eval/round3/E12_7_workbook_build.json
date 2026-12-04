@@ -1,0 +1,15 @@
+{
+ "marker": "E12-7 panel workbook v5 (2026-11-15)",
+ "show_city": true,
+ "partition_code": true,
+ "variant": "partition_code",
+ "distinctiveness_scope": "same City and same blind code (as round 2)",
+ "items_sha256": "7d81fe61c26ccf63cb63a84b5a60b512b757dcda919cefae4e643490cee1527c",
+ "workbook_sha256": {
+  "r1": "9ab2035a541998c56164652210c458a2d1afb55f1da741ef8c326f2051f09940",
+  "r2": "bd536270edd6da1a345e1e49e6fe798b9eed45f1a939fa5ebef1c0d71a32c640",
+  "r3": "8566a1ab339d7de0ecdb90e8071fd55548903a84a7a881feeb844babd1804641",
+  "r4": "dbc008e446e41a8221f2df8f5e61428c6aa6bb8f0e0d9c73575dc559f521478b"
+ },
+ "built_at": "2026-11-15 04:47:26"
+}
